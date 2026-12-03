@@ -1,0 +1,266 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>OSS Radar — open-source AI &amp; developer tools for 2026-12-03</title>
+<meta name="description" content="A daily, automatically generated radar of rising open-source AI and developer-tool repositories, trending Hugging Face models and new arXiv papers. Updated 2026-12-03.">
+<link rel="canonical" href="https://kirolo-tools.github.io/oss-radar/">
+<link rel="alternate" type="application/rss+xml" title="OSS Radar" href="https://kirolo-tools.github.io/oss-radar/feed.xml">
+<meta name="robots" content="index,follow">
+<meta property="og:type" content="website">
+<meta property="og:title" content="OSS Radar — open-source AI &amp; developer tools for 2026-12-03">
+<meta property="og:description" content="Rising repositories, trending models and new papers, collected automatically every day.">
+<meta property="og:url" content="https://kirolo-tools.github.io/oss-radar/">
+<meta name="theme-color" content="#0b1522">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' rx='8' fill='%230b1522'/%3E%3Ccircle cx='16' cy='16' r='8' fill='none' stroke='%2322d3ee' stroke-width='2'/%3E%3Ccircle cx='16' cy='16' r='2.5' fill='%230d6efd'/%3E%3C/svg%3E">
+<style>
+:root{--ink:#0c1420;--muted:#5c6b7f;--line:#e3e8ef;--bg:#f7f9fc;--card:#fff;--accent:#0d6efd;--green:#0f766e;--amber:#b45309}
+*{box-sizing:border-box;margin:0;padding:0}
+body{font-family:-apple-system,BlinkMacSystemFont,'Segoe UI',Roboto,'Helvetica Neue',Arial,'Liberation Sans',sans-serif;background:var(--bg);color:var(--ink);line-height:1.55}
+a{color:inherit}
+.wrap{max-width:1080px;margin:0 auto;padding:0 20px}
+header{background:#0b1522;color:#e8eef6;padding:26px 0 22px}
+.top{display:flex;align-items:center;gap:12px;flex-wrap:wrap}
+.logo{width:30px;height:30px;border-radius:8px;background:linear-gradient(135deg,#0d6efd,#22d3ee);display:grid;place-items:center;font-weight:900;color:#04121f;font-size:15px}
+.brand{font-size:19px;font-weight:800;letter-spacing:-.01em}
+.tag{font-size:12px;color:#9fb3c8;border:1px solid #26374a;padding:3px 9px;border-radius:999px}
+.top .sp{flex:1}
+.top a.rss{font-size:12px;color:#9fb3c8;text-decoration:none;border:1px solid #26374a;padding:5px 10px;border-radius:7px}
+h1{font-size:clamp(24px,3.4vw,34px);line-height:1.2;margin:18px 0 8px;letter-spacing:-.02em}
+.sub{color:#a9bccf;font-size:14.5px;max-width:44em}
+.meta{display:flex;gap:16px;flex-wrap:wrap;margin-top:14px;font-size:12px;color:#8ea6bd}
+.meta b{color:#d8e5f2;font-weight:700}
+main{padding:26px 0 40px}
+.grid{display:grid;grid-template-columns:repeat(3,1fr);gap:14px;margin-top:16px}
+.kpi{background:var(--card);border:1px solid var(--line);border-radius:11px;padding:14px 16px}
+.kpi b{display:block;font-size:22px;letter-spacing:-.02em}
+.kpi span{font-size:12px;color:var(--muted)}
+.kpi.ok b{color:var(--green)}
+.kpi.warn b{color:var(--amber)}
+section{margin-top:34px}
+.head{display:flex;align-items:baseline;gap:10px;border-bottom:2px solid #0b1522;padding-bottom:7px}
+.head h2{font-size:17px;letter-spacing:-.01em}
+.head span{font-size:12px;color:var(--muted)}
+.card{background:var(--card);border:1px solid var(--line);border-radius:12px;padding:15px 16px;display:flex;flex-direction:column;gap:7px}
+.card h3{font-size:14.5px;line-height:1.35;letter-spacing:-.01em}
+.card h3 a{text-decoration:none}
+.card h3 a:hover{color:var(--accent)}
+.card p{font-size:12.8px;color:#44526a}
+.row{display:flex;align-items:center;gap:8px;flex-wrap:wrap;font-size:11.5px;color:var(--muted);margin-top:auto;padding-top:4px}
+.pill{background:#eef2f7;border-radius:6px;padding:2px 7px;font-size:10.5px;color:#3f4d63}
+.pill.blue{background:#e6f0ff;color:#0b4fb3}
+.pill.green{background:#e7f5ee;color:#0f6b4f}
+.pill.amber{background:#fff4e0;color:#8a4b06}
+.why{font-size:11.5px;color:var(--green);background:#effaf7;border-left:3px solid #14b8a6;padding:4px 8px;border-radius:0 6px 6px 0}
+.paper{background:var(--card);border:1px solid var(--line);border-radius:12px;padding:14px 16px}
+.paper h3{font-size:14px;line-height:1.4;margin-bottom:5px}
+.paper h3 a{text-decoration:none}
+.paper p{font-size:12.6px;color:#4a5870}
+.paper .row{margin-top:8px}
+.flow{columns:2;column-gap:14px}
+.flow .paper{break-inside:avoid;margin-bottom:14px}
+.note{background:#fff;border:1px solid var(--line);border-radius:12px;padding:16px 18px;font-size:13px;color:#44526a}
+.note h2{font-size:15px;margin-bottom:6px}
+.note code{background:#eef2f7;padding:1px 5px;border-radius:4px;font-size:11.5px}
+footer{border-top:1px solid var(--line);background:#fff;padding:22px 0 30px;font-size:12px;color:var(--muted)}
+footer .wrap{display:flex;gap:16px;justify-content:space-between;flex-wrap:wrap}
+footer a{color:var(--muted)}
+.src{display:flex;gap:12px;flex-wrap:wrap;font-size:11.5px;color:var(--muted);margin-top:12px}
+.dot{display:inline-block;width:7px;height:7px;border-radius:50%;background:#16a34a;margin-right:5px}
+.dot.bad{background:#dc2626}
+@media(max-width:860px){.grid{grid-template-columns:1fr 1fr}.flow{columns:1}}
+@media(max-width:560px){.grid{grid-template-columns:1fr}}
+</style>
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "ItemList", "name": "OSS Radar, 2026-12-03", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "stablyai/orca", "url": "https://github.com/stablyai/orca"}, {"@type": "ListItem", "position": 2, "name": "BaaRai/ARTEX", "url": "https://github.com/BaaRai/ARTEX"}, {"@type": "ListItem", "position": 3, "name": "affaan-m/ECC", "url": "https://github.com/affaan-m/ECC"}, {"@type": "ListItem", "position": 4, "name": "ai-job-search-dev/ai-job-search", "url": "https://github.com/ai-job-search-dev/ai-job-search"}, {"@type": "ListItem", "position": 5, "name": "storytold/craft-anything", "url": "https://github.com/storytold/craft-anything"}, {"@type": "ListItem", "position": 6, "name": "heydamir/unslop", "url": "https://github.com/heydamir/unslop"}]}</script>
+</head>
+<body>
+<header><div class="wrap">
+  <div class="top">
+    <div class="logo">R</div><div class="brand">OSS Radar</div>
+    <span class="tag">daily digest</span>
+    <span class="sp"></span>
+    <a class="rss" href="feed.xml">RSS</a>
+    <a class="rss" href="data/latest.json">JSON</a>
+  </div>
+  <h1>Open-source AI and developer tools, ranked every morning.</h1>
+  <p class="sub">No sign-up, no newsletter, no sponsored slots. Three public APIs are queried once a day and the result is this page.</p>
+  <div class="meta"><span><b>Thursday, 03 December 2026</b></span><span>Snapshot at 06:00 UTC</span><span>Sources healthy: <b>3/3</b></span><span>Items: <b>48</b></span></div>
+  <div class="src"><span class="src"><span class="dot"></span>GitHub: 70 items · REST search API, 4 queries</span><span class="src"><span class="dot"></span>Hugging Face: 18 items · trendingScore models</span><span class="src"><span class="dot"></span>arXiv: 12 items · cs.AI / cs.CL / cs.SE, newest</span></div>
+</div></header>
+
+<main><div class="wrap">
+  <div class="grid">
+    <div class="kpi"><b>70</b><span>repositories screened today</span></div>
+    <div class="kpi ok"><b>9</b><span>new projects worth a look</span></div>
+    <div class="kpi"><b>18</b><span>trending models on Hugging Face</span></div>
+  </div>
+
+  <section>
+    <div class="head"><h2>Today's risers</h2><span>ranked by star growth since yesterday's snapshot</span></div>
+    <div class="grid"><article class="card">
+<h3><span style="font-weight:700;color:#0c1420">1.</span> <a href="https://github.com/stablyai/orca" rel="noopener">stablyai/orca</a></h3>
+<p>Orca lets you run a fleet of bots with your own subscription (e.g. Claude Code, Grok, Agy, Codex). Available on desktop, mobile and remote runtime.</p>
+<div class="why">Up 6 stars since the last snapshot.</div>
+<div class="row"><span class="pill amber">Agents</span><span class="pill blue">TypeScript</span><span class="pill">agent-ide</span><span class="pill">ai-agents</span><span class="pill">automation</span><span class="pill green">+6 / day</span><span style="margin-left:auto">★ 152.3k · MIT</span></div>
+</article><article class="card">
+<h3><span style="font-weight:700;color:#0c1420">2.</span> <a href="https://github.com/BaaRai/ARTEX" rel="noopener">BaaRai/ARTEX</a></h3>
+<p>ARTEX: AI autonomous penetration testing system. Self-hosted, model-agnostic, evidence-backed findings. Community continuation of Autumn-27/ARTEX, AGPL-3.0.</p>
+<div class="why">Up 4 stars since the last snapshot.</div>
+<div class="row"><span class="pill amber">Agents</span><span class="pill blue">Go</span><span class="pill">ai</span><span class="pill">ai-agents</span><span class="pill">artex</span><span class="pill green">+4 / day</span><span style="margin-left:auto">★ 30.1k · AGPL-3.0</span></div>
+</article><article class="card">
+<h3><span style="font-weight:700;color:#0c1420">3.</span> <a href="https://github.com/affaan-m/ECC" rel="noopener">affaan-m/ECC</a></h3>
+<p>The agent harness performance optimization system. Skills, instincts, memory, security, and research-first development for Claude Code, Codex, Opencode, Cursor and beyond.</p>
+<div class="why">Up 3 stars since the last snapshot.</div>
+<div class="row"><span class="pill amber">Agents</span><span class="pill blue">JavaScript</span><span class="pill">ai-agents</span><span class="pill">anthropic</span><span class="pill">claude</span><span class="pill green">+3 / day</span><span style="margin-left:auto">★ 315.4k · MIT</span></div>
+</article><article class="card">
+<h3><span style="font-weight:700;color:#0c1420">4.</span> <a href="https://github.com/ai-job-search-dev/ai-job-search" rel="noopener">ai-job-search-dev/ai-job-search</a></h3>
+<p>The job search that runs on your machine. AI job application framework built on Claude Code: evaluate postings, tailor CVs, write cover letters, prep interviews. Fork it and own it.</p>
+<div class="why">Up 3 stars since the last snapshot.</div>
+<div class="row"><span class="pill amber">Agents</span><span class="pill blue">Python</span><span class="pill">ai</span><span class="pill">ai-agents</span><span class="pill">career</span><span class="pill green">+3 / day</span><span style="margin-left:auto">★ 74.4k · MIT</span></div>
+</article><article class="card">
+<h3><span style="font-weight:700;color:#0c1420">5.</span> <a href="https://github.com/storytold/craft-anything" rel="noopener">storytold/craft-anything</a></h3>
+<p>Craft Anything: understand how any software works, and craft your own.</p>
+<div class="why">Up 2 stars since the last snapshot.</div>
+<div class="row"><span class="pill amber">Other</span><span class="pill blue">Rust</span><span class="pill green">+2 / day</span><span style="margin-left:auto">★ 47.6k · Apache-2.0</span></div>
+</article><article class="card">
+<h3><span style="font-weight:700;color:#0c1420">6.</span> <a href="https://github.com/heydamir/unslop" rel="noopener">heydamir/unslop</a></h3>
+<p>A Claude skill that turns vibecoded, AI-looking UI into a designed interface</p>
+<div class="why">Up 2 stars since the last snapshot.</div>
+<div class="row"><span class="pill amber">Other</span><span class="pill blue">JavaScript</span><span class="pill green">+2 / day</span><span style="margin-left:auto">★ 25.4k · CC-BY-4.0</span></div>
+</article></div>
+  </section>
+
+  <section>
+    <div class="head"><h2>Fresh launches</h2><span>created in the last 120 days, already getting attention</span></div>
+    <div class="grid"><article class="card">
+<h3><a href="https://github.com/Gathin23/cleanyourtv" rel="noopener">Gathin23/cleanyourtv</a></h3>
+<p>Debloat any Android or Google TV over Wi-Fi and get an Apple TV-style home.</p>
+<div class="why">Young project, 62.7k stars in 47 days.</div>
+<div class="row"><span class="pill amber">Other</span><span class="pill blue">Python</span><span class="pill">adb</span><span class="pill">adblock</span><span class="pill">android-tv</span><span style="margin-left:auto">★ 62.7k · NOASSERTION</span></div>
+</article><article class="card">
+<h3><a href="https://github.com/Niko1221/Strata" rel="noopener">Niko1221/Strata</a></h3>
+<p>Qwen3.8-Flash-Next on any consumer hardware: one-click install for Windows / Linux. Strata inference engine, OpenAI/Anthropic API on localhost, optional image input.</p>
+<div class="why">Young project, 50.1k stars in 70 days.</div>
+<div class="row"><span class="pill amber">LLM tooling</span><span class="pill blue">C++</span><span style="margin-left:auto">★ 50.1k · MIT</span></div>
+</article><article class="card">
+<h3><a href="https://github.com/yetone/magpie" rel="noopener">yetone/magpie</a></h3>
+<p>Pool every plan you pay for — Claude, ChatGPT, Copilot, GLM Coding Plan, Kimi Code and more — and use them in any agent: Claude Code, Codex, Claude Desktop… When one runs out, the next takes</p>
+<div class="why">Young project, 45.0k stars in 71 days.</div>
+<div class="row"><span class="pill amber">Agents</span><span class="pill blue">Go</span><span class="pill">ai-agents</span><span class="pill">chatgpt</span><span class="pill">claude</span><span style="margin-left:auto">★ 45.0k · MIT</span></div>
+</article><article class="card">
+<h3><a href="https://github.com/deepseek-ai/DeepInfer" rel="noopener">deepseek-ai/DeepInfer</a></h3>
+<p>DeepInfer: High-performance, large-scale inference framework for DeepSeek models</p>
+<div class="why">Young project, 27.5k stars in 48 days.</div>
+<div class="row"><span class="pill amber">LLM tooling</span><span class="pill blue">Python</span><span style="margin-left:auto">★ 27.5k · Apache-2.0</span></div>
+</article><article class="card">
+<h3><a href="https://github.com/wheresryan22/anatomy" rel="noopener">wheresryan22/anatomy</a></h3>
+<p>An agent skill for creating detailed, interactive isometric illustrations of real-world machines and complex systems. Generates polished SVGs with optional WebGL shaders and 3D effects.</p>
+<div class="why">Young project, 30.2k stars in 56 days.</div>
+<div class="row"><span class="pill amber">Agents</span><span class="pill blue">JavaScript</span><span class="pill">agent-skill</span><span class="pill">open-source</span><span class="pill">svg</span><span style="margin-left:auto">★ 30.2k · MIT</span></div>
+</article><article class="card">
+<h3><a href="https://github.com/KnifeLemon/Filee" rel="noopener">KnifeLemon/Filee</a></h3>
+<p>Free, open-source file converter. Convert 263 formats offline by drag &amp; drop — images, PDF, Word, Excel, PowerPoint, HWP/HWPX, video, audio, e-books and archives. No upload, no Office ne</p>
+<div class="why">Young project, 33.4k stars in 65 days.</div>
+<div class="row"><span class="pill amber">LLM tooling</span><span class="pill blue">C#</span><span class="pill">audio-converter</span><span class="pill">avalonia</span><span class="pill">batch-conversion</span><span style="margin-left:auto">★ 33.4k · MIT</span></div>
+</article></div>
+  </section>
+
+  <section>
+    <div class="head"><h2>Trending models</h2><span>Hugging Face Hub, sorted by trending score</span></div>
+    <div class="grid"><article class="card">
+<h3>1. <a href="https://huggingface.co/Amazon-FMR/Ergo" rel="noopener">Amazon-FMR/Ergo</a></h3>
+<p>Trending model on the Hugging Face Hub · text generation.</p>
+<div class="row"><span class="pill amber">text generation</span><span class="pill">transformers</span><span class="pill">safetensors</span><span class="pill">ergo</span>
+<span style="margin-left:auto">♥ 1.7k · ⤓ 3.0k</span></div>
+</article><article class="card">
+<h3>2. <a href="https://huggingface.co/baidu/Unlimited-SVG" rel="noopener">baidu/Unlimited-SVG</a></h3>
+<p>Trending model on the Hugging Face Hub · image text to text.</p>
+<div class="row"><span class="pill amber">image text to text</span><span class="pill">transformers</span><span class="pill">safetensors</span><span class="pill">deepseek_vl_v2</span>
+<span style="margin-left:auto">♥ 1.4k · ⤓ 5.6k</span></div>
+</article><article class="card">
+<h3>3. <a href="https://huggingface.co/thinkingmachines/Inkling-2-Mini" rel="noopener">thinkingmachines/Inkling-2-Mini</a></h3>
+<p>Trending model on the Hugging Face Hub · image text to text.</p>
+<div class="row"><span class="pill amber">image text to text</span><span class="pill">transformers</span><span class="pill">safetensors</span><span class="pill">inkling2_loop</span>
+<span style="margin-left:auto">♥ 3.9k · ⤓ 286.8k</span></div>
+</article><article class="card">
+<h3>4. <a href="https://huggingface.co/prism-ml/Ternary-Bonsai-2.5-27B-GGUF" rel="noopener">prism-ml/Ternary-Bonsai-2.5-27B-GGUF</a></h3>
+<p>Trending model on the Hugging Face Hub · text generation.</p>
+<div class="row"><span class="pill amber">text generation</span><span class="pill">llama.cpp</span><span class="pill">gguf</span><span class="pill">ternary</span>
+<span style="margin-left:auto">♥ 1.1k · ⤓ 881.1k</span></div>
+</article><article class="card">
+<h3>5. <a href="https://huggingface.co/kandinskylab/Kandinsky-ImageSR-2.0" rel="noopener">kandinskylab/Kandinsky-ImageSR-2.0</a></h3>
+<p>Trending model on the Hugging Face Hub · image to image.</p>
+<div class="row"><span class="pill amber">image to image</span><span class="pill">diffusers</span><span class="pill">safetensors</span><span class="pill">super-resolution</span>
+<span style="margin-left:auto">♥ 568 · ⤓ 5.5k</span></div>
+</article><article class="card">
+<h3>6. <a href="https://huggingface.co/ISTA-DASLab/Inkling-2-Mini-GSQ-RCO-GGUF" rel="noopener">ISTA-DASLab/Inkling-2-Mini-GSQ-RCO-GGUF</a></h3>
+<p>Trending model on the Hugging Face Hub · text generation.</p>
+<div class="row"><span class="pill amber">text generation</span><span class="pill">gguf</span><span class="pill">gsq</span><span class="pill">rco</span>
+<span style="margin-left:auto">♥ 458 · ⤓ 230.3k</span></div>
+</article></div>
+  </section>
+
+  <section>
+    <div class="head"><h2>New research</h2><span>latest submissions to cs.AI, cs.CL and cs.SE</span></div>
+    <div class="flow"><article class="paper">
+<h3><a href="http://arxiv.org/abs/2612.04228v1" rel="noopener">Synchro: Learning a Unified Video World Model with View-Time Autoregression</a></h3>
+<p>Single-player, multi-player, and source-video-based world exploration share a common challenge in modeling and managing observation context across views and time. We introduce Synchro, a video world model that unifies these settings through view-time autoregression. Synchro generates one video chunk of any view at a time, conditioned on a shared memory of all given and generated observations. This formulation facilit...</p>
+<div class="row"><span class="pill">cs.CV</span><span class="pill">cs.AI</span><span>Zun Wang, Yicong Hong, Chongjian Ge et al.</span><span style="margin-left:auto">2026-12-02</span></div>
+</article><article class="paper">
+<h3><a href="http://arxiv.org/abs/2612.04227v1" rel="noopener">Additive write-time verification corrects early-committed visual errors</a></h3>
+<p>An early mistake during decoding can become a premise for later predictions. Subsequent clauses or turns then stay consistent with that mistake even when the source image or text remains in view, so editing finished text leaves dependent spans corrupted. Here we test how commitment timing shapes error cascades and introduce write-time state verification for diffusion and autoregressive models. Controlled intervention...</p>
+<div class="row"><span class="pill">cs.AI</span><span>Chenxi He, Pietro Liò</span><span style="margin-left:auto">2026-12-02</span></div>
+</article><article class="paper">
+<h3><a href="http://arxiv.org/abs/2612.04222v1" rel="noopener">Generalist Terminal-Use Agents for Event Extraction in Aviation Accident Investigations</a></h3>
+<p>Generalist terminal-use agents can operate over heterogeneous aviation investigation evidence, but converting that evidence into standardized safety codes remains difficult. We evaluate two model backbones across three harnesses on 134 NTSB cases, requiring agents to produce occurrence-code and phase-of-flight-code pairs from raw evidence without a fixed preprocessing pipeline. The strongest system reaches 40.54% tup...</p>
+<div class="row"><span class="pill">cs.AI</span><span>Jaya Adithya Pavuluri, Ming Shen, Ben Zhou et al.</span><span style="margin-left:auto">2026-12-02</span></div>
+</article><article class="paper">
+<h3><a href="http://arxiv.org/abs/2612.04220v1" rel="noopener">StratEdit: Curing Overthinking via 0.3% Weight Edits Without RL</a></h3>
+<p>Long chain-of-thought reasoning models suffer from severe overthinking, which inflates latency and causes repeated self-doubt that triggers looping truncations and self-overturns. Existing decoding truncation and early-exit probes fail to reshape the underlying reasoning rhythm, while online length-penalized reinforcement learning (RL) requires costly verifiers and unstable training. We introduce StratEdit, an RL-fre...</p>
+<div class="row"><span class="pill">cs.LG</span><span class="pill">cs.CL</span><span>Qihong Lin, Xinyu Xie, Huabing Yan et al.</span><span style="margin-left:auto">2026-12-02</span></div>
+</article><article class="paper">
+<h3><a href="http://arxiv.org/abs/2612.04217v1" rel="noopener">Shell or Screen? Benchmarking Personal Assistant Agents on a Computer in Use</a></h3>
+<p>We consider a personal assistant agent that works on the same computer as its user. A request states only part of what the user means. The rest is left to common ground, the knowledge the user assumes the assistant shares. Following the request to the letter can still produce the wrong result. The assistant therefore has to notice the situation on the computer and use it to infer what the user means. We introduce She...</p>
+<div class="row"><span class="pill">cs.AI</span><span class="pill">cs.HC</span><span>Kangjia Zhao, Chenglong Li, Xingwei Qu et al.</span><span style="margin-left:auto">2026-12-02</span></div>
+</article><article class="paper">
+<h3><a href="http://arxiv.org/abs/2612.04177v1" rel="noopener">JeVLM: System 1.5 Made Easy for VLMs</a></h3>
+<p>Recent System 1 models offer fast, intuitive judgments without extended deliberation, while System 2 models rely on autoregressive reasoning in vision-language models (VLMs) to tackle complex problems. Rather than treating these two systems separately, we explore whether a single VLM can leverage its own rapid decisions to steer the reasoning process, combining strong performance and high efficiency within a System 1...</p>
+<div class="row"><span class="pill">cs.CV</span><span class="pill">cs.AI</span><span>Shihua Zhang, Haiquan Lu, Xinchao Wang et al.</span><span style="margin-left:auto">2026-12-02</span></div>
+</article></div>
+  </section>
+
+  <section>
+    <div class="head"><h2>Still shipping</h2><span>large projects with a push in the last ten days</span></div>
+    <div class="grid"><article class="card">
+<h3><a href="https://github.com/public-apis/public-apis" rel="noopener">public-apis/public-apis</a></h3>
+<p>A collective list of free APIs</p>
+<div class="why">Active: last push 2026-12-02.</div>
+<div class="row"><span class="pill amber">Other</span><span class="pill blue">Python</span><span class="pill">api</span><span class="pill">apis</span><span class="pill">dataset</span><span style="margin-left:auto">★ 502.7k · MIT</span></div>
+</article><article class="card">
+<h3><a href="https://github.com/morluto/rea" rel="noopener">morluto/rea</a></h3>
+<p>Reverse engineer anything with agents, from app behavior down to native binaries.</p>
+<div class="why">Up -1 stars since the last snapshot.</div>
+<div class="row"><span class="pill amber">Agents</span><span class="pill blue">TypeScript</span><span class="pill">agent-skills</span><span class="pill">ai</span><span class="pill">android</span><span class="pill green">+-1 / day</span><span style="margin-left:auto">★ 487.5k · MIT</span></div>
+</article><article class="card">
+<h3><a href="https://github.com/freeCodeCamp/freeCodeCamp" rel="noopener">freeCodeCamp/freeCodeCamp</a></h3>
+<p>freeCodeCamp.org's open-source codebase and curriculum. Learn math, programming, and computer science for free.</p>
+<div class="why">Active: last push 2026-12-03.</div>
+<div class="row"><span class="pill amber">Other</span><span class="pill blue">TypeScript</span><span class="pill">careers</span><span class="pill">certification</span><span class="pill">community</span><span style="margin-left:auto">★ 459.9k · BSD-3-Clause</span></div>
+</article></div>
+  </section>
+
+  <section>
+    <div class="note">
+      <h2>How this page is made</h2>
+      <p>One scheduled job queries the GitHub search API (four queries), the Hugging Face Hub API and the arXiv export API, then ranks what it finds and writes this static page, a JSON file and an RSS feed. Star growth is measured against the previous daily snapshot kept in <code>data/snapshots/</code>. Nothing is scraped from HTML, no login is used and no data about visitors is collected.</p>
+      <p style="margin-top:8px;font-size:12px;color:#6b7a91">Archive: <a href="archive/2026-12-03.html">2026-12-03</a></p>
+    </div>
+  </section>
+</div></main>
+
+<footer><div class="wrap">
+  <div>OSS Radar — generated automatically. Repository and model data belong to their owners.</div>
+  <div><a href="https://kirolo-tools.github.io/oss-radar/feed.xml">RSS</a> · <a href="https://kirolo-tools.github.io/oss-radar/sitemap.xml">Sitemap</a> · <a href="https://docs.google.com/forms/d/e/1FAIpQLSerOwWgfkKoXWJzwyXEkSA5ewaXn9NTkUcHrZvS8085U33ZWw/viewform" rel="nofollow noopener">Report a problem</a></div>
+</div></footer>
+</body></html>

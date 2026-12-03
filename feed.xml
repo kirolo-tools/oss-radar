@@ -1,0 +1,45 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<rss version="2.0"><channel>
+<title>OSS Radar — open-source AI &amp; developer tools</title>
+<link>https://kirolo-tools.github.io/oss-radar/</link>
+<description>Rising repositories, trending models and new papers, collected automatically every day.</description>
+<language>en</language>
+<lastBuildDate>2026-12-03T06:00:00Z</lastBuildDate>
+<item><title>stablyai/orca — Orca lets you run a fleet of bots with your own subscription (e.g. Claude Code, Grok, Agy,</title>
+<link>https://github.com/stablyai/orca</link><guid>https://github.com/stablyai/orca</guid><pubDate>Thu, 03 Dec 2026 06:00:00 +0000</pubDate>
+<description>Up 6 stars since the last snapshot. Stars: 152263. Language: TypeScript.</description></item><item><title>BaaRai/ARTEX — ARTEX: AI autonomous penetration testing system. Self-hosted, model-agnostic, evidence-bac</title>
+<link>https://github.com/BaaRai/ARTEX</link><guid>https://github.com/BaaRai/ARTEX</guid><pubDate>Thu, 03 Dec 2026 06:00:00 +0000</pubDate>
+<description>Up 4 stars since the last snapshot. Stars: 30132. Language: Go.</description></item><item><title>affaan-m/ECC — The agent harness performance optimization system. Skills, instincts, memory, security, an</title>
+<link>https://github.com/affaan-m/ECC</link><guid>https://github.com/affaan-m/ECC</guid><pubDate>Thu, 03 Dec 2026 06:00:00 +0000</pubDate>
+<description>Up 3 stars since the last snapshot. Stars: 315429. Language: JavaScript.</description></item><item><title>ai-job-search-dev/ai-job-search — The job search that runs on your machine. AI job application framework built on Claude Cod</title>
+<link>https://github.com/ai-job-search-dev/ai-job-search</link><guid>https://github.com/ai-job-search-dev/ai-job-search</guid><pubDate>Thu, 03 Dec 2026 06:00:00 +0000</pubDate>
+<description>Up 3 stars since the last snapshot. Stars: 74363. Language: Python.</description></item><item><title>storytold/craft-anything — Craft Anything: understand how any software works, and craft your own.</title>
+<link>https://github.com/storytold/craft-anything</link><guid>https://github.com/storytold/craft-anything</guid><pubDate>Thu, 03 Dec 2026 06:00:00 +0000</pubDate>
+<description>Up 2 stars since the last snapshot. Stars: 47590. Language: Rust.</description></item><item><title>heydamir/unslop — A Claude skill that turns vibecoded, AI-looking UI into a designed interface</title>
+<link>https://github.com/heydamir/unslop</link><guid>https://github.com/heydamir/unslop</guid><pubDate>Thu, 03 Dec 2026 06:00:00 +0000</pubDate>
+<description>Up 2 stars since the last snapshot. Stars: 25367. Language: JavaScript.</description></item><item><title>Trending model: Amazon-FMR/Ergo</title>
+<link>https://huggingface.co/Amazon-FMR/Ergo</link><guid>https://huggingface.co/Amazon-FMR/Ergo</guid><pubDate>Thu, 03 Dec 2026 06:00:00 +0000</pubDate>
+<description>Hugging Face trending model. Likes 1691, downloads 3035.</description></item><item><title>Trending model: baidu/Unlimited-SVG</title>
+<link>https://huggingface.co/baidu/Unlimited-SVG</link><guid>https://huggingface.co/baidu/Unlimited-SVG</guid><pubDate>Thu, 03 Dec 2026 06:00:00 +0000</pubDate>
+<description>Hugging Face trending model. Likes 1385, downloads 5610.</description></item><item><title>Trending model: thinkingmachines/Inkling-2-Mini</title>
+<link>https://huggingface.co/thinkingmachines/Inkling-2-Mini</link><guid>https://huggingface.co/thinkingmachines/Inkling-2-Mini</guid><pubDate>Thu, 03 Dec 2026 06:00:00 +0000</pubDate>
+<description>Hugging Face trending model. Likes 3914, downloads 286752.</description></item><item><title>Trending model: prism-ml/Ternary-Bonsai-2.5-27B-GGUF</title>
+<link>https://huggingface.co/prism-ml/Ternary-Bonsai-2.5-27B-GGUF</link><guid>https://huggingface.co/prism-ml/Ternary-Bonsai-2.5-27B-GGUF</guid><pubDate>Thu, 03 Dec 2026 06:00:00 +0000</pubDate>
+<description>Hugging Face trending model. Likes 1085, downloads 881090.</description></item><item><title>Trending model: kandinskylab/Kandinsky-ImageSR-2.0</title>
+<link>https://huggingface.co/kandinskylab/Kandinsky-ImageSR-2.0</link><guid>https://huggingface.co/kandinskylab/Kandinsky-ImageSR-2.0</guid><pubDate>Thu, 03 Dec 2026 06:00:00 +0000</pubDate>
+<description>Hugging Face trending model. Likes 568, downloads 5452.</description></item><item><title>Trending model: ISTA-DASLab/Inkling-2-Mini-GSQ-RCO-GGUF</title>
+<link>https://huggingface.co/ISTA-DASLab/Inkling-2-Mini-GSQ-RCO-GGUF</link><guid>https://huggingface.co/ISTA-DASLab/Inkling-2-Mini-GSQ-RCO-GGUF</guid><pubDate>Thu, 03 Dec 2026 06:00:00 +0000</pubDate>
+<description>Hugging Face trending model. Likes 458, downloads 230289.</description></item><item><title>Synchro: Learning a Unified Video World Model with View-Time Autoregression</title>
+<link>http://arxiv.org/abs/2612.04228v1</link><guid>http://arxiv.org/abs/2612.04228v1</guid><pubDate>2026-12-02T00:00:00Z</pubDate>
+<description>Single-player, multi-player, and source-video-based world exploration share a common challenge in modeling and managing observation context across views and time. We introduce Synchro, a video world model that unifies these settings through view-time autoregression. Synchro generates one video chunk</description></item><item><title>Additive write-time verification corrects early-committed visual errors</title>
+<link>http://arxiv.org/abs/2612.04227v1</link><guid>http://arxiv.org/abs/2612.04227v1</guid><pubDate>2026-12-02T00:00:00Z</pubDate>
+<description>An early mistake during decoding can become a premise for later predictions. Subsequent clauses or turns then stay consistent with that mistake even when the source image or text remains in view, so editing finished text leaves dependent spans corrupted. Here we test how commitment timing shapes err</description></item><item><title>Generalist Terminal-Use Agents for Event Extraction in Aviation Accident Investigations</title>
+<link>http://arxiv.org/abs/2612.04222v1</link><guid>http://arxiv.org/abs/2612.04222v1</guid><pubDate>2026-12-02T00:00:00Z</pubDate>
+<description>Generalist terminal-use agents can operate over heterogeneous aviation investigation evidence, but converting that evidence into standardized safety codes remains difficult. We evaluate two model backbones across three harnesses on 134 NTSB cases, requiring agents to produce occurrence-code and phas</description></item><item><title>StratEdit: Curing Overthinking via 0.3% Weight Edits Without RL</title>
+<link>http://arxiv.org/abs/2612.04220v1</link><guid>http://arxiv.org/abs/2612.04220v1</guid><pubDate>2026-12-02T00:00:00Z</pubDate>
+<description>Long chain-of-thought reasoning models suffer from severe overthinking, which inflates latency and causes repeated self-doubt that triggers looping truncations and self-overturns. Existing decoding truncation and early-exit probes fail to reshape the underlying reasoning rhythm, while online length-</description></item><item><title>Shell or Screen? Benchmarking Personal Assistant Agents on a Computer in Use</title>
+<link>http://arxiv.org/abs/2612.04217v1</link><guid>http://arxiv.org/abs/2612.04217v1</guid><pubDate>2026-12-02T00:00:00Z</pubDate>
+<description>We consider a personal assistant agent that works on the same computer as its user. A request states only part of what the user means. The rest is left to common ground, the knowledge the user assumes the assistant shares. Following the request to the letter can still produce the wrong result. The a</description></item><item><title>JeVLM: System 1.5 Made Easy for VLMs</title>
+<link>http://arxiv.org/abs/2612.04177v1</link><guid>http://arxiv.org/abs/2612.04177v1</guid><pubDate>2026-12-02T00:00:00Z</pubDate>
+<description>Recent System 1 models offer fast, intuitive judgments without extended deliberation, while System 2 models rely on autoregressive reasoning in vision-language models (VLMs) to tackle complex problems. Rather than treating these two systems separately, we explore whether a single VLM can leverage it</description></item>
+</channel></rss>
