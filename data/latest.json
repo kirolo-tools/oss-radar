@@ -1,208 +1,10 @@
 {
- "date": "2026-12-03",
- "generated_at": "2026-12-03T04:50:42Z",
+ "date": "2026-12-04",
+ "generated_at": "2026-12-03T22:23:48Z",
  "version": "1.0.0",
  "repo_total": 70,
  "repos": {
-  "fresh": [
-   {
-    "source": "github",
-    "name": "Gathin23/cleanyourtv",
-    "url": "https://github.com/Gathin23/cleanyourtv",
-    "description": "Debloat any Android or Google TV over Wi-Fi and get an Apple TV-style home.",
-    "language": "Python",
-    "stars": 62661,
-    "forks": 8302,
-    "issues": 183,
-    "created": "2026-10-17",
-    "pushed": "2026-12-01",
-    "age_days": 47,
-    "topics": [
-     "adb",
-     "adblock",
-     "android-tv",
-     "android-tv-launcher"
-    ],
-    "license": "NOASSERTION",
-    "velocity": 1333.21,
-    "steady": false,
-    "growth": 0
-   },
-   {
-    "source": "github",
-    "name": "Niko1221/Strata",
-    "url": "https://github.com/Niko1221/Strata",
-    "description": "Qwen3.8-Flash-Next on any consumer hardware: one-click install for Windows / Linux. Strata inference engine, OpenAI/Anthropic API on localhost, optional image input.",
-    "language": "C++",
-    "stars": 50142,
-    "forks": 5707,
-    "issues": 1731,
-    "created": "2026-09-24",
-    "pushed": "2026-12-02",
-    "age_days": 70,
-    "topics": [],
-    "license": "MIT",
-    "velocity": 716.31,
-    "steady": false,
-    "growth": 0
-   },
-   {
-    "source": "github",
-    "name": "yetone/magpie",
-    "url": "https://github.com/yetone/magpie",
-    "description": "Pool every plan you pay for — Claude, ChatGPT, Copilot, GLM Coding Plan, Kimi Code and more — and use them in any agent: Claude Code, Codex, Claude Desktop… When one runs out, the next takes over.",
-    "language": "Go",
-    "stars": 45021,
-    "forks": 4136,
-    "issues": 5890,
-    "created": "2026-09-23",
-    "pushed": "2026-12-03",
-    "age_days": 71,
-    "topics": [
-     "ai-agents",
-     "chatgpt",
-     "claude",
-     "claude-code"
-    ],
-    "license": "MIT",
-    "velocity": 634.1,
-    "steady": false,
-    "growth": 0
-   },
-   {
-    "source": "github",
-    "name": "deepseek-ai/DeepInfer",
-    "url": "https://github.com/deepseek-ai/DeepInfer",
-    "description": "DeepInfer: High-performance, large-scale inference framework for DeepSeek models",
-    "language": "Python",
-    "stars": 27539,
-    "forks": 3390,
-    "issues": 314,
-    "created": "2026-10-16",
-    "pushed": "2026-12-02",
-    "age_days": 48,
-    "topics": [],
-    "license": "Apache-2.0",
-    "velocity": 573.73,
-    "steady": false,
-    "growth": 0
-   },
-   {
-    "source": "github",
-    "name": "wheresryan22/anatomy",
-    "url": "https://github.com/wheresryan22/anatomy",
-    "description": "An agent skill for creating detailed, interactive isometric illustrations of real-world machines and complex systems. Generates polished SVGs with optional WebGL shaders and 3D effects.",
-    "language": "JavaScript",
-    "stars": 30233,
-    "forks": 2581,
-    "issues": 72,
-    "created": "2026-10-08",
-    "pushed": "2026-10-18",
-    "age_days": 56,
-    "topics": [
-     "agent-skill",
-     "open-source",
-     "svg",
-     "vizualization"
-    ],
-    "license": "MIT",
-    "velocity": 539.88,
-    "steady": false,
-    "growth": 0
-   },
-   {
-    "source": "github",
-    "name": "KnifeLemon/Filee",
-    "url": "https://github.com/KnifeLemon/Filee",
-    "description": "Free, open-source file converter. Convert 263 formats offline by drag & drop — images, PDF, Word, Excel, PowerPoint, HWP/HWPX, video, audio, e-books and archives. No upload, no Office needed.",
-    "language": "C#",
-    "stars": 33406,
-    "forks": 1921,
-    "issues": 161,
-    "created": "2026-09-29",
-    "pushed": "2026-12-03",
-    "age_days": 65,
-    "topics": [
-     "audio-converter",
-     "avalonia",
-     "batch-conversion",
-     "converter"
-    ],
-    "license": "MIT",
-    "velocity": 513.94,
-    "steady": false,
-    "growth": 0
-   },
-   {
-    "source": "github",
-    "name": "NandhaKishorM/laya",
-    "url": "https://github.com/NandhaKishorM/laya",
-    "description": "Non-autoregressive System 1 decision engine. Typed choice, score and yes/no decisions over any text in a single forward pass, in 100+ languages, with a router that picks the right checkpoint per request.",
-    "language": "Python",
-    "stars": 36146,
-    "forks": 3232,
-    "issues": 115,
-    "created": "2026-09-18",
-    "pushed": "2026-12-02",
-    "age_days": 76,
-    "topics": [
-     "calibration",
-     "classification",
-     "decision-model",
-     "huggingface"
-    ],
-    "license": "Apache-2.0",
-    "velocity": 475.61,
-    "steady": false,
-    "growth": 0
-   },
-   {
-    "source": "github",
-    "name": "google/elephant-goldfish-model",
-    "url": "https://github.com/google/elephant-goldfish-model",
-    "description": "Open-source plugin for designing and reviewing software with agents",
-    "language": "Python",
-    "stars": 24615,
-    "forks": 1823,
-    "issues": 139,
-    "created": "2026-09-13",
-    "pushed": "2026-12-03",
-    "age_days": 81,
-    "topics": [
-     "agent-skills",
-     "ai-agents",
-     "antigravity",
-     "claude-code"
-    ],
-    "license": "Apache-2.0",
-    "velocity": 303.89,
-    "steady": false,
-    "growth": 0
-   },
-   {
-    "source": "github",
-    "name": "l0ng-ai/openidea",
-    "url": "https://github.com/l0ng-ai/openidea",
-    "description": "The IDE you know, rebuilt in Rust. IntelliJ IDEA–style keymap, tool windows and search-everywhere in a fast native app: editor, code insight, debugger, Git, terminal, database and HTTP clients for 60+ languages.",
-    "language": "TypeScript",
-    "stars": 12009,
-    "forks": 1144,
-    "issues": 303,
-    "created": "2026-10-21",
-    "pushed": "2026-12-03",
-    "age_days": 43,
-    "topics": [
-     "code-editor",
-     "cross-platform",
-     "dap",
-     "database-client"
-    ],
-    "license": "Apache-2.0",
-    "velocity": 279.28,
-    "steady": false,
-    "growth": 0
-   }
-  ],
+  "fresh": [],
   "risers": [
    {
     "source": "github",
@@ -210,12 +12,12 @@
     "url": "https://github.com/stablyai/orca",
     "description": "Orca lets you run a fleet of bots with your own subscription (e.g. Claude Code, Grok, Agy, Codex). Available on desktop, mobile and remote runtime.",
     "language": "TypeScript",
-    "stars": 152263,
-    "forks": 9780,
-    "issues": 10471,
+    "stars": 154106,
+    "forks": 9889,
+    "issues": 10662,
     "created": "2026-03-17",
     "pushed": "2026-12-03",
-    "age_days": 261,
+    "age_days": 262,
     "topics": [
      "agent-ide",
      "ai-agents",
@@ -223,9 +25,9 @@
      "bot"
     ],
     "license": "MIT",
-    "velocity": 583.38,
+    "velocity": 588.19,
     "steady": false,
-    "growth": 6
+    "growth": 1843
    },
    {
     "source": "github",
@@ -233,12 +35,12 @@
     "url": "https://github.com/BaaRai/ARTEX",
     "description": "ARTEX: AI autonomous penetration testing system. Self-hosted, model-agnostic, evidence-backed findings. Community continuation of Autumn-27/ARTEX, AGPL-3.0.",
     "language": "Go",
-    "stars": 30132,
-    "forks": 10832,
-    "issues": 76,
+    "stars": 31131,
+    "forks": 11133,
+    "issues": 95,
     "created": "2026-10-08",
     "pushed": "2026-12-03",
-    "age_days": 56,
+    "age_days": 57,
     "topics": [
      "ai",
      "ai-agents",
@@ -246,116 +48,9 @@
      "autonomous-agents"
     ],
     "license": "AGPL-3.0",
-    "velocity": 538.07,
+    "velocity": 546.16,
     "steady": false,
-    "growth": 4
-   },
-   {
-    "source": "github",
-    "name": "affaan-m/ECC",
-    "url": "https://github.com/affaan-m/ECC",
-    "description": "The agent harness performance optimization system. Skills, instincts, memory, security, and research-first development for Claude Code, Codex, Opencode, Cursor and beyond.",
-    "language": "JavaScript",
-    "stars": 315429,
-    "forks": 46224,
-    "issues": 265,
-    "created": "2026-01-18",
-    "pushed": "2026-12-01",
-    "age_days": 319,
-    "topics": [
-     "ai-agents",
-     "anthropic",
-     "claude",
-     "claude-code"
-    ],
-    "license": "MIT",
-    "velocity": 988.81,
-    "steady": false,
-    "growth": 3
-   },
-   {
-    "source": "github",
-    "name": "ai-job-search-dev/ai-job-search",
-    "url": "https://github.com/ai-job-search-dev/ai-job-search",
-    "description": "The job search that runs on your machine. AI job application framework built on Claude Code: evaluate postings, tailor CVs, write cover letters, prep interviews. Fork it and own it.",
-    "language": "Python",
-    "stars": 74363,
-    "forks": 23693,
-    "issues": 19,
-    "created": "2026-03-18",
-    "pushed": "2026-12-02",
-    "age_days": 260,
-    "topics": [
-     "ai",
-     "ai-agents",
-     "career",
-     "claude-code"
-    ],
-    "license": "MIT",
-    "velocity": 286.01,
-    "steady": false,
-    "growth": 3
-   },
-   {
-    "source": "github",
-    "name": "storytold/craft-anything",
-    "url": "https://github.com/storytold/craft-anything",
-    "description": "Craft Anything: understand how any software works, and craft your own.",
-    "language": "Rust",
-    "stars": 47590,
-    "forks": 9402,
-    "issues": 557,
-    "created": "2026-10-31",
-    "pushed": "2026-12-02",
-    "age_days": 33,
-    "topics": [],
-    "license": "Apache-2.0",
-    "velocity": 1442.12,
-    "steady": false,
-    "growth": 2
-   },
-   {
-    "source": "github",
-    "name": "heydamir/unslop",
-    "url": "https://github.com/heydamir/unslop",
-    "description": "A Claude skill that turns vibecoded, AI-looking UI into a designed interface",
-    "language": "JavaScript",
-    "stars": 25367,
-    "forks": 1637,
-    "issues": 31,
-    "created": "2026-10-29",
-    "pushed": "2026-11-15",
-    "age_days": 35,
-    "topics": [],
-    "license": "CC-BY-4.0",
-    "velocity": 724.77,
-    "steady": false,
-    "growth": 2
-   }
-  ],
-  "steady": [
-   {
-    "source": "github",
-    "name": "public-apis/public-apis",
-    "url": "https://github.com/public-apis/public-apis",
-    "description": "A collective list of free APIs",
-    "language": "Python",
-    "stars": 502682,
-    "forks": 56721,
-    "issues": 3123,
-    "created": "2016-03-20",
-    "pushed": "2026-12-02",
-    "age_days": 3910,
-    "topics": [
-     "api",
-     "apis",
-     "dataset",
-     "development"
-    ],
-    "license": "MIT",
-    "velocity": 128.56,
-    "steady": true,
-    "growth": 0
+    "growth": 999
    },
    {
     "source": "github",
@@ -363,12 +58,12 @@
     "url": "https://github.com/morluto/rea",
     "description": "Reverse engineer anything with agents, from app behavior down to native binaries.",
     "language": "TypeScript",
-    "stars": 487544,
-    "forks": 117994,
-    "issues": 1177,
+    "stars": 488470,
+    "forks": 118126,
+    "issues": 1190,
     "created": "2026-04-14",
     "pushed": "2026-12-03",
-    "age_days": 233,
+    "age_days": 234,
     "topics": [
      "agent-skills",
      "ai",
@@ -376,34 +71,76 @@
      "claude-code"
     ],
     "license": "MIT",
-    "velocity": 2092.46,
+    "velocity": 2087.48,
     "steady": true,
-    "growth": -1
+    "growth": 926
    },
    {
     "source": "github",
-    "name": "freeCodeCamp/freeCodeCamp",
-    "url": "https://github.com/freeCodeCamp/freeCodeCamp",
-    "description": "freeCodeCamp.org's open-source codebase and curriculum. Learn math, programming, and computer science for free.",
-    "language": "TypeScript",
-    "stars": 459878,
-    "forks": 47358,
-    "issues": 151,
-    "created": "2014-12-24",
-    "pushed": "2026-12-03",
-    "age_days": 4362,
+    "name": "obra/superpowers",
+    "url": "https://github.com/obra/superpowers",
+    "description": "An agentic skills framework & software development methodology that works.",
+    "language": "Shell",
+    "stars": 332216,
+    "forks": 29722,
+    "issues": 389,
+    "created": "2025-10-09",
+    "pushed": "2026-11-28",
+    "age_days": 421,
     "topics": [
-     "careers",
-     "certification",
-     "community",
-     "curriculum"
+     "ai",
+     "brainstorming",
+     "coding",
+     "obra"
     ],
-    "license": "BSD-3-Clause",
-    "velocity": 105.43,
+    "license": "MIT",
+    "velocity": 789.11,
     "steady": true,
-    "growth": 0
+    "growth": 622
+   },
+   {
+    "source": "github",
+    "name": "mattpocock/skills",
+    "url": "https://github.com/mattpocock/skills",
+    "description": "Skills for Real Engineers. Straight from my .agents directory.",
+    "language": "Shell",
+    "stars": 338564,
+    "forks": 28556,
+    "issues": 254,
+    "created": "2026-02-03",
+    "pushed": "2026-12-03",
+    "age_days": 304,
+    "topics": [],
+    "license": "MIT",
+    "velocity": 1113.7,
+    "steady": true,
+    "growth": 538
+   },
+   {
+    "source": "github",
+    "name": "DietrichGebert/ponytail",
+    "url": "https://github.com/DietrichGebert/ponytail",
+    "description": "Makes your AI agent think like the laziest senior dev in the room. The best code is the code you never wrote.",
+    "language": "JavaScript",
+    "stars": 204271,
+    "forks": 11730,
+    "issues": 375,
+    "created": "2026-06-12",
+    "pushed": "2026-11-22",
+    "age_days": 175,
+    "topics": [
+     "agent-skills",
+     "ai-agents",
+     "claude",
+     "claude-code"
+    ],
+    "license": "MIT",
+    "velocity": 1167.26,
+    "steady": false,
+    "growth": 511
    }
   ],
+  "steady": [],
   "has_growth": true
  },
  "models": [
@@ -413,9 +150,9 @@
    "name": "Amazon-FMR/Ergo",
    "url": "https://huggingface.co/Amazon-FMR/Ergo",
    "task": "text-generation",
-   "downloads": 3035,
-   "likes": 1691,
-   "trending": 1458,
+   "downloads": 10312,
+   "likes": 1994,
+   "trending": 1673,
    "tags": [
     "transformers",
     "safetensors",
@@ -431,9 +168,9 @@
    "name": "baidu/Unlimited-SVG",
    "url": "https://huggingface.co/baidu/Unlimited-SVG",
    "task": "image-text-to-text",
-   "downloads": 5610,
-   "likes": 1385,
-   "trending": 1165,
+   "downloads": 20060,
+   "likes": 1580,
+   "trending": 1328,
    "tags": [
     "transformers",
     "safetensors",
@@ -449,9 +186,9 @@
    "name": "thinkingmachines/Inkling-2-Mini",
    "url": "https://huggingface.co/thinkingmachines/Inkling-2-Mini",
    "task": "image-text-to-text",
-   "downloads": 286752,
-   "likes": 3914,
-   "trending": 903,
+   "downloads": 300528,
+   "likes": 4019,
+   "trending": 847,
    "tags": [
     "transformers",
     "safetensors",
@@ -467,9 +204,9 @@
    "name": "prism-ml/Ternary-Bonsai-2.5-27B-GGUF",
    "url": "https://huggingface.co/prism-ml/Ternary-Bonsai-2.5-27B-GGUF",
    "task": "text-generation",
-   "downloads": 881090,
-   "likes": 1085,
-   "trending": 638,
+   "downloads": 962541,
+   "likes": 1166,
+   "trending": 562,
    "tags": [
     "llama.cpp",
     "gguf",
@@ -485,9 +222,9 @@
    "name": "kandinskylab/Kandinsky-ImageSR-2.0",
    "url": "https://huggingface.co/kandinskylab/Kandinsky-ImageSR-2.0",
    "task": "image-to-image",
-   "downloads": 5452,
-   "likes": 568,
-   "trending": 482,
+   "downloads": 7870,
+   "likes": 650,
+   "trending": 460,
    "tags": [
     "diffusers",
     "safetensors",
@@ -500,44 +237,12 @@
   {
    "source": "huggingface",
    "kind": "model",
-   "name": "ISTA-DASLab/Inkling-2-Mini-GSQ-RCO-GGUF",
-   "url": "https://huggingface.co/ISTA-DASLab/Inkling-2-Mini-GSQ-RCO-GGUF",
-   "task": "text-generation",
-   "downloads": 230289,
-   "likes": 458,
-   "trending": 393,
-   "tags": [
-    "gguf",
-    "gsq",
-    "rco",
-    "quantization",
-    "mixed-precision"
-   ],
-   "created": "2026-11-26"
-  },
-  {
-   "source": "huggingface",
-   "kind": "model",
-   "name": "SulphurAI/Sulphur-3",
-   "url": "https://huggingface.co/SulphurAI/Sulphur-3",
-   "task": "",
-   "downloads": 1105896,
-   "likes": 1343,
-   "trending": 370,
-   "tags": [
-    "minimax-h3"
-   ],
-   "created": "2026-10-31"
-  },
-  {
-   "source": "huggingface",
-   "kind": "model",
    "name": "Lightricks/LTX-2.5",
    "url": "https://huggingface.co/Lightricks/LTX-2.5",
    "task": "image-to-video",
-   "downloads": 3059203,
-   "likes": 13791,
-   "trending": 358,
+   "downloads": 3030400,
+   "likes": 13926,
+   "trending": 362,
    "tags": [
     "diffusion-single-file",
     "image-to-video",
@@ -550,20 +255,20 @@
   {
    "source": "huggingface",
    "kind": "model",
-   "name": "unsloth/Inkling-2-Mini-GGUF",
-   "url": "https://huggingface.co/unsloth/Inkling-2-Mini-GGUF",
-   "task": "image-text-to-text",
-   "downloads": 4862336,
-   "likes": 1707,
-   "trending": 342,
+   "name": "ISTA-DASLab/Inkling-2-Mini-GSQ-RCO-GGUF",
+   "url": "https://huggingface.co/ISTA-DASLab/Inkling-2-Mini-GSQ-RCO-GGUF",
+   "task": "text-generation",
+   "downloads": 261617,
+   "likes": 504,
+   "trending": 352,
    "tags": [
     "gguf",
-    "conversational",
-    "image-text-to-text",
-    "moe",
-    "unsloth"
+    "gsq",
+    "rco",
+    "quantization",
+    "mixed-precision"
    ],
-   "created": "2026-11-20"
+   "created": "2026-11-26"
   },
   {
    "source": "huggingface",
@@ -571,9 +276,9 @@
    "name": "ibm-granite/granite-docling-v2-2b",
    "url": "https://huggingface.co/ibm-granite/granite-docling-v2-2b",
    "task": "image-text-to-text",
-   "downloads": 3088,
-   "likes": 335,
-   "trending": 281,
+   "downloads": 6054,
+   "likes": 409,
+   "trending": 325,
    "tags": [
     "transformers",
     "safetensors",
@@ -589,9 +294,9 @@
    "name": "google/cellgemma-e4b",
    "url": "https://huggingface.co/google/cellgemma-e4b",
    "task": "text-generation",
-   "downloads": 1544,
-   "likes": 327,
-   "trending": 269,
+   "downloads": 6108,
+   "likes": 412,
+   "trending": 313,
    "tags": [
     "transformers",
     "safetensors",
@@ -604,20 +309,34 @@
   {
    "source": "huggingface",
    "kind": "model",
-   "name": "inclusionAI/Ming-Image-0.2-Design",
-   "url": "https://huggingface.co/inclusionAI/Ming-Image-0.2-Design",
-   "task": "text-to-image",
-   "downloads": 1979,
-   "likes": 312,
-   "trending": 265,
+   "name": "SulphurAI/Sulphur-3",
+   "url": "https://huggingface.co/SulphurAI/Sulphur-3",
+   "task": "",
+   "downloads": 1189108,
+   "likes": 1390,
+   "trending": 308,
    "tags": [
-    "custom",
-    "diffusers",
-    "safetensors",
-    "bailingmm_moe_v2_lite",
-    "text-to-image"
+    "minimax-h3"
    ],
-   "created": "2026-11-25"
+   "created": "2026-10-31"
+  },
+  {
+   "source": "huggingface",
+   "kind": "model",
+   "name": "unsloth/Inkling-2-Mini-GGUF",
+   "url": "https://huggingface.co/unsloth/Inkling-2-Mini-GGUF",
+   "task": "image-text-to-text",
+   "downloads": 5151924,
+   "likes": 1757,
+   "trending": 295,
+   "tags": [
+    "gguf",
+    "conversational",
+    "image-text-to-text",
+    "moe",
+    "unsloth"
+   ],
+   "created": "2026-11-20"
   },
   {
    "source": "huggingface",
@@ -625,9 +344,9 @@
    "name": "mistralai/Mistral-Multimodal-Embed-1B",
    "url": "https://huggingface.co/mistralai/Mistral-Multimodal-Embed-1B",
    "task": "feature-extraction",
-   "downloads": 3636,
-   "likes": 293,
-   "trending": 253,
+   "downloads": 5017,
+   "likes": 347,
+   "trending": 270,
    "tags": [
     "transformers",
     "safetensors",
@@ -640,48 +359,12 @@
   {
    "source": "huggingface",
    "kind": "model",
-   "name": "nvidia/Nemotron-Labs-Image-30B-A3B",
-   "url": "https://huggingface.co/nvidia/Nemotron-Labs-Image-30B-A3B",
-   "task": "text-to-image",
-   "downloads": 3488,
-   "likes": 463,
-   "trending": 246,
-   "tags": [
-    "transformers",
-    "safetensors",
-    "nemotron_h",
-    "text-generation",
-    "nvidia"
-   ],
-   "created": "2026-09-24"
-  },
-  {
-   "source": "huggingface",
-   "kind": "model",
-   "name": "Qwen/Qwen3.8-27B",
-   "url": "https://huggingface.co/Qwen/Qwen3.8-27B",
-   "task": "image-text-to-text",
-   "downloads": 4794947,
-   "likes": 20818,
-   "trending": 238,
-   "tags": [
-    "transformers",
-    "safetensors",
-    "qwen3_5",
-    "image-text-to-text",
-    "conversational"
-   ],
-   "created": "2026-08-05"
-  },
-  {
-   "source": "huggingface",
-   "kind": "model",
    "name": "poseljacob/Inkling-2-Mini-tweet-v5",
    "url": "https://huggingface.co/poseljacob/Inkling-2-Mini-tweet-v5",
    "task": "",
    "downloads": 0,
-   "likes": 279,
-   "trending": 231,
+   "likes": 325,
+   "trending": 251,
    "tags": [
     "safetensors",
     "inkling-2-mini",
@@ -694,12 +377,84 @@
   {
    "source": "huggingface",
    "kind": "model",
+   "name": "Qwen/Qwen3.8-27B",
+   "url": "https://huggingface.co/Qwen/Qwen3.8-27B",
+   "task": "image-text-to-text",
+   "downloads": 4634656,
+   "likes": 20895,
+   "trending": 241,
+   "tags": [
+    "transformers",
+    "safetensors",
+    "qwen3_5",
+    "image-text-to-text",
+    "conversational"
+   ],
+   "created": "2026-08-05"
+  },
+  {
+   "source": "huggingface",
+   "kind": "model",
+   "name": "inclusionAI/Ming-Image-0.2-Design",
+   "url": "https://huggingface.co/inclusionAI/Ming-Image-0.2-Design",
+   "task": "text-to-image",
+   "downloads": 2443,
+   "likes": 368,
+   "trending": 232,
+   "tags": [
+    "custom",
+    "diffusers",
+    "safetensors",
+    "bailingmm_moe_v2_lite",
+    "text-to-image"
+   ],
+   "created": "2026-11-25"
+  },
+  {
+   "source": "huggingface",
+   "kind": "model",
+   "name": "openbmb/MiniCPM5-15B-A2.5B",
+   "url": "https://huggingface.co/openbmb/MiniCPM5-15B-A2.5B",
+   "task": "text-generation",
+   "downloads": 15,
+   "likes": 273,
+   "trending": 224,
+   "tags": [
+    "transformers",
+    "safetensors",
+    "minicpm5_moe",
+    "text-generation",
+    "minicpm"
+   ],
+   "created": "2026-11-18"
+  },
+  {
+   "source": "huggingface",
+   "kind": "model",
+   "name": "LumineResearch/Lumine2",
+   "url": "https://huggingface.co/LumineResearch/Lumine2",
+   "task": "image-text-to-text",
+   "downloads": 1208,
+   "likes": 284,
+   "trending": 205,
+   "tags": [
+    "safetensors",
+    "qwen3_5",
+    "game-agent",
+    "generalist-agent",
+    "keyboard-and-mouse"
+   ],
+   "created": "2026-12-02"
+  },
+  {
+   "source": "huggingface",
+   "kind": "model",
    "name": "facebook/sam-3d-body-dinov3",
    "url": "https://huggingface.co/facebook/sam-3d-body-dinov3",
    "task": "",
-   "downloads": 24957,
-   "likes": 2206,
-   "trending": 198,
+   "downloads": 25805,
+   "likes": 2279,
+   "trending": 201,
    "tags": [
     "sam-3d-body",
     "sam-3d",
@@ -708,215 +463,9 @@
     "meta"
    ],
    "created": "2025-11-17"
-  },
-  {
-   "source": "huggingface",
-   "kind": "model",
-   "name": "sand-ai/MAGI-2-preview",
-   "url": "https://huggingface.co/sand-ai/MAGI-2-preview",
-   "task": "image-text-to-video",
-   "downloads": 0,
-   "likes": 428,
-   "trending": 193,
-   "tags": [
-    "safetensors",
-    "text-to-video",
-    "image-to-video",
-    "image-text-to-video",
-    "text-to-audio-video"
-   ],
-   "created": "2026-08-03"
   }
  ],
- "papers": [
-  {
-   "source": "arxiv",
-   "title": "Synchro: Learning a Unified Video World Model with View-Time Autoregression",
-   "url": "http://arxiv.org/abs/2612.04228v1",
-   "abstract": "Single-player, multi-player, and source-video-based world exploration share a common challenge in modeling and managing observation context across views and time. We introduce Synchro, a video world model that unifies these settings through view-time autoregression. Synchro generates one video chunk of any view at a time, conditioned on a shared memory of all given and generated observations. This formulation facilit...",
-   "published": "2026-12-02",
-   "authors": [
-    "Zun Wang",
-    "Yicong Hong",
-    "Chongjian Ge"
-   ],
-   "categories": [
-    "cs.CV",
-    "cs.AI"
-   ]
-  },
-  {
-   "source": "arxiv",
-   "title": "Additive write-time verification corrects early-committed visual errors",
-   "url": "http://arxiv.org/abs/2612.04227v1",
-   "abstract": "An early mistake during decoding can become a premise for later predictions. Subsequent clauses or turns then stay consistent with that mistake even when the source image or text remains in view, so editing finished text leaves dependent spans corrupted. Here we test how commitment timing shapes error cascades and introduce write-time state verification for diffusion and autoregressive models. Controlled intervention...",
-   "published": "2026-12-02",
-   "authors": [
-    "Chenxi He",
-    "Pietro Liò"
-   ],
-   "categories": [
-    "cs.AI"
-   ]
-  },
-  {
-   "source": "arxiv",
-   "title": "Generalist Terminal-Use Agents for Event Extraction in Aviation Accident Investigations",
-   "url": "http://arxiv.org/abs/2612.04222v1",
-   "abstract": "Generalist terminal-use agents can operate over heterogeneous aviation investigation evidence, but converting that evidence into standardized safety codes remains difficult. We evaluate two model backbones across three harnesses on 134 NTSB cases, requiring agents to produce occurrence-code and phase-of-flight-code pairs from raw evidence without a fixed preprocessing pipeline. The strongest system reaches 40.54% tup...",
-   "published": "2026-12-02",
-   "authors": [
-    "Jaya Adithya Pavuluri",
-    "Ming Shen",
-    "Ben Zhou"
-   ],
-   "categories": [
-    "cs.AI"
-   ]
-  },
-  {
-   "source": "arxiv",
-   "title": "StratEdit: Curing Overthinking via 0.3% Weight Edits Without RL",
-   "url": "http://arxiv.org/abs/2612.04220v1",
-   "abstract": "Long chain-of-thought reasoning models suffer from severe overthinking, which inflates latency and causes repeated self-doubt that triggers looping truncations and self-overturns. Existing decoding truncation and early-exit probes fail to reshape the underlying reasoning rhythm, while online length-penalized reinforcement learning (RL) requires costly verifiers and unstable training. We introduce StratEdit, an RL-fre...",
-   "published": "2026-12-02",
-   "authors": [
-    "Qihong Lin",
-    "Xinyu Xie",
-    "Huabing Yan"
-   ],
-   "categories": [
-    "cs.LG",
-    "cs.CL"
-   ]
-  },
-  {
-   "source": "arxiv",
-   "title": "Shell or Screen? Benchmarking Personal Assistant Agents on a Computer in Use",
-   "url": "http://arxiv.org/abs/2612.04217v1",
-   "abstract": "We consider a personal assistant agent that works on the same computer as its user. A request states only part of what the user means. The rest is left to common ground, the knowledge the user assumes the assistant shares. Following the request to the letter can still produce the wrong result. The assistant therefore has to notice the situation on the computer and use it to infer what the user means. We introduce She...",
-   "published": "2026-12-02",
-   "authors": [
-    "Kangjia Zhao",
-    "Chenglong Li",
-    "Xingwei Qu"
-   ],
-   "categories": [
-    "cs.AI",
-    "cs.HC",
-    "cs.SE"
-   ]
-  },
-  {
-   "source": "arxiv",
-   "title": "JeVLM: System 1.5 Made Easy for VLMs",
-   "url": "http://arxiv.org/abs/2612.04177v1",
-   "abstract": "Recent System 1 models offer fast, intuitive judgments without extended deliberation, while System 2 models rely on autoregressive reasoning in vision-language models (VLMs) to tackle complex problems. Rather than treating these two systems separately, we explore whether a single VLM can leverage its own rapid decisions to steer the reasoning process, combining strong performance and high efficiency within a System 1...",
-   "published": "2026-12-02",
-   "authors": [
-    "Shihua Zhang",
-    "Haiquan Lu",
-    "Xinchao Wang"
-   ],
-   "categories": [
-    "cs.CV",
-    "cs.AI"
-   ]
-  },
-  {
-   "source": "arxiv",
-   "title": "Fast and Adaptive Visual Memory for Video and World Models",
-   "url": "http://arxiv.org/abs/2612.04174v1",
-   "abstract": "We present CodecMem, a fast (100+ fps) and adaptive codec for long-context video and world models. We introduce the first motion-compensated tubelet codec designed for generative video models: to encode an observation, it warps its own reconstruction of the previous frame with estimated flow and stores additional multi-scale tubelets only where this warping fails. We condition video models on this codec memory, which...",
-   "published": "2026-12-02",
-   "authors": [
-    "Liyuan Zhu",
-    "Chao Liu",
-    "Julius Berner"
-   ],
-   "categories": [
-    "cs.CV",
-    "cs.AI"
-   ]
-  },
-  {
-   "source": "arxiv",
-   "title": "CrossIRT: From Fragmented Agent Leaderboards to Transferable Process Signals",
-   "url": "http://arxiv.org/abs/2612.04148v1",
-   "abstract": "The rapid growth of agent benchmarks has produced increasingly fragmented leaderboards, raising a central measurement question: which benchmark signals reflect only task-specific competence, and which remain informative across evaluation regimes? We introduce CrossIRT, an Item Response Theory (IRT) framework that evaluates benchmark signals through two complementary criteria: local criterion validity and cross-benchm...",
-   "published": "2026-12-02",
-   "authors": [
-    "Beiduo Chen",
-    "Muxi Chen",
-    "Chenchen Zhao"
-   ],
-   "categories": [
-    "cs.AI"
-   ]
-  },
-  {
-   "source": "arxiv",
-   "title": "Assessing the Robustness of LLM-Based Oracles for Blockchain-Based Services",
-   "url": "http://arxiv.org/abs/2612.04147v1",
-   "abstract": "Blockchain-based services rely on oracles to incorporate external information into on-chain execution. While the literature has mainly studied human-based decentralized oracles based on voting, reputation, and truth discovery, a recent research line explores LLM-based oracles for answering complex natural-language queries. The resulting systems aggregate textual responses from different LLM-enabled nodes through sema...",
-   "published": "2026-12-02",
-   "authors": [
-    "Gianluca Di Paola",
-    "Alessandro Vitobello",
-    "Elisabetta Di Nitto"
-   ],
-   "categories": [
-    "cs.CR",
-    "cs.SE"
-   ]
-  },
-  {
-   "source": "arxiv",
-   "title": "Retrieval, not pretraining: Zo-1 sets the state of the art in single-cell perturbation prediction",
-   "url": "http://arxiv.org/abs/2612.04139v1",
-   "abstract": "We present a single-cell perturbation-response model that is state of the art on every task we can test: unseen perturbations, cross-context transfer and zero-shot cell lines, genetic and chemical, against every method with released code or weights. It uses no pretraining corpus: its accuracy comes from a 0.52M-parameter operator fitted in closed form in six seconds on a CPU. On unseen single-gene perturbations it le...",
-   "published": "2026-12-02",
-   "authors": [
-    "Danai Brilli",
-    "Maria Georgila"
-   ],
-   "categories": [
-    "cs.CV",
-    "cs.AI",
-    "cs.LG"
-   ]
-  },
-  {
-   "source": "arxiv",
-   "title": "Standing on the Shoulders of Giants: Bug-Aware Automated GUI Testing via Retrieval Augmentation",
-   "url": "http://arxiv.org/abs/2612.04126v1",
-   "abstract": "In software development, similar apps often encounter similar bugs due to shared functionalities and implementation methods. However, current automated GUI testing methods mainly focus on generating test scripts to cover more pages by analyzing the internal structure of the app, without targeted exploration of paths that may trigger bugs, resulting in low efficiency in bug discovery. Considering that a large number o...",
-   "published": "2026-12-02",
-   "authors": [
-    "Mengzhuo Chen",
-    "Zhe Liu",
-    "Chunyang Chen"
-   ],
-   "categories": [
-    "cs.SE"
-   ]
-  },
-  {
-   "source": "arxiv",
-   "title": "AutoRankCS: Automatic Ranking of Clustering Systems through LLM Judges",
-   "url": "http://arxiv.org/abs/2612.04124v1",
-   "abstract": "Evaluating text clustering typically requires gold labels, which are expensive to obtain at scale. We present AutoRankCS, a reference-free framework that decomposes clustering quality as two prompt-based judgement tasks: precision (are a cluster's items mutually coherent?) and recall (were equivalent items wrongly split apart?). Together, these reveal whether a system over-merges unrelated items or over-splits cohere...",
-   "published": "2026-12-02",
-   "authors": [
-    "Monica Leone",
-    "Alberto Gasparin",
-    "Sebastian Steindl"
-   ],
-   "categories": [
-    "cs.CL"
-   ]
-  }
- ],
+ "papers": [],
  "health": [
   {
    "name": "GitHub",
@@ -932,9 +481,9 @@
   },
   {
    "name": "arXiv",
-   "status": "ok",
-   "items": 12,
-   "detail": "cs.AI / cs.CL / cs.SE, newest"
+   "status": "failed",
+   "items": 0,
+   "detail": "HTTP 429 for https://export.arxiv.org/api/query?search_query=cat%3Acs.AI+OR+cat%3Acs.SE+OR"
   }
  ],
  "archives": [
