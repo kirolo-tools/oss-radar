@@ -1,6 +1,6 @@
 {
- "date": "2026-12-04",
- "generated_at": "2026-12-03T22:23:48Z",
+ "date": "2026-12-05",
+ "generated_at": "2026-12-04T22:25:34Z",
  "version": "1.0.0",
  "repo_total": 70,
  "repos": {
@@ -12,12 +12,12 @@
     "url": "https://github.com/stablyai/orca",
     "description": "Orca lets you run a fleet of bots with your own subscription (e.g. Claude Code, Grok, Agy, Codex). Available on desktop, mobile and remote runtime.",
     "language": "TypeScript",
-    "stars": 154106,
-    "forks": 9889,
-    "issues": 10662,
+    "stars": 156375,
+    "forks": 10047,
+    "issues": 10910,
     "created": "2026-03-17",
-    "pushed": "2026-12-03",
-    "age_days": 262,
+    "pushed": "2026-12-04",
+    "age_days": 263,
     "topics": [
      "agent-ide",
      "ai-agents",
@@ -25,9 +25,9 @@
      "bot"
     ],
     "license": "MIT",
-    "velocity": 588.19,
+    "velocity": 594.58,
     "steady": false,
-    "growth": 1843
+    "growth": 2269
    },
    {
     "source": "github",
@@ -35,12 +35,12 @@
     "url": "https://github.com/BaaRai/ARTEX",
     "description": "ARTEX: AI autonomous penetration testing system. Self-hosted, model-agnostic, evidence-backed findings. Community continuation of Autumn-27/ARTEX, AGPL-3.0.",
     "language": "Go",
-    "stars": 31131,
-    "forks": 11133,
-    "issues": 95,
+    "stars": 32196,
+    "forks": 11486,
+    "issues": 122,
     "created": "2026-10-08",
-    "pushed": "2026-12-03",
-    "age_days": 57,
+    "pushed": "2026-12-04",
+    "age_days": 58,
     "topics": [
      "ai",
      "ai-agents",
@@ -48,9 +48,9 @@
      "autonomous-agents"
     ],
     "license": "AGPL-3.0",
-    "velocity": 546.16,
+    "velocity": 555.1,
     "steady": false,
-    "growth": 999
+    "growth": 1065
    },
    {
     "source": "github",
@@ -58,12 +58,12 @@
     "url": "https://github.com/morluto/rea",
     "description": "Reverse engineer anything with agents, from app behavior down to native binaries.",
     "language": "TypeScript",
-    "stars": 488470,
-    "forks": 118126,
-    "issues": 1190,
+    "stars": 489532,
+    "forks": 118292,
+    "issues": 1202,
     "created": "2026-04-14",
-    "pushed": "2026-12-03",
-    "age_days": 234,
+    "pushed": "2026-12-04",
+    "age_days": 235,
     "topics": [
      "agent-skills",
      "ai",
@@ -71,32 +71,9 @@
      "claude-code"
     ],
     "license": "MIT",
-    "velocity": 2087.48,
+    "velocity": 2083.11,
     "steady": true,
-    "growth": 926
-   },
-   {
-    "source": "github",
-    "name": "obra/superpowers",
-    "url": "https://github.com/obra/superpowers",
-    "description": "An agentic skills framework & software development methodology that works.",
-    "language": "Shell",
-    "stars": 332216,
-    "forks": 29722,
-    "issues": 389,
-    "created": "2025-10-09",
-    "pushed": "2026-11-28",
-    "age_days": 421,
-    "topics": [
-     "ai",
-     "brainstorming",
-     "coding",
-     "obra"
-    ],
-    "license": "MIT",
-    "velocity": 789.11,
-    "steady": true,
-    "growth": 622
+    "growth": 1062
    },
    {
     "source": "github",
@@ -104,46 +81,106 @@
     "url": "https://github.com/mattpocock/skills",
     "description": "Skills for Real Engineers. Straight from my .agents directory.",
     "language": "Shell",
-    "stars": 338564,
-    "forks": 28556,
-    "issues": 254,
+    "stars": 339472,
+    "forks": 28675,
+    "issues": 248,
     "created": "2026-02-03",
-    "pushed": "2026-12-03",
-    "age_days": 304,
+    "pushed": "2026-12-04",
+    "age_days": 305,
     "topics": [],
     "license": "MIT",
-    "velocity": 1113.7,
+    "velocity": 1113.02,
     "steady": true,
-    "growth": 538
+    "growth": 908
    },
    {
     "source": "github",
-    "name": "DietrichGebert/ponytail",
-    "url": "https://github.com/DietrichGebert/ponytail",
-    "description": "Makes your AI agent think like the laziest senior dev in the room. The best code is the code you never wrote.",
+    "name": "affaan-m/ECC",
+    "url": "https://github.com/affaan-m/ECC",
+    "description": "The agent harness performance optimization system. Skills, instincts, memory, security, and research-first development for Claude Code, Codex, Opencode, Cursor and beyond.",
     "language": "JavaScript",
-    "stars": 204271,
-    "forks": 11730,
-    "issues": 375,
-    "created": "2026-06-12",
-    "pushed": "2026-11-22",
-    "age_days": 175,
+    "stars": 316554,
+    "forks": 46362,
+    "issues": 280,
+    "created": "2026-01-18",
+    "pushed": "2026-12-01",
+    "age_days": 321,
     "topics": [
-     "agent-skills",
      "ai-agents",
+     "anthropic",
      "claude",
      "claude-code"
     ],
     "license": "MIT",
-    "velocity": 1167.26,
+    "velocity": 986.15,
     "steady": false,
-    "growth": 511
+    "growth": 682
+   },
+   {
+    "source": "github",
+    "name": "Niko1221/Strata",
+    "url": "https://github.com/Niko1221/Strata",
+    "description": "Big AI models on any consumer hardware: one-click install for Windows / Linux / Mac. Strata inference engine supports all Intel, AMD, Nvidia and Apple hardware.",
+    "language": "C++",
+    "stars": 50964,
+    "forks": 5826,
+    "issues": 1929,
+    "created": "2026-09-24",
+    "pushed": "2026-12-04",
+    "age_days": 72,
+    "topics": [],
+    "license": "MIT",
+    "velocity": 707.83,
+    "steady": false,
+    "growth": 622
    }
   ],
-  "steady": [],
+  "steady": [
+   {
+    "source": "github",
+    "name": "vinta/awesome-python",
+    "url": "https://github.com/vinta/awesome-python",
+    "description": "The definitive list that answers \"I want to do X in Python, which tool should I use?\"",
+    "language": "Python",
+    "stars": 338000,
+    "forks": 29193,
+    "issues": 25,
+    "created": "2014-06-27",
+    "pushed": "2026-11-28",
+    "age_days": 4544,
+    "topics": [
+     "awesome",
+     "awesome-list",
+     "python",
+     "python-frameworks"
+    ],
+    "license": "NOASSERTION",
+    "velocity": 74.38,
+    "steady": true,
+    "growth": -792
+   }
+  ],
   "has_growth": true
  },
  "models": [
+  {
+   "source": "huggingface",
+   "kind": "model",
+   "name": "Qwen/Qwen4-35B-A3B",
+   "url": "https://huggingface.co/Qwen/Qwen4-35B-A3B",
+   "task": "image-text-to-text",
+   "downloads": 12,
+   "likes": 4132,
+   "trending": 3767,
+   "tags": [
+    "transformers",
+    "safetensors",
+    "qwen4_moe",
+    "image-text-to-text",
+    "eval-results"
+   ],
+   "created": "2026-12-03"
+  },
   {
    "source": "huggingface",
    "kind": "model",
@@ -151,8 +188,8 @@
    "url": "https://huggingface.co/Amazon-FMR/Ergo",
    "task": "text-generation",
    "downloads": 10312,
-   "likes": 1994,
-   "trending": 1673,
+   "likes": 2232,
+   "trending": 1839,
    "tags": [
     "transformers",
     "safetensors",
@@ -169,8 +206,8 @@
    "url": "https://huggingface.co/baidu/Unlimited-SVG",
    "task": "image-text-to-text",
    "downloads": 20060,
-   "likes": 1580,
-   "trending": 1328,
+   "likes": 1796,
+   "trending": 1489,
    "tags": [
     "transformers",
     "safetensors",
@@ -183,12 +220,30 @@
   {
    "source": "huggingface",
    "kind": "model",
+   "name": "unsloth/Qwen4-35B-A3B-GGUF",
+   "url": "https://huggingface.co/unsloth/Qwen4-35B-A3B-GGUF",
+   "task": "image-text-to-text",
+   "downloads": 0,
+   "likes": 1371,
+   "trending": 1259,
+   "tags": [
+    "gguf",
+    "unsloth",
+    "qwen",
+    "qwen4_moe",
+    "image-text-to-text"
+   ],
+   "created": "2026-12-03"
+  },
+  {
+   "source": "huggingface",
+   "kind": "model",
    "name": "thinkingmachines/Inkling-2-Mini",
    "url": "https://huggingface.co/thinkingmachines/Inkling-2-Mini",
    "task": "image-text-to-text",
    "downloads": 300528,
-   "likes": 4019,
-   "trending": 847,
+   "likes": 3963,
+   "trending": 791,
    "tags": [
     "transformers",
     "safetensors",
@@ -205,8 +260,8 @@
    "url": "https://huggingface.co/prism-ml/Ternary-Bonsai-2.5-27B-GGUF",
    "task": "text-generation",
    "downloads": 962541,
-   "likes": 1166,
-   "trending": 562,
+   "likes": 1238,
+   "trending": 497,
    "tags": [
     "llama.cpp",
     "gguf",
@@ -223,8 +278,8 @@
    "url": "https://huggingface.co/kandinskylab/Kandinsky-ImageSR-2.0",
    "task": "image-to-image",
    "downloads": 7870,
-   "likes": 650,
-   "trending": 460,
+   "likes": 716,
+   "trending": 445,
    "tags": [
     "diffusers",
     "safetensors",
@@ -237,48 +292,12 @@
   {
    "source": "huggingface",
    "kind": "model",
-   "name": "Lightricks/LTX-2.5",
-   "url": "https://huggingface.co/Lightricks/LTX-2.5",
-   "task": "image-to-video",
-   "downloads": 3030400,
-   "likes": 13926,
-   "trending": 362,
-   "tags": [
-    "diffusion-single-file",
-    "image-to-video",
-    "text-to-video",
-    "video-to-video",
-    "image-text-to-video"
-   ],
-   "created": "2026-07-23"
-  },
-  {
-   "source": "huggingface",
-   "kind": "model",
-   "name": "ISTA-DASLab/Inkling-2-Mini-GSQ-RCO-GGUF",
-   "url": "https://huggingface.co/ISTA-DASLab/Inkling-2-Mini-GSQ-RCO-GGUF",
-   "task": "text-generation",
-   "downloads": 261617,
-   "likes": 504,
-   "trending": 352,
-   "tags": [
-    "gguf",
-    "gsq",
-    "rco",
-    "quantization",
-    "mixed-precision"
-   ],
-   "created": "2026-11-26"
-  },
-  {
-   "source": "huggingface",
-   "kind": "model",
    "name": "ibm-granite/granite-docling-v2-2b",
    "url": "https://huggingface.co/ibm-granite/granite-docling-v2-2b",
    "task": "image-text-to-text",
    "downloads": 6054,
-   "likes": 409,
-   "trending": 325,
+   "likes": 498,
+   "trending": 382,
    "tags": [
     "transformers",
     "safetensors",
@@ -295,8 +314,8 @@
    "url": "https://huggingface.co/google/cellgemma-e4b",
    "task": "text-generation",
    "downloads": 6108,
-   "likes": 412,
-   "trending": 313,
+   "likes": 512,
+   "trending": 359,
    "tags": [
     "transformers",
     "safetensors",
@@ -309,62 +328,12 @@
   {
    "source": "huggingface",
    "kind": "model",
-   "name": "SulphurAI/Sulphur-3",
-   "url": "https://huggingface.co/SulphurAI/Sulphur-3",
-   "task": "",
-   "downloads": 1189108,
-   "likes": 1390,
-   "trending": 308,
-   "tags": [
-    "minimax-h3"
-   ],
-   "created": "2026-10-31"
-  },
-  {
-   "source": "huggingface",
-   "kind": "model",
-   "name": "unsloth/Inkling-2-Mini-GGUF",
-   "url": "https://huggingface.co/unsloth/Inkling-2-Mini-GGUF",
-   "task": "image-text-to-text",
-   "downloads": 5151924,
-   "likes": 1757,
-   "trending": 295,
-   "tags": [
-    "gguf",
-    "conversational",
-    "image-text-to-text",
-    "moe",
-    "unsloth"
-   ],
-   "created": "2026-11-20"
-  },
-  {
-   "source": "huggingface",
-   "kind": "model",
-   "name": "mistralai/Mistral-Multimodal-Embed-1B",
-   "url": "https://huggingface.co/mistralai/Mistral-Multimodal-Embed-1B",
-   "task": "feature-extraction",
-   "downloads": 5017,
-   "likes": 347,
-   "trending": 270,
-   "tags": [
-    "transformers",
-    "safetensors",
-    "mistral_contrastive",
-    "video-text-retrieval",
-    "text-to-video-retrieval"
-   ],
-   "created": "2026-11-18"
-  },
-  {
-   "source": "huggingface",
-   "kind": "model",
    "name": "poseljacob/Inkling-2-Mini-tweet-v5",
    "url": "https://huggingface.co/poseljacob/Inkling-2-Mini-tweet-v5",
    "task": "",
    "downloads": 0,
-   "likes": 325,
-   "trending": 251,
+   "likes": 373,
+   "trending": 269,
    "tags": [
     "safetensors",
     "inkling-2-mini",
@@ -377,38 +346,56 @@
   {
    "source": "huggingface",
    "kind": "model",
-   "name": "Qwen/Qwen3.8-27B",
-   "url": "https://huggingface.co/Qwen/Qwen3.8-27B",
-   "task": "image-text-to-text",
-   "downloads": 4634656,
-   "likes": 20895,
-   "trending": 241,
+   "name": "alesha-pro/Looped-Qwen3.8-Flash-Next",
+   "url": "https://huggingface.co/alesha-pro/Looped-Qwen3.8-Flash-Next",
+   "task": "",
+   "downloads": 0,
+   "likes": 303,
+   "trending": 211,
    "tags": [
-    "transformers",
-    "safetensors",
-    "qwen3_5",
-    "image-text-to-text",
-    "conversational"
+    "vllm",
+    "strata",
+    "cuda",
+    "gguf",
+    "looped-transformer"
    ],
-   "created": "2026-08-05"
+   "created": "2026-12-01"
   },
   {
    "source": "huggingface",
    "kind": "model",
-   "name": "inclusionAI/Ming-Image-0.2-Design",
-   "url": "https://huggingface.co/inclusionAI/Ming-Image-0.2-Design",
-   "task": "text-to-image",
-   "downloads": 2443,
-   "likes": 368,
-   "trending": 232,
+   "name": "google/medgemma-2-26B-A4B-it",
+   "url": "https://huggingface.co/google/medgemma-2-26B-A4B-it",
+   "task": "image-text-to-text",
+   "downloads": 1,
+   "likes": 262,
+   "trending": 206,
    "tags": [
-    "custom",
-    "diffusers",
+    "transformers",
     "safetensors",
-    "bailingmm_moe_v2_lite",
-    "text-to-image"
+    "gemma4",
+    "image-text-to-text",
+    "conversational"
    ],
-   "created": "2026-11-25"
+   "created": "2026-12-01"
+  },
+  {
+   "source": "huggingface",
+   "kind": "model",
+   "name": "Lightricks/LTX-2.5",
+   "url": "https://huggingface.co/Lightricks/LTX-2.5",
+   "task": "image-to-video",
+   "downloads": 3030400,
+   "likes": 14184,
+   "trending": 182.5,
+   "tags": [
+    "diffusion-single-file",
+    "image-to-video",
+    "text-to-video",
+    "video-to-video",
+    "image-text-to-video"
+   ],
+   "created": "2026-07-23"
   },
   {
    "source": "huggingface",
@@ -417,8 +404,8 @@
    "url": "https://huggingface.co/openbmb/MiniCPM5-15B-A2.5B",
    "task": "text-generation",
    "downloads": 15,
-   "likes": 273,
-   "trending": 224,
+   "likes": 659,
+   "trending": 181,
    "tags": [
     "transformers",
     "safetensors",
@@ -431,41 +418,269 @@
   {
    "source": "huggingface",
    "kind": "model",
-   "name": "LumineResearch/Lumine2",
-   "url": "https://huggingface.co/LumineResearch/Lumine2",
-   "task": "image-text-to-text",
-   "downloads": 1208,
-   "likes": 284,
-   "trending": 205,
+   "name": "mistralai/Mistral-Multimodal-Embed-1B",
+   "url": "https://huggingface.co/mistralai/Mistral-Multimodal-Embed-1B",
+   "task": "feature-extraction",
+   "downloads": 5017,
+   "likes": 501,
+   "trending": 146.5,
    "tags": [
+    "transformers",
     "safetensors",
-    "qwen3_5",
-    "game-agent",
-    "generalist-agent",
-    "keyboard-and-mouse"
+    "mistral_contrastive",
+    "video-text-retrieval",
+    "text-to-video-retrieval"
    ],
-   "created": "2026-12-02"
+   "created": "2026-11-18"
   },
   {
    "source": "huggingface",
    "kind": "model",
-   "name": "facebook/sam-3d-body-dinov3",
-   "url": "https://huggingface.co/facebook/sam-3d-body-dinov3",
-   "task": "",
-   "downloads": 25805,
-   "likes": 2279,
-   "trending": 201,
+   "name": "Qwen/Qwen4-35B-A3B-FP8",
+   "url": "https://huggingface.co/Qwen/Qwen4-35B-A3B-FP8",
+   "task": "image-text-to-text",
+   "downloads": 10,
+   "likes": 422,
+   "trending": 141,
    "tags": [
-    "sam-3d-body",
-    "sam-3d",
-    "3d-human-mesh-recovery",
-    "human-pose-estimation",
-    "meta"
+    "transformers",
+    "safetensors",
+    "qwen4_moe",
+    "image-text-to-text",
+    "endpoints_compatible"
    ],
-   "created": "2025-11-17"
+   "created": "2026-12-03"
+  },
+  {
+   "source": "huggingface",
+   "kind": "model",
+   "name": "orcarouter/Qwen4-35B-A3B-abliterated-GGUF",
+   "url": "https://huggingface.co/orcarouter/Qwen4-35B-A3B-abliterated-GGUF",
+   "task": "text-generation",
+   "downloads": 0,
+   "likes": 264,
+   "trending": 135.1,
+   "tags": [
+    "gguf",
+    "llama.cpp",
+    "local",
+    "qwen",
+    "qwen4"
+   ],
+   "created": "2026-12-04"
+  },
+  {
+   "source": "huggingface",
+   "kind": "model",
+   "name": "google/medgemma-2-E4B-it",
+   "url": "https://huggingface.co/google/medgemma-2-E4B-it",
+   "task": "any-to-any",
+   "downloads": 10,
+   "likes": 174,
+   "trending": 132,
+   "tags": [
+    "transformers",
+    "safetensors",
+    "gemma4",
+    "image-text-to-text",
+    "any-to-any"
+   ],
+   "created": "2026-12-01"
   }
  ],
- "papers": [],
+ "papers": [
+  {
+   "source": "arxiv",
+   "title": "Agentic Geometric Perception",
+   "url": "http://arxiv.org/abs/2612.06322v1",
+   "abstract": "AI agents enable a new paradigm of problem solving in which they dynamically compose tools, inspect intermediate results, and adapt their strategies rather than following a fixed procedure. We explore this capability in geometric perception, the recovery of 3D structure and motion from visual observations, where images and videos captured in the wild may require different sources of evidence and reasoning strategies....",
+   "published": "2026-12-03",
+   "authors": [
+    "Seokju Cho",
+    "Chan Hee Song",
+    "Abhishek Badki"
+   ],
+   "categories": [
+    "cs.CV",
+    "cs.AI"
+   ]
+  },
+  {
+   "source": "arxiv",
+   "title": "Linear? Representation? Hypothesis?",
+   "url": "http://arxiv.org/abs/2612.06321v1",
+   "abstract": "Uses of the linear representation hypothesis (LRH) combine different, often implicit assumptions about what \"linear\" and \"representation\" mean, yielding hypotheses with distinct empirical claims. Building on prior work, we develop a framework that organizes these claims into seven categories and defines assessment criteria for each. Applying these criteria clarifies when studies invoking the LRH provide evidence for ...",
+   "published": "2026-12-03",
+   "authors": [
+    "Benjamin Heinzerling",
+    "Kentaro Inui"
+   ],
+   "categories": [
+    "cs.CL"
+   ]
+  },
+  {
+   "source": "arxiv",
+   "title": "Learning to Learn Experiential Knowledge",
+   "url": "http://arxiv.org/abs/2612.06319v1",
+   "abstract": "Language models remain limited at improving across a stream of tasks by learning from experience. We study experiential knowledge accumulation: converting earlier task trajectories into reusable knowledge in free-form text that improves performance on later tasks. Although memory harnesses and workflows are effective, they are insufficient alone: models often fail to abstract rules or procedures that are salient for ...",
+   "published": "2026-12-03",
+   "authors": [
+    "Tong Chen",
+    "Teng Xiao",
+    "Mohan Cao"
+   ],
+   "categories": [
+    "cs.CL",
+    "cs.LG"
+   ]
+  },
+  {
+   "source": "arxiv",
+   "title": "LiteCa: Memory-Efficient Feature Caching for Diffusion Acceleration",
+   "url": "http://arxiv.org/abs/2612.06318v1",
+   "abstract": "Feature caching accelerates Diffusion Transformers (DiTs) by reusing intermediate features across timesteps. Recently, forecasting-based methods have shown that module features evolve predictably across timesteps, enabling temporal extrapolation for feature forecasting. However, storing module-level features and their historical states introduces substantial cache memory overhead. To solve this problem, we propose Li...",
+   "published": "2026-12-03",
+   "authors": [
+    "Mian-Heng Shan",
+    "Cheng-De Fan",
+    "Cheng-Yu Yang"
+   ],
+   "categories": [
+    "cs.CV",
+    "cs.AI"
+   ]
+  },
+  {
+   "source": "arxiv",
+   "title": "Training Expressive Video Diffusion World Models from Scratch in Under 50 GPU Hours",
+   "url": "http://arxiv.org/abs/2612.06312v1",
+   "abstract": "Autoregressive video diffusion has emerged as a promising approach for training expressive world models which can simulate complex interactions in dynamic environments. However, existing video diffusion models are typically highly expensive to train, which can often limit open-source research to fine-tuning of existing models or inference-time approaches with limited flexibility. In this work, we introduce WDDQ, a co...",
+   "published": "2026-12-03",
+   "authors": [
+    "Jerry Xiong",
+    "Ying Shen",
+    "Ismini Lourentzou"
+   ],
+   "categories": [
+    "cs.CV",
+    "cs.AI"
+   ]
+  },
+  {
+   "source": "arxiv",
+   "title": "Introspective Features for Failure Prediction in Vision-Language-Action Models",
+   "url": "http://arxiv.org/abs/2612.06308v1",
+   "abstract": "Existing approaches for failure prediction in vision-language-action models (VLAs) rely on information derived from policy inputs, outputs, and latent representations. However, the predictive value of relationships among internal signals, such as attention weights, value vectors, and hidden states, and their evolution during execution remains underexplored. We hypothesize that these patterns can support early and acc...",
+   "published": "2026-12-03",
+   "authors": [
+    "Ziyao Shangguan",
+    "Ann Song",
+    "Tesca Fitzgerald"
+   ],
+   "categories": [
+    "cs.RO",
+    "cs.AI",
+    "cs.LG"
+   ]
+  },
+  {
+   "source": "arxiv",
+   "title": "MINDI: The Missing Instance Dimension in Visual Foundation Models",
+   "url": "http://arxiv.org/abs/2612.06304v1",
+   "abstract": "Modern visual foundation models have demonstrated remarkable semantic representation capabilities. Yet, their dense features often lack the instance-level discrimination needed to separate individual objects, particularly those belonging to the same category. As a result, extracting instance-level predictions from frozen backbones commonly requires sophisticated task-specific decoders. We challenge this paradigm with...",
+   "published": "2026-12-03",
+   "authors": [
+    "Florent Chiaroni",
+    "Ola Ahmad"
+   ],
+   "categories": [
+    "cs.CV",
+    "cs.AI"
+   ]
+  },
+  {
+   "source": "arxiv",
+   "title": "Self-Reinforcing Creativity in Diffusion Generative Models",
+   "url": "http://arxiv.org/abs/2612.06302v1",
+   "abstract": "Creativity is commonly understood as the production of content that is both novel and meaningful. While existing diffusion models can synthesize images that appear to generalize beyond the training data, their creative capacity remains limited. In this paper, we present a method for fine-tuning a diffusion model to generate highly creative image samples that extend beyond its initial output distribution. This is achi...",
+   "published": "2026-12-03",
+   "authors": [
+    "Maya Vishnevsky",
+    "Shelly Golan",
+    "Guy Ohayon"
+   ],
+   "categories": [
+    "cs.CV",
+    "cs.AI",
+    "cs.GR"
+   ]
+  },
+  {
+   "source": "arxiv",
+   "title": "RoboLINE: Learning Interaction-Aware Navigation from Egocentric Human Videos",
+   "url": "http://arxiv.org/abs/2612.06297v1",
+   "abstract": "For general-purpose and humanoid robots to be useful in human-centric worlds (e.g., homes, clinics, and offices), they must be able to navigate safely in dynamic, multi-person environments and interact with people during an ongoing task. While existing works study social navigation or conversational interaction in isolation, we address both together and formulate this fundamental capability as interaction-aware navig...",
+   "published": "2026-12-03",
+   "authors": [
+    "Mingfei Chen",
+    "Amrita Mazumdar",
+    "Elie Aljalbout"
+   ],
+   "categories": [
+    "cs.RO",
+    "cs.AI",
+    "cs.CV"
+   ]
+  },
+  {
+   "source": "arxiv",
+   "title": "Not All Tokens Are Worth Seeing: The Role of Background Tokens in Object-Centric Video Reasoning",
+   "url": "http://arxiv.org/abs/2612.06293v1",
+   "abstract": "Many visual question answering (VQA) tasks on video depend on how specific objects move, change and interact, such as which one moved, what hit it, how many landed in a basket, or whether what happened was physically plausible. A person could answer such questions from a clip that shows only the objects, with everything else blanked out. Is that enough for a video language model (VLM), and if not, what else does it n...",
+   "published": "2026-12-03",
+   "authors": [
+    "Saman Motamed",
+    "Minghao Chen",
+    "Luc Van Gool"
+   ],
+   "categories": [
+    "cs.CV",
+    "cs.AI"
+   ]
+  },
+  {
+   "source": "arxiv",
+   "title": "FireAnt: Efficient on-device agentic phone control",
+   "url": "http://arxiv.org/abs/2612.06285v1",
+   "abstract": "Most work on autonomous phone control treats efficiency as a question of agent design alone: shrink or speed up the policy while leaving the environment it acts in - almost always a real, GUI-first application, driven through screenshots and a vision-language backbone - untouched. This default is not incidental: public benchmarks that control include the controlling of real apps don't offer workarounds when those app...",
+   "published": "2026-12-03",
+   "authors": [
+    "Amir Jalalirad",
+    "Tribhuvanesh Orekondy",
+    "Aleix Torres-Camps"
+   ],
+   "categories": [
+    "cs.AI"
+   ]
+  },
+  {
+   "source": "arxiv",
+   "title": "Language to Co-Design (L2D): Towards Self Evolving Robots",
+   "url": "http://arxiv.org/abs/2612.06259v1",
+   "abstract": "Designing a robot requires expertise in both complex mechanics and control, and relies on slow cycles of guessing, prototyping, and testing to find where design and behavior align. This raises a fundamental question: can robot design be made as simple as describing what we want a robot to do? We present Language to Co-Design (L2D), a training-free co-design framework that turns a prompt and a starting robot into an o...",
+   "published": "2026-12-03",
+   "authors": [
+    "Kehlani Fay",
+    "Michael Tolley",
+    "Sha Yi"
+   ],
+   "categories": [
+    "cs.RO",
+    "cs.AI"
+   ]
+  }
+ ],
  "health": [
   {
    "name": "GitHub",
@@ -481,12 +696,13 @@
   },
   {
    "name": "arXiv",
-   "status": "failed",
-   "items": 0,
-   "detail": "HTTP 429 for https://export.arxiv.org/api/query?search_query=cat%3Acs.AI+OR+cat%3Acs.SE+OR"
+   "status": "ok",
+   "items": 12,
+   "detail": "cs.AI / cs.CL / cs.SE, newest"
   }
  ],
  "archives": [
+  "2026-12-04",
   "2026-12-03"
  ]
 }

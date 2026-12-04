@@ -4,30 +4,42 @@
 <link>https://kirolo-tools.github.io/oss-radar/</link>
 <description>Rising repositories, trending models and new papers, collected automatically every day.</description>
 <language>en</language>
-<lastBuildDate>2026-12-04T06:00:00Z</lastBuildDate>
+<lastBuildDate>2026-12-05T06:00:00Z</lastBuildDate>
 <item><title>stablyai/orca — Orca lets you run a fleet of bots with your own subscription (e.g. Claude Code, Grok, Agy,</title>
-<link>https://github.com/stablyai/orca</link><guid>https://github.com/stablyai/orca</guid><pubDate>Fri, 04 Dec 2026 06:00:00 +0000</pubDate>
-<description>Up 1.8k stars since the last snapshot. Stars: 154106. Language: TypeScript.</description></item><item><title>BaaRai/ARTEX — ARTEX: AI autonomous penetration testing system. Self-hosted, model-agnostic, evidence-bac</title>
-<link>https://github.com/BaaRai/ARTEX</link><guid>https://github.com/BaaRai/ARTEX</guid><pubDate>Fri, 04 Dec 2026 06:00:00 +0000</pubDate>
-<description>Up 999 stars since the last snapshot. Stars: 31131. Language: Go.</description></item><item><title>morluto/rea — Reverse engineer anything with agents, from app behavior down to native binaries.</title>
-<link>https://github.com/morluto/rea</link><guid>https://github.com/morluto/rea</guid><pubDate>Fri, 04 Dec 2026 06:00:00 +0000</pubDate>
-<description>Up 926 stars since the last snapshot. Stars: 488470. Language: TypeScript.</description></item><item><title>obra/superpowers — An agentic skills framework &amp; software development methodology that works.</title>
-<link>https://github.com/obra/superpowers</link><guid>https://github.com/obra/superpowers</guid><pubDate>Fri, 04 Dec 2026 06:00:00 +0000</pubDate>
-<description>Up 622 stars since the last snapshot. Stars: 332216. Language: Shell.</description></item><item><title>mattpocock/skills — Skills for Real Engineers. Straight from my .agents directory.</title>
-<link>https://github.com/mattpocock/skills</link><guid>https://github.com/mattpocock/skills</guid><pubDate>Fri, 04 Dec 2026 06:00:00 +0000</pubDate>
-<description>Up 538 stars since the last snapshot. Stars: 338564. Language: Shell.</description></item><item><title>DietrichGebert/ponytail — Makes your AI agent think like the laziest senior dev in the room. The best code is the co</title>
-<link>https://github.com/DietrichGebert/ponytail</link><guid>https://github.com/DietrichGebert/ponytail</guid><pubDate>Fri, 04 Dec 2026 06:00:00 +0000</pubDate>
-<description>Up 511 stars since the last snapshot. Stars: 204271. Language: JavaScript.</description></item><item><title>Trending model: Amazon-FMR/Ergo</title>
-<link>https://huggingface.co/Amazon-FMR/Ergo</link><guid>https://huggingface.co/Amazon-FMR/Ergo</guid><pubDate>Fri, 04 Dec 2026 06:00:00 +0000</pubDate>
-<description>Hugging Face trending model. Likes 1994, downloads 10312.</description></item><item><title>Trending model: baidu/Unlimited-SVG</title>
-<link>https://huggingface.co/baidu/Unlimited-SVG</link><guid>https://huggingface.co/baidu/Unlimited-SVG</guid><pubDate>Fri, 04 Dec 2026 06:00:00 +0000</pubDate>
-<description>Hugging Face trending model. Likes 1580, downloads 20060.</description></item><item><title>Trending model: thinkingmachines/Inkling-2-Mini</title>
-<link>https://huggingface.co/thinkingmachines/Inkling-2-Mini</link><guid>https://huggingface.co/thinkingmachines/Inkling-2-Mini</guid><pubDate>Fri, 04 Dec 2026 06:00:00 +0000</pubDate>
-<description>Hugging Face trending model. Likes 4019, downloads 300528.</description></item><item><title>Trending model: prism-ml/Ternary-Bonsai-2.5-27B-GGUF</title>
-<link>https://huggingface.co/prism-ml/Ternary-Bonsai-2.5-27B-GGUF</link><guid>https://huggingface.co/prism-ml/Ternary-Bonsai-2.5-27B-GGUF</guid><pubDate>Fri, 04 Dec 2026 06:00:00 +0000</pubDate>
-<description>Hugging Face trending model. Likes 1166, downloads 962541.</description></item><item><title>Trending model: kandinskylab/Kandinsky-ImageSR-2.0</title>
-<link>https://huggingface.co/kandinskylab/Kandinsky-ImageSR-2.0</link><guid>https://huggingface.co/kandinskylab/Kandinsky-ImageSR-2.0</guid><pubDate>Fri, 04 Dec 2026 06:00:00 +0000</pubDate>
-<description>Hugging Face trending model. Likes 650, downloads 7870.</description></item><item><title>Trending model: Lightricks/LTX-2.5</title>
-<link>https://huggingface.co/Lightricks/LTX-2.5</link><guid>https://huggingface.co/Lightricks/LTX-2.5</guid><pubDate>Fri, 04 Dec 2026 06:00:00 +0000</pubDate>
-<description>Hugging Face trending model. Likes 13926, downloads 3030400.</description></item>
+<link>https://github.com/stablyai/orca</link><guid>https://github.com/stablyai/orca</guid><pubDate>Sat, 05 Dec 2026 06:00:00 +0000</pubDate>
+<description>Up 2.3k stars since the last snapshot. Stars: 156375. Language: TypeScript.</description></item><item><title>BaaRai/ARTEX — ARTEX: AI autonomous penetration testing system. Self-hosted, model-agnostic, evidence-bac</title>
+<link>https://github.com/BaaRai/ARTEX</link><guid>https://github.com/BaaRai/ARTEX</guid><pubDate>Sat, 05 Dec 2026 06:00:00 +0000</pubDate>
+<description>Up 1.1k stars since the last snapshot. Stars: 32196. Language: Go.</description></item><item><title>morluto/rea — Reverse engineer anything with agents, from app behavior down to native binaries.</title>
+<link>https://github.com/morluto/rea</link><guid>https://github.com/morluto/rea</guid><pubDate>Sat, 05 Dec 2026 06:00:00 +0000</pubDate>
+<description>Up 1.1k stars since the last snapshot. Stars: 489532. Language: TypeScript.</description></item><item><title>mattpocock/skills — Skills for Real Engineers. Straight from my .agents directory.</title>
+<link>https://github.com/mattpocock/skills</link><guid>https://github.com/mattpocock/skills</guid><pubDate>Sat, 05 Dec 2026 06:00:00 +0000</pubDate>
+<description>Up 908 stars since the last snapshot. Stars: 339472. Language: Shell.</description></item><item><title>affaan-m/ECC — The agent harness performance optimization system. Skills, instincts, memory, security, an</title>
+<link>https://github.com/affaan-m/ECC</link><guid>https://github.com/affaan-m/ECC</guid><pubDate>Sat, 05 Dec 2026 06:00:00 +0000</pubDate>
+<description>Up 682 stars since the last snapshot. Stars: 316554. Language: JavaScript.</description></item><item><title>Niko1221/Strata — Big AI models on any consumer hardware: one-click install for Windows / Linux / Mac. Strat</title>
+<link>https://github.com/Niko1221/Strata</link><guid>https://github.com/Niko1221/Strata</guid><pubDate>Sat, 05 Dec 2026 06:00:00 +0000</pubDate>
+<description>Up 622 stars since the last snapshot. Stars: 50964. Language: C++.</description></item><item><title>Trending model: Qwen/Qwen4-35B-A3B</title>
+<link>https://huggingface.co/Qwen/Qwen4-35B-A3B</link><guid>https://huggingface.co/Qwen/Qwen4-35B-A3B</guid><pubDate>Sat, 05 Dec 2026 06:00:00 +0000</pubDate>
+<description>Hugging Face trending model. Likes 4132, downloads 12.</description></item><item><title>Trending model: Amazon-FMR/Ergo</title>
+<link>https://huggingface.co/Amazon-FMR/Ergo</link><guid>https://huggingface.co/Amazon-FMR/Ergo</guid><pubDate>Sat, 05 Dec 2026 06:00:00 +0000</pubDate>
+<description>Hugging Face trending model. Likes 2232, downloads 10312.</description></item><item><title>Trending model: baidu/Unlimited-SVG</title>
+<link>https://huggingface.co/baidu/Unlimited-SVG</link><guid>https://huggingface.co/baidu/Unlimited-SVG</guid><pubDate>Sat, 05 Dec 2026 06:00:00 +0000</pubDate>
+<description>Hugging Face trending model. Likes 1796, downloads 20060.</description></item><item><title>Trending model: unsloth/Qwen4-35B-A3B-GGUF</title>
+<link>https://huggingface.co/unsloth/Qwen4-35B-A3B-GGUF</link><guid>https://huggingface.co/unsloth/Qwen4-35B-A3B-GGUF</guid><pubDate>Sat, 05 Dec 2026 06:00:00 +0000</pubDate>
+<description>Hugging Face trending model. Likes 1371, downloads 0.</description></item><item><title>Trending model: thinkingmachines/Inkling-2-Mini</title>
+<link>https://huggingface.co/thinkingmachines/Inkling-2-Mini</link><guid>https://huggingface.co/thinkingmachines/Inkling-2-Mini</guid><pubDate>Sat, 05 Dec 2026 06:00:00 +0000</pubDate>
+<description>Hugging Face trending model. Likes 3963, downloads 300528.</description></item><item><title>Trending model: prism-ml/Ternary-Bonsai-2.5-27B-GGUF</title>
+<link>https://huggingface.co/prism-ml/Ternary-Bonsai-2.5-27B-GGUF</link><guid>https://huggingface.co/prism-ml/Ternary-Bonsai-2.5-27B-GGUF</guid><pubDate>Sat, 05 Dec 2026 06:00:00 +0000</pubDate>
+<description>Hugging Face trending model. Likes 1238, downloads 962541.</description></item><item><title>Agentic Geometric Perception</title>
+<link>http://arxiv.org/abs/2612.06322v1</link><guid>http://arxiv.org/abs/2612.06322v1</guid><pubDate>2026-12-03T00:00:00Z</pubDate>
+<description>AI agents enable a new paradigm of problem solving in which they dynamically compose tools, inspect intermediate results, and adapt their strategies rather than following a fixed procedure. We explore this capability in geometric perception, the recovery of 3D structure and motion from visual observ</description></item><item><title>Linear? Representation? Hypothesis?</title>
+<link>http://arxiv.org/abs/2612.06321v1</link><guid>http://arxiv.org/abs/2612.06321v1</guid><pubDate>2026-12-03T00:00:00Z</pubDate>
+<description>Uses of the linear representation hypothesis (LRH) combine different, often implicit assumptions about what &quot;linear&quot; and &quot;representation&quot; mean, yielding hypotheses with distinct empirical claims. Building on prior work, we develop a framework that organizes these claims into seven categories and def</description></item><item><title>Learning to Learn Experiential Knowledge</title>
+<link>http://arxiv.org/abs/2612.06319v1</link><guid>http://arxiv.org/abs/2612.06319v1</guid><pubDate>2026-12-03T00:00:00Z</pubDate>
+<description>Language models remain limited at improving across a stream of tasks by learning from experience. We study experiential knowledge accumulation: converting earlier task trajectories into reusable knowledge in free-form text that improves performance on later tasks. Although memory harnesses and workf</description></item><item><title>LiteCa: Memory-Efficient Feature Caching for Diffusion Acceleration</title>
+<link>http://arxiv.org/abs/2612.06318v1</link><guid>http://arxiv.org/abs/2612.06318v1</guid><pubDate>2026-12-03T00:00:00Z</pubDate>
+<description>Feature caching accelerates Diffusion Transformers (DiTs) by reusing intermediate features across timesteps. Recently, forecasting-based methods have shown that module features evolve predictably across timesteps, enabling temporal extrapolation for feature forecasting. However, storing module-level</description></item><item><title>Training Expressive Video Diffusion World Models from Scratch in Under 50 GPU Hours</title>
+<link>http://arxiv.org/abs/2612.06312v1</link><guid>http://arxiv.org/abs/2612.06312v1</guid><pubDate>2026-12-03T00:00:00Z</pubDate>
+<description>Autoregressive video diffusion has emerged as a promising approach for training expressive world models which can simulate complex interactions in dynamic environments. However, existing video diffusion models are typically highly expensive to train, which can often limit open-source research to fin</description></item><item><title>Introspective Features for Failure Prediction in Vision-Language-Action Models</title>
+<link>http://arxiv.org/abs/2612.06308v1</link><guid>http://arxiv.org/abs/2612.06308v1</guid><pubDate>2026-12-03T00:00:00Z</pubDate>
+<description>Existing approaches for failure prediction in vision-language-action models (VLAs) rely on information derived from policy inputs, outputs, and latent representations. However, the predictive value of relationships among internal signals, such as attention weights, value vectors, and hidden states, </description></item>
 </channel></rss>
