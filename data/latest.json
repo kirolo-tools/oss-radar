@@ -1,6 +1,6 @@
 {
- "date": "2026-12-05",
- "generated_at": "2026-12-04T22:25:34Z",
+ "date": "2026-12-06",
+ "generated_at": "2026-12-05T22:24:32Z",
  "version": "1.0.0",
  "repo_total": 70,
  "repos": {
@@ -12,12 +12,12 @@
     "url": "https://github.com/stablyai/orca",
     "description": "Orca lets you run a fleet of bots with your own subscription (e.g. Claude Code, Grok, Agy, Codex). Available on desktop, mobile and remote runtime.",
     "language": "TypeScript",
-    "stars": 156375,
-    "forks": 10047,
-    "issues": 10910,
+    "stars": 158170,
+    "forks": 10193,
+    "issues": 11120,
     "created": "2026-03-17",
-    "pushed": "2026-12-04",
-    "age_days": 263,
+    "pushed": "2026-12-05",
+    "age_days": 264,
     "topics": [
      "agent-ide",
      "ai-agents",
@@ -25,96 +25,9 @@
      "bot"
     ],
     "license": "MIT",
-    "velocity": 594.58,
+    "velocity": 599.13,
     "steady": false,
-    "growth": 2269
-   },
-   {
-    "source": "github",
-    "name": "BaaRai/ARTEX",
-    "url": "https://github.com/BaaRai/ARTEX",
-    "description": "ARTEX: AI autonomous penetration testing system. Self-hosted, model-agnostic, evidence-backed findings. Community continuation of Autumn-27/ARTEX, AGPL-3.0.",
-    "language": "Go",
-    "stars": 32196,
-    "forks": 11486,
-    "issues": 122,
-    "created": "2026-10-08",
-    "pushed": "2026-12-04",
-    "age_days": 58,
-    "topics": [
-     "ai",
-     "ai-agents",
-     "artex",
-     "autonomous-agents"
-    ],
-    "license": "AGPL-3.0",
-    "velocity": 555.1,
-    "steady": false,
-    "growth": 1065
-   },
-   {
-    "source": "github",
-    "name": "morluto/rea",
-    "url": "https://github.com/morluto/rea",
-    "description": "Reverse engineer anything with agents, from app behavior down to native binaries.",
-    "language": "TypeScript",
-    "stars": 489532,
-    "forks": 118292,
-    "issues": 1202,
-    "created": "2026-04-14",
-    "pushed": "2026-12-04",
-    "age_days": 235,
-    "topics": [
-     "agent-skills",
-     "ai",
-     "android",
-     "claude-code"
-    ],
-    "license": "MIT",
-    "velocity": 2083.11,
-    "steady": true,
-    "growth": 1062
-   },
-   {
-    "source": "github",
-    "name": "mattpocock/skills",
-    "url": "https://github.com/mattpocock/skills",
-    "description": "Skills for Real Engineers. Straight from my .agents directory.",
-    "language": "Shell",
-    "stars": 339472,
-    "forks": 28675,
-    "issues": 248,
-    "created": "2026-02-03",
-    "pushed": "2026-12-04",
-    "age_days": 305,
-    "topics": [],
-    "license": "MIT",
-    "velocity": 1113.02,
-    "steady": true,
-    "growth": 908
-   },
-   {
-    "source": "github",
-    "name": "affaan-m/ECC",
-    "url": "https://github.com/affaan-m/ECC",
-    "description": "The agent harness performance optimization system. Skills, instincts, memory, security, and research-first development for Claude Code, Codex, Opencode, Cursor and beyond.",
-    "language": "JavaScript",
-    "stars": 316554,
-    "forks": 46362,
-    "issues": 280,
-    "created": "2026-01-18",
-    "pushed": "2026-12-01",
-    "age_days": 321,
-    "topics": [
-     "ai-agents",
-     "anthropic",
-     "claude",
-     "claude-code"
-    ],
-    "license": "MIT",
-    "velocity": 986.15,
-    "steady": false,
-    "growth": 682
+    "growth": 1795
    },
    {
     "source": "github",
@@ -122,44 +35,107 @@
     "url": "https://github.com/Niko1221/Strata",
     "description": "Big AI models on any consumer hardware: one-click install for Windows / Linux / Mac. Strata inference engine supports all Intel, AMD, Nvidia and Apple hardware.",
     "language": "C++",
-    "stars": 50964,
-    "forks": 5826,
-    "issues": 1929,
+    "stars": 51921,
+    "forks": 6015,
+    "issues": 2173,
     "created": "2026-09-24",
-    "pushed": "2026-12-04",
-    "age_days": 72,
+    "pushed": "2026-12-05",
+    "age_days": 73,
     "topics": [],
     "license": "MIT",
-    "velocity": 707.83,
+    "velocity": 711.25,
     "steady": false,
-    "growth": 622
-   }
-  ],
-  "steady": [
+    "growth": 957
+   },
    {
     "source": "github",
-    "name": "vinta/awesome-python",
-    "url": "https://github.com/vinta/awesome-python",
-    "description": "The definitive list that answers \"I want to do X in Python, which tool should I use?\"",
-    "language": "Python",
-    "stars": 338000,
-    "forks": 29193,
-    "issues": 25,
-    "created": "2014-06-27",
-    "pushed": "2026-11-28",
-    "age_days": 4544,
-    "topics": [
-     "awesome",
-     "awesome-list",
-     "python",
-     "python-frameworks"
-    ],
-    "license": "NOASSERTION",
-    "velocity": 74.38,
+    "name": "mattpocock/skills",
+    "url": "https://github.com/mattpocock/skills",
+    "description": "Skills for Real Engineers. Straight from my .agents directory.",
+    "language": "Shell",
+    "stars": 340422,
+    "forks": 28886,
+    "issues": 246,
+    "created": "2026-02-03",
+    "pushed": "2026-12-05",
+    "age_days": 306,
+    "topics": [],
+    "license": "MIT",
+    "velocity": 1112.49,
     "steady": true,
-    "growth": -792
+    "growth": 950
+   },
+   {
+    "source": "github",
+    "name": "morluto/rea",
+    "url": "https://github.com/morluto/rea",
+    "description": "Reverse engineer anything, Reimagine everything. RE anything from app behavior down to native binaries.   Discord:                  https://discord.gg/reatools",
+    "language": "TypeScript",
+    "stars": 490448,
+    "forks": 118471,
+    "issues": 1240,
+    "created": "2026-04-14",
+    "pushed": "2026-12-05",
+    "age_days": 236,
+    "topics": [
+     "agent-skills",
+     "ai",
+     "android",
+     "claude-code"
+    ],
+    "license": "MIT",
+    "velocity": 2078.17,
+    "steady": true,
+    "growth": 916
+   },
+   {
+    "source": "github",
+    "name": "BaaRai/ARTEX",
+    "url": "https://github.com/BaaRai/ARTEX",
+    "description": "ARTEX: AI autonomous penetration testing system. Self-hosted, model-agnostic, evidence-backed findings. Community continuation of Autumn-27/ARTEX, AGPL-3.0.",
+    "language": "Go",
+    "stars": 32818,
+    "forks": 11770,
+    "issues": 122,
+    "created": "2026-10-08",
+    "pushed": "2026-12-05",
+    "age_days": 59,
+    "topics": [
+     "ai",
+     "ai-agents",
+     "artex",
+     "autonomous-agents"
+    ],
+    "license": "AGPL-3.0",
+    "velocity": 556.24,
+    "steady": false,
+    "growth": 622
+   },
+   {
+    "source": "github",
+    "name": "affaan-m/ECC",
+    "url": "https://github.com/affaan-m/ECC",
+    "description": "The agent harness performance optimization system. Skills, instincts, memory, security, and research-first development for Claude Code, Codex, Opencode, Cursor and beyond.",
+    "language": "JavaScript",
+    "stars": 317090,
+    "forks": 46453,
+    "issues": 291,
+    "created": "2026-01-18",
+    "pushed": "2026-12-01",
+    "age_days": 322,
+    "topics": [
+     "ai-agents",
+     "anthropic",
+     "claude",
+     "claude-code"
+    ],
+    "license": "MIT",
+    "velocity": 984.75,
+    "steady": false,
+    "growth": 536
    }
   ],
+  "steady": [],
   "has_growth": true
  },
  "models": [
@@ -169,9 +145,9 @@
    "name": "Qwen/Qwen4-35B-A3B",
    "url": "https://huggingface.co/Qwen/Qwen4-35B-A3B",
    "task": "image-text-to-text",
-   "downloads": 12,
-   "likes": 4132,
-   "trending": 3767,
+   "downloads": 63617,
+   "likes": 5139,
+   "trending": 4590,
    "tags": [
     "transformers",
     "safetensors",
@@ -187,9 +163,9 @@
    "name": "Amazon-FMR/Ergo",
    "url": "https://huggingface.co/Amazon-FMR/Ergo",
    "task": "text-generation",
-   "downloads": 10312,
-   "likes": 2232,
-   "trending": 1839,
+   "downloads": 20274,
+   "likes": 2351,
+   "trending": 1920,
    "tags": [
     "transformers",
     "safetensors",
@@ -202,30 +178,12 @@
   {
    "source": "huggingface",
    "kind": "model",
-   "name": "baidu/Unlimited-SVG",
-   "url": "https://huggingface.co/baidu/Unlimited-SVG",
-   "task": "image-text-to-text",
-   "downloads": 20060,
-   "likes": 1796,
-   "trending": 1489,
-   "tags": [
-    "transformers",
-    "safetensors",
-    "deepseek_vl_v2",
-    "feature-extraction",
-    "baidu"
-   ],
-   "created": "2026-11-25"
-  },
-  {
-   "source": "huggingface",
-   "kind": "model",
    "name": "unsloth/Qwen4-35B-A3B-GGUF",
    "url": "https://huggingface.co/unsloth/Qwen4-35B-A3B-GGUF",
    "task": "image-text-to-text",
-   "downloads": 0,
-   "likes": 1371,
-   "trending": 1259,
+   "downloads": 7423061,
+   "likes": 1792,
+   "trending": 1623,
    "tags": [
     "gguf",
     "unsloth",
@@ -238,12 +196,30 @@
   {
    "source": "huggingface",
    "kind": "model",
+   "name": "baidu/Unlimited-SVG",
+   "url": "https://huggingface.co/baidu/Unlimited-SVG",
+   "task": "image-text-to-text",
+   "downloads": 24016,
+   "likes": 1918,
+   "trending": 1588,
+   "tags": [
+    "transformers",
+    "safetensors",
+    "deepseek_vl_v2",
+    "feature-extraction",
+    "baidu"
+   ],
+   "created": "2026-11-25"
+  },
+  {
+   "source": "huggingface",
+   "kind": "model",
    "name": "thinkingmachines/Inkling-2-Mini",
    "url": "https://huggingface.co/thinkingmachines/Inkling-2-Mini",
    "task": "image-text-to-text",
-   "downloads": 300528,
-   "likes": 3963,
-   "trending": 791,
+   "downloads": 335645,
+   "likes": 3996,
+   "trending": 733,
    "tags": [
     "transformers",
     "safetensors",
@@ -259,9 +235,9 @@
    "name": "prism-ml/Ternary-Bonsai-2.5-27B-GGUF",
    "url": "https://huggingface.co/prism-ml/Ternary-Bonsai-2.5-27B-GGUF",
    "task": "text-generation",
-   "downloads": 962541,
-   "likes": 1238,
-   "trending": 497,
+   "downloads": 1100607,
+   "likes": 1287,
+   "trending": 456,
    "tags": [
     "llama.cpp",
     "gguf",
@@ -274,30 +250,12 @@
   {
    "source": "huggingface",
    "kind": "model",
-   "name": "kandinskylab/Kandinsky-ImageSR-2.0",
-   "url": "https://huggingface.co/kandinskylab/Kandinsky-ImageSR-2.0",
-   "task": "image-to-image",
-   "downloads": 7870,
-   "likes": 716,
-   "trending": 445,
-   "tags": [
-    "diffusers",
-    "safetensors",
-    "super-resolution",
-    "image-super-resolution",
-    "kandinsky"
-   ],
-   "created": "2026-11-24"
-  },
-  {
-   "source": "huggingface",
-   "kind": "model",
    "name": "ibm-granite/granite-docling-v2-2b",
    "url": "https://huggingface.co/ibm-granite/granite-docling-v2-2b",
    "task": "image-text-to-text",
-   "downloads": 6054,
-   "likes": 498,
-   "trending": 382,
+   "downloads": 10472,
+   "likes": 553,
+   "trending": 418,
    "tags": [
     "transformers",
     "safetensors",
@@ -310,12 +268,30 @@
   {
    "source": "huggingface",
    "kind": "model",
+   "name": "kandinskylab/Kandinsky-ImageSR-2.0",
+   "url": "https://huggingface.co/kandinskylab/Kandinsky-ImageSR-2.0",
+   "task": "image-to-image",
+   "downloads": 9381,
+   "likes": 771,
+   "trending": 418,
+   "tags": [
+    "diffusers",
+    "safetensors",
+    "super-resolution",
+    "image-super-resolution",
+    "kandinsky"
+   ],
+   "created": "2026-11-24"
+  },
+  {
+   "source": "huggingface",
+   "kind": "model",
    "name": "google/cellgemma-e4b",
    "url": "https://huggingface.co/google/cellgemma-e4b",
    "task": "text-generation",
-   "downloads": 6108,
-   "likes": 512,
-   "trending": 359,
+   "downloads": 12619,
+   "likes": 575,
+   "trending": 395,
    "tags": [
     "transformers",
     "safetensors",
@@ -328,110 +304,20 @@
   {
    "source": "huggingface",
    "kind": "model",
-   "name": "poseljacob/Inkling-2-Mini-tweet-v5",
-   "url": "https://huggingface.co/poseljacob/Inkling-2-Mini-tweet-v5",
-   "task": "",
-   "downloads": 0,
-   "likes": 373,
-   "trending": 269,
-   "tags": [
-    "safetensors",
-    "inkling-2-mini",
-    "lora",
-    "twitter",
-    "ai-detection"
-   ],
-   "created": "2026-11-30"
-  },
-  {
-   "source": "huggingface",
-   "kind": "model",
-   "name": "alesha-pro/Looped-Qwen3.8-Flash-Next",
-   "url": "https://huggingface.co/alesha-pro/Looped-Qwen3.8-Flash-Next",
-   "task": "",
-   "downloads": 0,
-   "likes": 303,
-   "trending": 211,
-   "tags": [
-    "vllm",
-    "strata",
-    "cuda",
-    "gguf",
-    "looped-transformer"
-   ],
-   "created": "2026-12-01"
-  },
-  {
-   "source": "huggingface",
-   "kind": "model",
-   "name": "google/medgemma-2-26B-A4B-it",
-   "url": "https://huggingface.co/google/medgemma-2-26B-A4B-it",
+   "name": "AtomicChat/Qwen4-35B-A3B-Uncensored-GGUF",
+   "url": "https://huggingface.co/AtomicChat/Qwen4-35B-A3B-Uncensored-GGUF",
    "task": "image-text-to-text",
-   "downloads": 1,
-   "likes": 262,
-   "trending": 206,
+   "downloads": 472538,
+   "likes": 670,
+   "trending": 350,
    "tags": [
-    "transformers",
-    "safetensors",
-    "gemma4",
-    "image-text-to-text",
-    "conversational"
+    "gguf",
+    "llama.cpp",
+    "qwen4",
+    "uncensored",
+    "abliteration"
    ],
-   "created": "2026-12-01"
-  },
-  {
-   "source": "huggingface",
-   "kind": "model",
-   "name": "Lightricks/LTX-2.5",
-   "url": "https://huggingface.co/Lightricks/LTX-2.5",
-   "task": "image-to-video",
-   "downloads": 3030400,
-   "likes": 14184,
-   "trending": 182.5,
-   "tags": [
-    "diffusion-single-file",
-    "image-to-video",
-    "text-to-video",
-    "video-to-video",
-    "image-text-to-video"
-   ],
-   "created": "2026-07-23"
-  },
-  {
-   "source": "huggingface",
-   "kind": "model",
-   "name": "openbmb/MiniCPM5-15B-A2.5B",
-   "url": "https://huggingface.co/openbmb/MiniCPM5-15B-A2.5B",
-   "task": "text-generation",
-   "downloads": 15,
-   "likes": 659,
-   "trending": 181,
-   "tags": [
-    "transformers",
-    "safetensors",
-    "minicpm5_moe",
-    "text-generation",
-    "minicpm"
-   ],
-   "created": "2026-11-18"
-  },
-  {
-   "source": "huggingface",
-   "kind": "model",
-   "name": "mistralai/Mistral-Multimodal-Embed-1B",
-   "url": "https://huggingface.co/mistralai/Mistral-Multimodal-Embed-1B",
-   "task": "feature-extraction",
-   "downloads": 5017,
-   "likes": 501,
-   "trending": 146.5,
-   "tags": [
-    "transformers",
-    "safetensors",
-    "mistral_contrastive",
-    "video-text-retrieval",
-    "text-to-video-retrieval"
-   ],
-   "created": "2026-11-18"
+   "created": "2026-12-04"
   },
   {
    "source": "huggingface",
@@ -439,9 +325,9 @@
    "name": "Qwen/Qwen4-35B-A3B-FP8",
    "url": "https://huggingface.co/Qwen/Qwen4-35B-A3B-FP8",
    "task": "image-text-to-text",
-   "downloads": 10,
-   "likes": 422,
-   "trending": 141,
+   "downloads": 36015,
+   "likes": 498,
+   "trending": 344,
    "tags": [
     "transformers",
     "safetensors",
@@ -454,12 +340,48 @@
   {
    "source": "huggingface",
    "kind": "model",
+   "name": "google/medgemma-2-26B-A4B-it",
+   "url": "https://huggingface.co/google/medgemma-2-26B-A4B-it",
+   "task": "image-text-to-text",
+   "downloads": 3509,
+   "likes": 347,
+   "trending": 264,
+   "tags": [
+    "transformers",
+    "safetensors",
+    "gemma4",
+    "image-text-to-text",
+    "conversational"
+   ],
+   "created": "2026-12-01"
+  },
+  {
+   "source": "huggingface",
+   "kind": "model",
+   "name": "openbmb/MiniCPM5-15B-A2.5B",
+   "url": "https://huggingface.co/openbmb/MiniCPM5-15B-A2.5B",
+   "task": "text-generation",
+   "downloads": 6248,
+   "likes": 724,
+   "trending": 202,
+   "tags": [
+    "transformers",
+    "safetensors",
+    "minicpm5_moe",
+    "text-generation",
+    "minicpm"
+   ],
+   "created": "2026-11-18"
+  },
+  {
+   "source": "huggingface",
+   "kind": "model",
    "name": "orcarouter/Qwen4-35B-A3B-abliterated-GGUF",
    "url": "https://huggingface.co/orcarouter/Qwen4-35B-A3B-abliterated-GGUF",
    "task": "text-generation",
-   "downloads": 0,
-   "likes": 264,
-   "trending": 135.1,
+   "downloads": 188804,
+   "likes": 378,
+   "trending": 189.7,
    "tags": [
     "gguf",
     "llama.cpp",
@@ -472,12 +394,30 @@
   {
    "source": "huggingface",
    "kind": "model",
+   "name": "Lightricks/LTX-2.5",
+   "url": "https://huggingface.co/Lightricks/LTX-2.5",
+   "task": "image-to-video",
+   "downloads": 3112413,
+   "likes": 14325,
+   "trending": 181.5,
+   "tags": [
+    "diffusion-single-file",
+    "image-to-video",
+    "text-to-video",
+    "video-to-video",
+    "image-text-to-video"
+   ],
+   "created": "2026-07-23"
+  },
+  {
+   "source": "huggingface",
+   "kind": "model",
    "name": "google/medgemma-2-E4B-it",
    "url": "https://huggingface.co/google/medgemma-2-E4B-it",
    "task": "any-to-any",
-   "downloads": 10,
-   "likes": 174,
-   "trending": 132,
+   "downloads": 3193,
+   "likes": 244,
+   "trending": 163,
    "tags": [
     "transformers",
     "safetensors",
@@ -486,6 +426,42 @@
     "any-to-any"
    ],
    "created": "2026-12-01"
+  },
+  {
+   "source": "huggingface",
+   "kind": "model",
+   "name": "mistralai/Mistral-Multimodal-Embed-1B",
+   "url": "https://huggingface.co/mistralai/Mistral-Multimodal-Embed-1B",
+   "task": "feature-extraction",
+   "downloads": 6779,
+   "likes": 533,
+   "trending": 153.5,
+   "tags": [
+    "transformers",
+    "safetensors",
+    "mistral_contrastive",
+    "video-text-retrieval",
+    "text-to-video-retrieval"
+   ],
+   "created": "2026-11-18"
+  },
+  {
+   "source": "huggingface",
+   "kind": "model",
+   "name": "black-forest-labs/flung-8b",
+   "url": "https://huggingface.co/black-forest-labs/flung-8b",
+   "task": "text-generation",
+   "downloads": 621,
+   "likes": 200,
+   "trending": 153,
+   "tags": [
+    "transformers",
+    "safetensors",
+    "flung",
+    "feature-extraction",
+    "language-flow"
+   ],
+   "created": "2026-12-04"
   }
  ],
  "papers": [
@@ -702,6 +678,7 @@
   }
  ],
  "archives": [
+  "2026-12-05",
   "2026-12-04",
   "2026-12-03"
  ]
