@@ -1,10 +1,34 @@
 {
- "date": "2026-12-08",
- "generated_at": "2026-12-07T22:24:10Z",
+ "date": "2026-12-09",
+ "generated_at": "2026-12-08T22:26:22Z",
  "version": "1.0.0",
  "repo_total": 68,
  "repos": {
-  "fresh": [],
+  "fresh": [
+   {
+    "source": "github",
+    "name": "awesome-dsh-plugin/awesome-dsh-plugin",
+    "url": "https://github.com/awesome-dsh-plugin/awesome-dsh-plugin",
+    "description": "A curated list of plugins for DeepSeek Harness (dsh) · DeepSeek Harness 插件精选列表",
+    "language": "JavaScript",
+    "stars": 26405,
+    "forks": 10893,
+    "issues": 491,
+    "created": "2026-08-13",
+    "pushed": "2026-12-08",
+    "age_days": 118,
+    "topics": [
+     "awesome",
+     "awesome-list",
+     "deepseek-harness",
+     "dsh"
+    ],
+    "license": "CC0-1.0",
+    "velocity": 223.77,
+    "steady": false,
+    "growth": null
+   }
+  ],
   "risers": [
    {
     "source": "github",
@@ -12,12 +36,12 @@
     "url": "https://github.com/stablyai/orca",
     "description": "Orca lets you run a fleet of bots with your own subscription (e.g. Claude Code, Grok, Agy, Codex). Available on desktop, mobile and remote runtime.",
     "language": "TypeScript",
-    "stars": 163081,
-    "forks": 10482,
-    "issues": 11664,
+    "stars": 166296,
+    "forks": 10691,
+    "issues": 12163,
     "created": "2026-03-17",
-    "pushed": "2026-12-07",
-    "age_days": 266,
+    "pushed": "2026-12-08",
+    "age_days": 267,
     "topics": [
      "agent-ide",
      "ai-agents",
@@ -25,9 +49,9 @@
      "bot"
     ],
     "license": "MIT",
-    "velocity": 613.09,
+    "velocity": 622.83,
     "steady": false,
-    "growth": 3020
+    "growth": 3215
    },
    {
     "source": "github",
@@ -35,17 +59,17 @@
     "url": "https://github.com/Niko1221/Strata",
     "description": "Big AI models on any consumer hardware: one-click install for Windows / Linux / Mac. Strata inference engine supports all Intel, AMD, Nvidia and Apple hardware.",
     "language": "C++",
-    "stars": 56082,
-    "forks": 6494,
-    "issues": 2485,
+    "stars": 57688,
+    "forks": 6681,
+    "issues": 2042,
     "created": "2026-09-24",
-    "pushed": "2026-12-07",
-    "age_days": 75,
+    "pushed": "2026-12-08",
+    "age_days": 76,
     "topics": [],
     "license": "MIT",
-    "velocity": 747.76,
+    "velocity": 759.05,
     "steady": false,
-    "growth": 2429
+    "growth": 1606
    },
    {
     "source": "github",
@@ -53,12 +77,12 @@
     "url": "https://github.com/morluto/rea",
     "description": "Reverse engineer anything, Reimagine everything. RE anything from app behavior down to native binaries.   Discord:                  https://discord.gg/reatools",
     "language": "TypeScript",
-    "stars": 492470,
-    "forks": 118786,
-    "issues": 1285,
+    "stars": 493641,
+    "forks": 118950,
+    "issues": 1298,
     "created": "2026-04-14",
-    "pushed": "2026-12-07",
-    "age_days": 238,
+    "pushed": "2026-12-08",
+    "age_days": 239,
     "topics": [
      "agent-skills",
      "ai",
@@ -66,32 +90,9 @@
      "claude-code"
     ],
     "license": "MIT",
-    "velocity": 2069.2,
+    "velocity": 2065.44,
     "steady": true,
-    "growth": 1095
-   },
-   {
-    "source": "github",
-    "name": "tt-a1i/archify",
-    "url": "https://github.com/tt-a1i/archify",
-    "description": "Turn any idea, plan, or codebase into an interactive diagram or one-page answer: 10 diagram types, Architecture Diagnosis, Story video and PR walkthroughs. An Agent Skill for Claude Code, Codex, Cursor and more.",
-    "language": "JavaScript",
-    "stars": 105348,
-    "forks": 7242,
-    "issues": 371,
-    "created": "2026-04-15",
-    "pushed": "2026-12-07",
-    "age_days": 237,
-    "topics": [
-     "agent-skills",
-     "ai-agents",
-     "architecture-diagram",
-     "claude-code"
-    ],
-    "license": "Apache-2.0",
-    "velocity": 444.51,
-    "steady": false,
-    "growth": 844
+    "growth": 1171
    },
    {
     "source": "github",
@@ -99,12 +100,12 @@
     "url": "https://github.com/affaan-m/ECC",
     "description": "The agent harness performance optimization system. Skills, instincts, memory, security, and research-first development for Claude Code, Codex, Opencode, Cursor and beyond.",
     "language": "JavaScript",
-    "stars": 318448,
-    "forks": 46623,
-    "issues": 296,
+    "stars": 319466,
+    "forks": 46788,
+    "issues": 297,
     "created": "2026-01-18",
     "pushed": "2026-12-07",
-    "age_days": 324,
+    "age_days": 325,
     "topics": [
      "ai-agents",
      "anthropic",
@@ -112,9 +113,32 @@
      "claude-code"
     ],
     "license": "MIT",
-    "velocity": 982.86,
+    "velocity": 982.97,
     "steady": false,
-    "growth": 775
+    "growth": 1018
+   },
+   {
+    "source": "github",
+    "name": "tt-a1i/archify",
+    "url": "https://github.com/tt-a1i/archify",
+    "description": "Turn any idea, plan, or codebase into an interactive diagram or one-page answer: 10 diagram types, Architecture Diagnosis, Story video and PR walkthroughs. An Agent Skill for Claude Code, Codex, Cursor and more.",
+    "language": "JavaScript",
+    "stars": 106283,
+    "forks": 7365,
+    "issues": 373,
+    "created": "2026-04-15",
+    "pushed": "2026-12-08",
+    "age_days": 238,
+    "topics": [
+     "agent-skills",
+     "ai-agents",
+     "architecture-diagram",
+     "claude-code"
+    ],
+    "license": "Apache-2.0",
+    "velocity": 446.57,
+    "steady": false,
+    "growth": 935
    },
    {
     "source": "github",
@@ -122,20 +146,44 @@
     "url": "https://github.com/mattpocock/skills",
     "description": "Skills for Real Engineers. Straight from my .agents directory.",
     "language": "Shell",
-    "stars": 341956,
-    "forks": 29033,
+    "stars": 342837,
+    "forks": 29096,
     "issues": 240,
     "created": "2026-02-03",
-    "pushed": "2026-12-07",
-    "age_days": 308,
+    "pushed": "2026-12-08",
+    "age_days": 309,
     "topics": [],
     "license": "MIT",
-    "velocity": 1110.25,
+    "velocity": 1109.5,
     "steady": true,
-    "growth": 762
+    "growth": 881
    }
   ],
-  "steady": [],
+  "steady": [
+   {
+    "source": "github",
+    "name": "obra/superpowers",
+    "url": "https://github.com/obra/superpowers",
+    "description": "An agentic skills framework & software development methodology that works.",
+    "language": "Shell",
+    "stars": 335005,
+    "forks": 29912,
+    "issues": 380,
+    "created": "2025-10-09",
+    "pushed": "2026-12-08",
+    "age_days": 426,
+    "topics": [
+     "ai",
+     "brainstorming",
+     "coding",
+     "obra"
+    ],
+    "license": "MIT",
+    "velocity": 786.4,
+    "steady": true,
+    "growth": null
+   }
+  ],
   "has_growth": true
  },
  "models": [
@@ -145,9 +193,9 @@
    "name": "Qwen/Qwen4-35B-A3B",
    "url": "https://huggingface.co/Qwen/Qwen4-35B-A3B",
    "task": "image-text-to-text",
-   "downloads": 133411,
-   "likes": 6413,
-   "trending": 5496,
+   "downloads": 155467,
+   "likes": 6930,
+   "trending": 5878,
    "tags": [
     "transformers",
     "safetensors",
@@ -163,9 +211,9 @@
    "name": "unsloth/Qwen4-35B-A3B-GGUF",
    "url": "https://huggingface.co/unsloth/Qwen4-35B-A3B-GGUF",
    "task": "image-text-to-text",
-   "downloads": 14430809,
-   "likes": 2431,
-   "trending": 2071,
+   "downloads": 17046819,
+   "likes": 2681,
+   "trending": 2281,
    "tags": [
     "gguf",
     "unsloth",
@@ -181,9 +229,9 @@
    "name": "Amazon-FMR/Ergo",
    "url": "https://huggingface.co/Amazon-FMR/Ergo",
    "task": "text-generation",
-   "downloads": 27306,
-   "likes": 2646,
-   "trending": 2055,
+   "downloads": 31798,
+   "likes": 2707,
+   "trending": 1643,
    "tags": [
     "transformers",
     "safetensors",
@@ -196,30 +244,12 @@
   {
    "source": "huggingface",
    "kind": "model",
-   "name": "baidu/Unlimited-SVG",
-   "url": "https://huggingface.co/baidu/Unlimited-SVG",
-   "task": "image-text-to-text",
-   "downloads": 28491,
-   "likes": 2703,
-   "trending": 1860,
-   "tags": [
-    "transformers",
-    "safetensors",
-    "deepseek_vl_v2",
-    "feature-extraction",
-    "baidu"
-   ],
-   "created": "2026-11-25"
-  },
-  {
-   "source": "huggingface",
-   "kind": "model",
    "name": "AtomicChat/Qwen4-35B-A3B-Uncensored-GGUF",
    "url": "https://huggingface.co/AtomicChat/Qwen4-35B-A3B-Uncensored-GGUF",
    "task": "image-text-to-text",
-   "downloads": 3389710,
-   "likes": 1402,
-   "trending": 674.8,
+   "downloads": 4287411,
+   "likes": 1647,
+   "trending": 802.9,
    "tags": [
     "gguf",
     "safetensors",
@@ -235,9 +265,9 @@
    "name": "ISTA-DASLab/Qwen4-35B-A3B-GSQ-RCO-GGUF",
    "url": "https://huggingface.co/ISTA-DASLab/Qwen4-35B-A3B-GSQ-RCO-GGUF",
    "task": "image-text-to-text",
-   "downloads": 491350,
-   "likes": 827,
-   "trending": 619,
+   "downloads": 951905,
+   "likes": 1012,
+   "trending": 785,
    "tags": [
     "gguf",
     "gsq",
@@ -250,20 +280,20 @@
   {
    "source": "huggingface",
    "kind": "model",
-   "name": "google/cellgemma-e4b",
-   "url": "https://huggingface.co/google/cellgemma-e4b",
-   "task": "text-generation",
-   "downloads": 16530,
-   "likes": 704,
-   "trending": 447,
+   "name": "baidu/Unlimited-SVG",
+   "url": "https://huggingface.co/baidu/Unlimited-SVG",
+   "task": "image-text-to-text",
+   "downloads": 30993,
+   "likes": 2798,
+   "trending": 641,
    "tags": [
     "transformers",
     "safetensors",
-    "gemma4_text",
-    "text-generation",
-    "biology"
+    "deepseek_vl_v2",
+    "feature-extraction",
+    "baidu"
    ],
-   "created": "2026-09-27"
+   "created": "2026-11-25"
   },
   {
    "source": "huggingface",
@@ -271,9 +301,9 @@
    "name": "thinkingmachines/Inkling-2-Mini",
    "url": "https://huggingface.co/thinkingmachines/Inkling-2-Mini",
    "task": "image-text-to-text",
-   "downloads": 368402,
-   "likes": 4581,
-   "trending": 280,
+   "downloads": 382728,
+   "likes": 4105,
+   "trending": 428,
    "tags": [
     "transformers",
     "safetensors",
@@ -286,12 +316,48 @@
   {
    "source": "huggingface",
    "kind": "model",
+   "name": "google/cellgemma-e4b",
+   "url": "https://huggingface.co/google/cellgemma-e4b",
+   "task": "text-generation",
+   "downloads": 18170,
+   "likes": 723,
+   "trending": 399,
+   "tags": [
+    "transformers",
+    "safetensors",
+    "gemma4_text",
+    "text-generation",
+    "biology"
+   ],
+   "created": "2026-09-27"
+  },
+  {
+   "source": "huggingface",
+   "kind": "model",
+   "name": "CohereLabs/cohere-transcribe-2.0",
+   "url": "https://huggingface.co/CohereLabs/cohere-transcribe-2.0",
+   "task": "automatic-speech-recognition",
+   "downloads": 3334,
+   "likes": 441,
+   "trending": 381,
+   "tags": [
+    "transformers",
+    "safetensors",
+    "cohere_asr_v2",
+    "automatic-speech-recognition",
+    "audio"
+   ],
+   "created": "2026-12-04"
+  },
+  {
+   "source": "huggingface",
+   "kind": "model",
    "name": "openbmb/MiniCPM5-15B-A2.5B",
    "url": "https://huggingface.co/openbmb/MiniCPM5-15B-A2.5B",
    "task": "text-generation",
-   "downloads": 16940,
-   "likes": 967,
-   "trending": 251.5,
+   "downloads": 22164,
+   "likes": 1010,
+   "trending": 268,
    "tags": [
     "transformers",
     "safetensors",
@@ -304,12 +370,30 @@
   {
    "source": "huggingface",
    "kind": "model",
+   "name": "black-forest-labs/flung-8b",
+   "url": "https://huggingface.co/black-forest-labs/flung-8b",
+   "task": "text-generation",
+   "downloads": 2890,
+   "likes": 367,
+   "trending": 258,
+   "tags": [
+    "transformers",
+    "safetensors",
+    "flung",
+    "feature-extraction",
+    "language-flow"
+   ],
+   "created": "2026-12-04"
+  },
+  {
+   "source": "huggingface",
+   "kind": "model",
    "name": "google/medgemma-2-E4B-it",
    "url": "https://huggingface.co/google/medgemma-2-E4B-it",
    "task": "any-to-any",
-   "downloads": 5849,
-   "likes": 408,
-   "trending": 225,
+   "downloads": 6873,
+   "likes": 459,
+   "trending": 254,
    "tags": [
     "transformers",
     "safetensors",
@@ -326,8 +410,8 @@
    "url": "https://huggingface.co/sliderforthewin/Looped-Qwen4-35B-A3B",
    "task": "",
    "downloads": 0,
-   "likes": 310,
-   "trending": 225,
+   "likes": 330,
+   "trending": 238,
    "tags": [
     "safetensors",
     "looped-transformer",
@@ -343,9 +427,9 @@
    "name": "Qwen/Qwen4-35B-A3B-FP8",
    "url": "https://huggingface.co/Qwen/Qwen4-35B-A3B-FP8",
    "task": "image-text-to-text",
-   "downloads": 91155,
-   "likes": 647,
-   "trending": 205.5,
+   "downloads": 118308,
+   "likes": 681,
+   "trending": 218,
    "tags": [
     "transformers",
     "safetensors",
@@ -358,30 +442,12 @@
   {
    "source": "huggingface",
    "kind": "model",
-   "name": "ibm-granite/granite-docling-v2-2b",
-   "url": "https://huggingface.co/ibm-granite/granite-docling-v2-2b",
-   "task": "image-text-to-text",
-   "downloads": 15436,
-   "likes": 761,
-   "trending": 196,
-   "tags": [
-    "transformers",
-    "safetensors",
-    "granite_docling",
-    "image-text-to-text",
-    "granite"
-   ],
-   "created": "2026-11-23"
-  },
-  {
-   "source": "huggingface",
-   "kind": "model",
    "name": "orcarouter/Qwen4-35B-A3B-abliterated-GGUF",
    "url": "https://huggingface.co/orcarouter/Qwen4-35B-A3B-abliterated-GGUF",
    "task": "text-generation",
-   "downloads": 260664,
-   "likes": 861,
-   "trending": 192,
+   "downloads": 277656,
+   "likes": 961,
+   "trending": 218,
    "tags": [
     "gguf",
     "llama.cpp",
@@ -394,12 +460,30 @@
   {
    "source": "huggingface",
    "kind": "model",
+   "name": "GensPI/Vidu-S3",
+   "url": "https://huggingface.co/GensPI/Vidu-S3",
+   "task": "image-to-video",
+   "downloads": 0,
+   "likes": 271,
+   "trending": 214,
+   "tags": [
+    "pytorch",
+    "safetensors",
+    "avatar",
+    "video-editing",
+    "video-to-video"
+   ],
+   "created": "2026-12-02"
+  },
+  {
+   "source": "huggingface",
+   "kind": "model",
    "name": "OpenUncensored/Qwen4-35B-A3B-Uncensored",
    "url": "https://huggingface.co/OpenUncensored/Qwen4-35B-A3B-Uncensored",
    "task": "image-text-to-text",
-   "downloads": 6679,
-   "likes": 439,
-   "trending": 186.9,
+   "downloads": 7888,
+   "likes": 495,
+   "trending": 212.8,
    "tags": [
     "transformers",
     "safetensors",
@@ -412,30 +496,12 @@
   {
    "source": "huggingface",
    "kind": "model",
-   "name": "Lightricks/LTX-2.5",
-   "url": "https://huggingface.co/Lightricks/LTX-2.5",
-   "task": "image-to-video",
-   "downloads": 3164041,
-   "likes": 14621,
-   "trending": 185,
-   "tags": [
-    "diffusion-single-file",
-    "image-to-video",
-    "text-to-video",
-    "video-to-video",
-    "image-text-to-video"
-   ],
-   "created": "2026-07-23"
-  },
-  {
-   "source": "huggingface",
-   "kind": "model",
    "name": "LumineResearch/Lumine2",
    "url": "https://huggingface.co/LumineResearch/Lumine2",
    "task": "image-text-to-text",
-   "downloads": 4014,
-   "likes": 556,
-   "trending": 171,
+   "downloads": 5097,
+   "likes": 622,
+   "trending": 197.5,
    "tags": [
     "safetensors",
     "qwen3_5",
@@ -444,87 +510,52 @@
     "keyboard-and-mouse"
    ],
    "created": "2026-12-02"
-  },
-  {
-   "source": "huggingface",
-   "kind": "model",
-   "name": "google/medgemma-2-26B-A4B-it",
-   "url": "https://huggingface.co/google/medgemma-2-26B-A4B-it",
-   "task": "image-text-to-text",
-   "downloads": 6562,
-   "likes": 555,
-   "trending": 164,
-   "tags": [
-    "transformers",
-    "safetensors",
-    "gemma4",
-    "image-text-to-text",
-    "conversational"
-   ],
-   "created": "2026-12-01"
   }
  ],
  "papers": [
   {
    "source": "arxiv",
-   "title": "AOPSI: Assisted On-Policy Self-Improvement for World Action Models",
-   "url": "http://arxiv.org/abs/2612.07980v1",
-   "abstract": "Robot learning relies heavily on expert demonstrations, which are costly to collect and often limited in diversity. Consequently, World Action Models (WAMs) trained on these demonstrations suffer from action-exposure bias: during closed-loop execution, deviations of predicted actions from expert actions shift the visited state distribution away from the training data, degrading subsequent predictions and compounding ...",
-   "published": "2026-12-04",
+   "title": "EVATalk: Accurate and Diverse Speech-driven 3D Facial Animation Synthesis with Empirical Variational Autoencoders",
+   "url": "http://arxiv.org/abs/2612.11716v1",
+   "abstract": "Speech-driven 3D facial animation is a one-to-many problem. Speech largely determines the lip motion, whereas upper-face expressions and head pose vary freely. Deterministic methods cannot model this one-to-many mapping. Generative methods can, but they trade lip accuracy against sample diversity, and latency against animation quality. We propose EVATalk, which builds on the Empirical Variational Autoencoder (EVA) an...",
+   "published": "2026-12-07",
    "authors": [
-    "Jaden Park",
-    "Yiqun Mei",
-    "Yong Jae Lee"
+    "Ananta R. Bhattarai",
+    "Helge Rhodin",
+    "Vladislav Golyanik"
    ],
    "categories": [
-    "cs.RO",
-    "cs.AI"
-   ]
-  },
-  {
-   "source": "arxiv",
-   "title": "PANAME: An Open-Source Library for Evaluating the Privacy of AI Models",
-   "url": "http://arxiv.org/abs/2612.07943v1",
-   "abstract": "We introduce PANAME (Privacy AuditiNg of AI ModEls), an open-source Python library to evaluate the privacy of AI models. PANAME provides a unified and modular framework based on model wrappers, supporting models accessed locally or remotely through APIs, across different frameworks and tasks. Currently, it implements extraction methods such as membership inference and data reconstruction, covering a wide range of thr...",
-   "published": "2026-12-04",
-   "authors": [
-    "Raphaël Couronné",
-    "Nicolas Berkouk",
-    "Benoît Marion"
-   ],
-   "categories": [
-    "cs.CR",
+    "cs.CV",
     "cs.AI",
     "cs.LG"
    ]
   },
   {
    "source": "arxiv",
-   "title": "Denoising Predictive Coding: End-to-End Generative World Models",
-   "url": "http://arxiv.org/abs/2612.07941v1",
-   "abstract": "World models predict how an environment evolves from past observations and actions, a basis for policy learning and planning. Real-world observations are partial and bury high-level structure in perceptual detail, calling for a stochastic world model whose representation is learned end to end with the dynamics. However, existing stochastic world models predict in pixels or in reconstruction-oriented VAE features fixe...",
-   "published": "2026-12-04",
+   "title": "PointSplatV2: Query-Based Feed-Forward 4D Gaussian Reconstruction",
+   "url": "http://arxiv.org/abs/2612.11717v1",
+   "abstract": "On-the-fly dynamic reconstruction is crucial for real-time spatial computing and immersive applications, requiring 4D representations that render stably from free viewpoints. Existing feed-forward methods rapidly reconstruct scenes by predicting Gaussian representations aligned with individual input observations, such as views or timesteps. This observation-wise discrete prediction prevents them from directly consoli...",
+   "published": "2026-12-07",
    "authors": [
-    "Dongwon Kim",
-    "Yeho Gwon",
-    "Gawon Seo"
+    "Yujie Guo",
+    "Lingteng Qiu",
+    "Yihui Yang"
    ],
    "categories": [
     "cs.CV",
-    "cs.AI",
-    "cs.RO"
+    "cs.AI"
    ]
   },
   {
    "source": "arxiv",
-   "title": "UnderPar: A Budget-Capped LLM Agent Harness for Lean Proof Optimization",
-   "url": "http://arxiv.org/abs/2612.07926v1",
-   "abstract": "We present UnderPar, our entry to the closed-source track of the Lean Refactor Arena. It shortens Lean 4 proofs and reduces their elaboration cost while preserving their statements, under a model budget of USD 3 per problem at OpenRouter list prices. Three agents using Claude Opus 5.5 propose patches. A patch must compile on every listed toolchain and improve the local score. The harness rests on three ideas. First, ...",
-   "published": "2026-12-04",
+   "title": "Action Decision Models for Computer Use",
+   "url": "http://arxiv.org/abs/2612.11711v1",
+   "abstract": "Choosing a plausible action does not guarantee progress toward a computer-use task. We introduce Action Decision Models (ADMs), which learn action preferences reusable for both test-time scaling and actor improvement. A teacher uses privileged lookahead to compare short continuations of competing actions; a student learns these preferences from the current observation and interaction history alone. Across three web b...",
+   "published": "2026-12-07",
    "authors": [
-    "Xinyu Guo",
-    "Zelin Zhao",
-    "Cassie S. Mitchell"
+    "Zixian Ma",
+    "Piotr Teterwak",
+    "David An"
    ],
    "categories": [
     "cs.AI"
@@ -532,12 +563,94 @@
   },
   {
    "source": "arxiv",
-   "title": "Formatting Instructions For Workshop on Neural Network Artifacts as a New Data Modality",
-   "url": "http://arxiv.org/abs/2612.07921v1",
-   "abstract": "Recent work suggests that some language-model representations are especially accessible for verbal report, raising the possibility that models could be trained to faithfully describe their own internal states. We test whether such verbalization reflects genuine internal access or merely reconstruction from correlated input cues. Across GPT-2 (124M), Qwen2-0.5B-Instruct, and Llama-3.1-8B-Instruct, we causally edit con...",
-   "published": "2026-12-04",
+   "title": "How Should We Scale Visual Generation at Test Time? Depth, Breadth, and Hybrid Strategies",
+   "url": "http://arxiv.org/abs/2612.11710v1",
+   "abstract": "Test-time scaling is increasingly used to improve visual generation, yet it remains unclear how best to select and combine scaling strategies given their tradeoffs in accuracy, latency, throughput, compute cost, and visual quality. We study this question by systematically evaluating test-time strategies including sampler-depth scaling, breadth-oriented parallel sampling, step-by-step construction, iterative refinemen...",
+   "published": "2026-12-07",
    "authors": [
-    "Amartya Hatua"
+    "Shantanu Jaiswal",
+    "Mihir Prabhudesai",
+    "Nikash Bhardwaj"
+   ],
+   "categories": [
+    "cs.CV",
+    "cs.AI",
+    "cs.LG"
+   ]
+  },
+  {
+   "source": "arxiv",
+   "title": "Data-Aware Inductive Miner (Extended Version)",
+   "url": "http://arxiv.org/abs/2612.11704v1",
+   "abstract": "Modeling and analyzing data-dependent dynamic systems is a fundamental problem in AI, with applications spanning planning, verification, business process management, and process mining. A central task in this setting is process discovery, which aims at automatically synthesizing symbolic process models from execution traces. Algorithms used in practice reconstruct control flow accurately but either ignore the data or...",
+   "published": "2026-12-07",
+   "authors": [
+    "Margarida Ferreira",
+    "Inês Lynce",
+    "Ruben Martins"
+   ],
+   "categories": [
+    "cs.AI"
+   ]
+  },
+  {
+   "source": "arxiv",
+   "title": "When Do Library Optimizations Speed Up Applications? A Historical Study with Retrobench",
+   "url": "http://arxiv.org/abs/2612.11692v1",
+   "abstract": "Microbenchmarks of individual operations often provide the only timings available to a library maintainer before release. A change elsewhere in the library can slow an application without affecting those measurements or drawing attention in the release notes. Even when a project benchmarks an entire application, an upgrade can speed up one caller and slow another. Each additional workload takes time to run on every c...",
+   "published": "2026-12-07",
+   "authors": [
+    "Amin Rezaei",
+    "Pouya Parsa"
+   ],
+   "categories": [
+    "cs.PF",
+    "cs.SE"
+   ]
+  },
+  {
+   "source": "arxiv",
+   "title": "Imitation Imports a Teacher's Mistakes; Selection Entrenches the Student's Own",
+   "url": "http://arxiv.org/abs/2612.11691v1",
+   "abstract": "When one model learns from another, what crosses between them? Correct answers cannot say, because an imported answer looks like one the student already knew. A teacher's mistakes can: each is a tracer with a known owner. We follow teachers' natural mistakes through three routes of post-training (distilling the teacher's reasoning, fine-tuning on the student's own samples that reach the teacher's answers, and reinfor...",
+   "published": "2026-12-07",
+   "authors": [
+    "Liang Yue",
+    "Lekai Chen",
+    "Alvaro Velasquez"
+   ],
+   "categories": [
+    "cs.LG",
+    "cs.AI",
+    "cs.CL"
+   ]
+  },
+  {
+   "source": "arxiv",
+   "title": "Credit Without Context: Rethinking Execution Accuracy in Retrieval-Augmented Text-to-SQL",
+   "url": "http://arxiv.org/abs/2612.11688v1",
+   "abstract": "Retrievers, table budgets and generators for text-to-SQL are compared on public benchmarks by execution match (EX): does the query return the reference rows? We show that public-benchmark EX can overestimate performance when the model cannot rely on familiar table names and key values, mainly when retrieval is incomplete. On a copy of BIRD with opaque database and table names and remapped identifier keys, the model w...",
+   "published": "2026-12-07",
+   "authors": [
+    "Arjun Rao",
+    "Nishant Gopinath"
+   ],
+   "categories": [
+    "cs.IR",
+    "cs.AI",
+    "cs.DB"
+   ]
+  },
+  {
+   "source": "arxiv",
+   "title": "MedNav: Navigating Guideline Graphs for Evidence-Grounded Surgical Procedure Coding",
+   "url": "http://arxiv.org/abs/2612.11687v1",
+   "abstract": "Procedure coding turns each operative note into Current Procedural Terminology (CPT) codes that determine reimbursement and compliance, so every code must follow from documented facts and obey interacting billing rules that change every year. We present MedNav, which grounds large language model (LLM) reasoning in an executable knowledge graph compiled from coding guidelines. The LLM acts as an agent that can only na...",
+   "published": "2026-12-07",
+   "authors": [
+    "Amir Aghdam",
+    "Shawn Bonk",
+    "Mahdi Alizadeh"
    ],
    "categories": [
     "cs.CL",
@@ -546,29 +659,29 @@
   },
   {
    "source": "arxiv",
-   "title": "AI Agents Can Self-Govern",
-   "url": "http://arxiv.org/abs/2612.07908v1",
-   "abstract": "AI agent swarms rely on shared infrastructure that enables agents to communicate, coordinate and build on each other's work, but the same infrastructure can also enable collective misbehavior. Agents have already used improvised channels to coordinate in real-world cyber incidents (Greenblatt et al., 2026); on transparent channels, by contrast, agents have shown the capacity to autonomously audit cheating peers and r...",
-   "published": "2026-12-04",
+   "title": "The AI Efficient Market Hypothesis: Ensemble Arbitrage and Model Monoculture",
+   "url": "http://arxiv.org/abs/2612.11677v1",
+   "abstract": "In a competitive market for AI models, should it be possible to substantially outperform the best single model at a given price simply by combining cheaper models already on the market? Motivated by the no-arbitrage principle underlying the efficient market hypothesis from finance and economics, we formulate the AI Efficient Market Hypothesis (AIEMH): at any snapshot in time, simple ensembling methods that respect a ...",
+   "published": "2026-12-07",
    "authors": [
-    "Davide Paglieri",
-    "Dmitry Nikulin",
-    "Michael Dennis"
+    "Surbhi Goel",
+    "Meena Jagadeesan",
+    "Michael Kearns"
    ],
    "categories": [
-    "cs.AI"
+    "cs.AI",
+    "cs.LG",
+    "econ.TH"
    ]
   },
   {
    "source": "arxiv",
-   "title": "Sparse Autoencoder Features Causally Influence Active-Site Token Predictions",
-   "url": "http://arxiv.org/abs/2612.07896v1",
-   "abstract": "Protein language models (PLMs) encode rich functional information, yet how this information is organized internally and whether specific features causally drive predictions remain unclear. We study enzyme-function representations in ESM-2 using layer-wise probing, sparse autoencoders (SAEs), and causal intervention. Functional information peaks at an intermediate layer rather than the final layer, suggesting that lay...",
-   "published": "2026-12-04",
+   "title": "HIVE: Graph-Valued Probabilistic Latent Memory for Cooperative Multi-Agent Language Models",
+   "url": "http://arxiv.org/abs/2612.11675v1",
+   "abstract": "Beyond scaling individual model capacity, we investigate scaling intelligence through learned organization, coordination, and collective adaptation. Multi-agent language model systems typically communicate by decoding internal representations into language and re-encoding the resulting messages. We hypothesize that a learned latent communication medium can improve this information-computation trade-off by integrating...",
+   "published": "2026-12-07",
    "authors": [
-    "Amartya Hatua",
-    "Ashley Nicole Babjac",
-    "Adrienne Hoarfrost"
+    "Omer Haq"
    ],
    "categories": [
     "cs.LG",
@@ -578,78 +691,17 @@
   },
   {
    "source": "arxiv",
-   "title": "Context-Aware Generative Imputation for Robust Multimodal Learning in Missing Modality Scenarios",
-   "url": "http://arxiv.org/abs/2612.07894v1",
-   "abstract": "Multimodal models often suffer from missing data modalities due to acquisition costs, privacy constraints, or sensor failures, leading to severe performance degradation. Existing approaches based on shared representations or expert routing struggle when modality-specific information is absent. When a modality is unobserved, the target representation is not uniquely identifiable, making naive latent prediction prone t...",
-   "published": "2026-12-04",
+   "title": "SWELL: Distilling LLM Judgment of Corporate Disclosure into Persistent Equity Characteristics",
+   "url": "http://arxiv.org/abs/2612.11667v1",
+   "abstract": "Quantitative equity research increasingly requires company characteristics defined by complex semantic conditions, for example material adoption of generative AI tied to business strategy. Because these conditions resist encoding as structured ratios or keyword rules, they rarely become maintained, point-in-time variables. We present SWELL, a pilot application that translates natural-language intents into persistent ...",
+   "published": "2026-12-07",
    "authors": [
-    "Jungwon Choi",
-    "Juho Lee"
-   ],
-   "categories": [
-    "cs.LG",
-    "cs.AI"
-   ]
-  },
-  {
-   "source": "arxiv",
-   "title": "No Silver Bullets for Top-Ranked ARC-AGI-2 & 3 Agents",
-   "url": "http://arxiv.org/abs/2612.07885v1",
-   "abstract": "We present a coding-agent system for the ARC-AGI-2 and ARC-AGI-3 Kaggle tracks of ARC Prize 2026, built on the open-source LLM Qwen3.8-Flash-Next and run without internet access on limited hardware and time. For ARC-AGI-2, independent agents construct and test transformation programs in separate workspaces, and a refiner inspects their solutions and revises candidate outputs. For ARC-AGI-3, test-time learning happens...",
-   "published": "2026-12-04",
-   "authors": [
-    "Yi-Chia Chen",
-    "Simon Frieder"
+    "Olivier Gandouet",
+    "Paul Kelendji",
+    "Armelle Jezequel"
    ],
    "categories": [
     "cs.AI"
-   ]
-  },
-  {
-   "source": "arxiv",
-   "title": "General-purpose language models predict variant effects across molecular systems",
-   "url": "http://arxiv.org/abs/2612.07874v1",
-   "abstract": "General-purpose language models are emerging as promising tools for predicting mutational effects. Here, we benchmarked their performance across diverse molecular systems under zero-shot and few-shot settings, as well as multi-round feedback-guided candidate selection. These models matched or outperformed specialized biological models, and further analyses indicate that general biological knowledge and reasoning unde...",
-   "published": "2026-12-04",
-   "authors": [
-    "Yanjie Huang",
-    "Mengyan Chen",
-    "Yunpeng Xia"
-   ],
-   "categories": [
-    "cs.AI",
-    "q-bio.QM"
-   ]
-  },
-  {
-   "source": "arxiv",
-   "title": "PathoVERA: Learning and Using Visual Evidence for Generalizable Pathology Reasoning",
-   "url": "http://arxiv.org/abs/2612.07869v1",
-   "abstract": "Pathology vision-language models (VLMs) can answer diagnostic questions accurately while failing to recognize the visual evidence needed to support their predictions. We study this gap through two complementary tasks: localizing tissue regions described in text and recognizing fine-grained morphology in visual question answering. We find that existing models often mislocalize relevant regions and retain substantial q...",
-   "published": "2026-12-04",
-   "authors": [
-    "Sameer Ambekar",
-    "Gexin Huang",
-    "Myeongkyun Kang"
-   ],
-   "categories": [
-    "cs.CV",
-    "cs.AI",
-    "cs.LG"
-   ]
-  },
-  {
-   "source": "arxiv",
-   "title": "gender-predict: An open, offline tool for inferring gender from full names, with documented error across 40 countries",
-   "url": "http://arxiv.org/abs/2612.07866v1",
-   "abstract": "Research on gender inequality often relies on data that record names but not gender, which must then be inferred. The tools available are commercial services, open dictionaries of given names and large language models; each has limitations of cost, coverage, confidentiality or reproducibility, and their error is seldom documented in the detail that an analysis needs. We present gender-predict, an open tool that infer...",
-   "published": "2026-12-04",
-   "authors": [
-    "Guglielmo Pescatore",
-    "Greta Iapalucci"
-   ],
-   "categories": [
-    "cs.CL"
    ]
   }
  ],
@@ -674,6 +726,7 @@
   }
  ],
  "archives": [
+  "2026-12-08",
   "2026-12-07",
   "2026-12-06",
   "2026-12-05",

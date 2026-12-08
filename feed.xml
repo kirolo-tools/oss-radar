@@ -4,42 +4,42 @@
 <link>https://kirolo-tools.github.io/oss-radar/</link>
 <description>Rising repositories, trending models and new papers, collected automatically every day.</description>
 <language>en</language>
-<lastBuildDate>2026-12-08T06:00:00Z</lastBuildDate>
+<lastBuildDate>2026-12-09T06:00:00Z</lastBuildDate>
 <item><title>stablyai/orca — Orca lets you run a fleet of bots with your own subscription (e.g. Claude Code, Grok, Agy,</title>
-<link>https://github.com/stablyai/orca</link><guid>https://github.com/stablyai/orca</guid><pubDate>Tue, 08 Dec 2026 06:00:00 +0000</pubDate>
-<description>Up 3.0k stars since the last snapshot. Stars: 163081. Language: TypeScript.</description></item><item><title>Niko1221/Strata — Big AI models on any consumer hardware: one-click install for Windows / Linux / Mac. Strat</title>
-<link>https://github.com/Niko1221/Strata</link><guid>https://github.com/Niko1221/Strata</guid><pubDate>Tue, 08 Dec 2026 06:00:00 +0000</pubDate>
-<description>Up 2.4k stars since the last snapshot. Stars: 56082. Language: C++.</description></item><item><title>morluto/rea — Reverse engineer anything, Reimagine everything. RE anything from app behavior down to nat</title>
-<link>https://github.com/morluto/rea</link><guid>https://github.com/morluto/rea</guid><pubDate>Tue, 08 Dec 2026 06:00:00 +0000</pubDate>
-<description>Up 1.1k stars since the last snapshot. Stars: 492470. Language: TypeScript.</description></item><item><title>tt-a1i/archify — Turn any idea, plan, or codebase into an interactive diagram or one-page answer: 10 diagra</title>
-<link>https://github.com/tt-a1i/archify</link><guid>https://github.com/tt-a1i/archify</guid><pubDate>Tue, 08 Dec 2026 06:00:00 +0000</pubDate>
-<description>Up 844 stars since the last snapshot. Stars: 105348. Language: JavaScript.</description></item><item><title>affaan-m/ECC — The agent harness performance optimization system. Skills, instincts, memory, security, an</title>
-<link>https://github.com/affaan-m/ECC</link><guid>https://github.com/affaan-m/ECC</guid><pubDate>Tue, 08 Dec 2026 06:00:00 +0000</pubDate>
-<description>Up 775 stars since the last snapshot. Stars: 318448. Language: JavaScript.</description></item><item><title>mattpocock/skills — Skills for Real Engineers. Straight from my .agents directory.</title>
-<link>https://github.com/mattpocock/skills</link><guid>https://github.com/mattpocock/skills</guid><pubDate>Tue, 08 Dec 2026 06:00:00 +0000</pubDate>
-<description>Up 762 stars since the last snapshot. Stars: 341956. Language: Shell.</description></item><item><title>Trending model: Qwen/Qwen4-35B-A3B</title>
-<link>https://huggingface.co/Qwen/Qwen4-35B-A3B</link><guid>https://huggingface.co/Qwen/Qwen4-35B-A3B</guid><pubDate>Tue, 08 Dec 2026 06:00:00 +0000</pubDate>
-<description>Hugging Face trending model. Likes 6413, downloads 133411.</description></item><item><title>Trending model: unsloth/Qwen4-35B-A3B-GGUF</title>
-<link>https://huggingface.co/unsloth/Qwen4-35B-A3B-GGUF</link><guid>https://huggingface.co/unsloth/Qwen4-35B-A3B-GGUF</guid><pubDate>Tue, 08 Dec 2026 06:00:00 +0000</pubDate>
-<description>Hugging Face trending model. Likes 2431, downloads 14430809.</description></item><item><title>Trending model: Amazon-FMR/Ergo</title>
-<link>https://huggingface.co/Amazon-FMR/Ergo</link><guid>https://huggingface.co/Amazon-FMR/Ergo</guid><pubDate>Tue, 08 Dec 2026 06:00:00 +0000</pubDate>
-<description>Hugging Face trending model. Likes 2646, downloads 27306.</description></item><item><title>Trending model: baidu/Unlimited-SVG</title>
-<link>https://huggingface.co/baidu/Unlimited-SVG</link><guid>https://huggingface.co/baidu/Unlimited-SVG</guid><pubDate>Tue, 08 Dec 2026 06:00:00 +0000</pubDate>
-<description>Hugging Face trending model. Likes 2703, downloads 28491.</description></item><item><title>Trending model: AtomicChat/Qwen4-35B-A3B-Uncensored-GGUF</title>
-<link>https://huggingface.co/AtomicChat/Qwen4-35B-A3B-Uncensored-GGUF</link><guid>https://huggingface.co/AtomicChat/Qwen4-35B-A3B-Uncensored-GGUF</guid><pubDate>Tue, 08 Dec 2026 06:00:00 +0000</pubDate>
-<description>Hugging Face trending model. Likes 1402, downloads 3389710.</description></item><item><title>Trending model: ISTA-DASLab/Qwen4-35B-A3B-GSQ-RCO-GGUF</title>
-<link>https://huggingface.co/ISTA-DASLab/Qwen4-35B-A3B-GSQ-RCO-GGUF</link><guid>https://huggingface.co/ISTA-DASLab/Qwen4-35B-A3B-GSQ-RCO-GGUF</guid><pubDate>Tue, 08 Dec 2026 06:00:00 +0000</pubDate>
-<description>Hugging Face trending model. Likes 827, downloads 491350.</description></item><item><title>AOPSI: Assisted On-Policy Self-Improvement for World Action Models</title>
-<link>http://arxiv.org/abs/2612.07980v1</link><guid>http://arxiv.org/abs/2612.07980v1</guid><pubDate>2026-12-04T00:00:00Z</pubDate>
-<description>Robot learning relies heavily on expert demonstrations, which are costly to collect and often limited in diversity. Consequently, World Action Models (WAMs) trained on these demonstrations suffer from action-exposure bias: during closed-loop execution, deviations of predicted actions from expert act</description></item><item><title>PANAME: An Open-Source Library for Evaluating the Privacy of AI Models</title>
-<link>http://arxiv.org/abs/2612.07943v1</link><guid>http://arxiv.org/abs/2612.07943v1</guid><pubDate>2026-12-04T00:00:00Z</pubDate>
-<description>We introduce PANAME (Privacy AuditiNg of AI ModEls), an open-source Python library to evaluate the privacy of AI models. PANAME provides a unified and modular framework based on model wrappers, supporting models accessed locally or remotely through APIs, across different frameworks and tasks. Curren</description></item><item><title>Denoising Predictive Coding: End-to-End Generative World Models</title>
-<link>http://arxiv.org/abs/2612.07941v1</link><guid>http://arxiv.org/abs/2612.07941v1</guid><pubDate>2026-12-04T00:00:00Z</pubDate>
-<description>World models predict how an environment evolves from past observations and actions, a basis for policy learning and planning. Real-world observations are partial and bury high-level structure in perceptual detail, calling for a stochastic world model whose representation is learned end to end with t</description></item><item><title>UnderPar: A Budget-Capped LLM Agent Harness for Lean Proof Optimization</title>
-<link>http://arxiv.org/abs/2612.07926v1</link><guid>http://arxiv.org/abs/2612.07926v1</guid><pubDate>2026-12-04T00:00:00Z</pubDate>
-<description>We present UnderPar, our entry to the closed-source track of the Lean Refactor Arena. It shortens Lean 4 proofs and reduces their elaboration cost while preserving their statements, under a model budget of USD 3 per problem at OpenRouter list prices. Three agents using Claude Opus 5.5 propose patche</description></item><item><title>Formatting Instructions For Workshop on Neural Network Artifacts as a New Data Modality</title>
-<link>http://arxiv.org/abs/2612.07921v1</link><guid>http://arxiv.org/abs/2612.07921v1</guid><pubDate>2026-12-04T00:00:00Z</pubDate>
-<description>Recent work suggests that some language-model representations are especially accessible for verbal report, raising the possibility that models could be trained to faithfully describe their own internal states. We test whether such verbalization reflects genuine internal access or merely reconstructi</description></item><item><title>AI Agents Can Self-Govern</title>
-<link>http://arxiv.org/abs/2612.07908v1</link><guid>http://arxiv.org/abs/2612.07908v1</guid><pubDate>2026-12-04T00:00:00Z</pubDate>
-<description>AI agent swarms rely on shared infrastructure that enables agents to communicate, coordinate and build on each other's work, but the same infrastructure can also enable collective misbehavior. Agents have already used improvised channels to coordinate in real-world cyber incidents (Greenblatt et al.</description></item>
+<link>https://github.com/stablyai/orca</link><guid>https://github.com/stablyai/orca</guid><pubDate>Wed, 09 Dec 2026 06:00:00 +0000</pubDate>
+<description>Up 3.2k stars since the last snapshot. Stars: 166296. Language: TypeScript.</description></item><item><title>Niko1221/Strata — Big AI models on any consumer hardware: one-click install for Windows / Linux / Mac. Strat</title>
+<link>https://github.com/Niko1221/Strata</link><guid>https://github.com/Niko1221/Strata</guid><pubDate>Wed, 09 Dec 2026 06:00:00 +0000</pubDate>
+<description>Up 1.6k stars since the last snapshot. Stars: 57688. Language: C++.</description></item><item><title>morluto/rea — Reverse engineer anything, Reimagine everything. RE anything from app behavior down to nat</title>
+<link>https://github.com/morluto/rea</link><guid>https://github.com/morluto/rea</guid><pubDate>Wed, 09 Dec 2026 06:00:00 +0000</pubDate>
+<description>Up 1.2k stars since the last snapshot. Stars: 493641. Language: TypeScript.</description></item><item><title>affaan-m/ECC — The agent harness performance optimization system. Skills, instincts, memory, security, an</title>
+<link>https://github.com/affaan-m/ECC</link><guid>https://github.com/affaan-m/ECC</guid><pubDate>Wed, 09 Dec 2026 06:00:00 +0000</pubDate>
+<description>Up 1.0k stars since the last snapshot. Stars: 319466. Language: JavaScript.</description></item><item><title>tt-a1i/archify — Turn any idea, plan, or codebase into an interactive diagram or one-page answer: 10 diagra</title>
+<link>https://github.com/tt-a1i/archify</link><guid>https://github.com/tt-a1i/archify</guid><pubDate>Wed, 09 Dec 2026 06:00:00 +0000</pubDate>
+<description>Up 935 stars since the last snapshot. Stars: 106283. Language: JavaScript.</description></item><item><title>mattpocock/skills — Skills for Real Engineers. Straight from my .agents directory.</title>
+<link>https://github.com/mattpocock/skills</link><guid>https://github.com/mattpocock/skills</guid><pubDate>Wed, 09 Dec 2026 06:00:00 +0000</pubDate>
+<description>Up 881 stars since the last snapshot. Stars: 342837. Language: Shell.</description></item><item><title>Trending model: Qwen/Qwen4-35B-A3B</title>
+<link>https://huggingface.co/Qwen/Qwen4-35B-A3B</link><guid>https://huggingface.co/Qwen/Qwen4-35B-A3B</guid><pubDate>Wed, 09 Dec 2026 06:00:00 +0000</pubDate>
+<description>Hugging Face trending model. Likes 6930, downloads 155467.</description></item><item><title>Trending model: unsloth/Qwen4-35B-A3B-GGUF</title>
+<link>https://huggingface.co/unsloth/Qwen4-35B-A3B-GGUF</link><guid>https://huggingface.co/unsloth/Qwen4-35B-A3B-GGUF</guid><pubDate>Wed, 09 Dec 2026 06:00:00 +0000</pubDate>
+<description>Hugging Face trending model. Likes 2681, downloads 17046819.</description></item><item><title>Trending model: Amazon-FMR/Ergo</title>
+<link>https://huggingface.co/Amazon-FMR/Ergo</link><guid>https://huggingface.co/Amazon-FMR/Ergo</guid><pubDate>Wed, 09 Dec 2026 06:00:00 +0000</pubDate>
+<description>Hugging Face trending model. Likes 2707, downloads 31798.</description></item><item><title>Trending model: AtomicChat/Qwen4-35B-A3B-Uncensored-GGUF</title>
+<link>https://huggingface.co/AtomicChat/Qwen4-35B-A3B-Uncensored-GGUF</link><guid>https://huggingface.co/AtomicChat/Qwen4-35B-A3B-Uncensored-GGUF</guid><pubDate>Wed, 09 Dec 2026 06:00:00 +0000</pubDate>
+<description>Hugging Face trending model. Likes 1647, downloads 4287411.</description></item><item><title>Trending model: ISTA-DASLab/Qwen4-35B-A3B-GSQ-RCO-GGUF</title>
+<link>https://huggingface.co/ISTA-DASLab/Qwen4-35B-A3B-GSQ-RCO-GGUF</link><guid>https://huggingface.co/ISTA-DASLab/Qwen4-35B-A3B-GSQ-RCO-GGUF</guid><pubDate>Wed, 09 Dec 2026 06:00:00 +0000</pubDate>
+<description>Hugging Face trending model. Likes 1012, downloads 951905.</description></item><item><title>Trending model: baidu/Unlimited-SVG</title>
+<link>https://huggingface.co/baidu/Unlimited-SVG</link><guid>https://huggingface.co/baidu/Unlimited-SVG</guid><pubDate>Wed, 09 Dec 2026 06:00:00 +0000</pubDate>
+<description>Hugging Face trending model. Likes 2798, downloads 30993.</description></item><item><title>EVATalk: Accurate and Diverse Speech-driven 3D Facial Animation Synthesis with Empirical Variational Autoencoders</title>
+<link>http://arxiv.org/abs/2612.11716v1</link><guid>http://arxiv.org/abs/2612.11716v1</guid><pubDate>2026-12-07T00:00:00Z</pubDate>
+<description>Speech-driven 3D facial animation is a one-to-many problem. Speech largely determines the lip motion, whereas upper-face expressions and head pose vary freely. Deterministic methods cannot model this one-to-many mapping. Generative methods can, but they trade lip accuracy against sample diversity, a</description></item><item><title>PointSplatV2: Query-Based Feed-Forward 4D Gaussian Reconstruction</title>
+<link>http://arxiv.org/abs/2612.11717v1</link><guid>http://arxiv.org/abs/2612.11717v1</guid><pubDate>2026-12-07T00:00:00Z</pubDate>
+<description>On-the-fly dynamic reconstruction is crucial for real-time spatial computing and immersive applications, requiring 4D representations that render stably from free viewpoints. Existing feed-forward methods rapidly reconstruct scenes by predicting Gaussian representations aligned with individual input</description></item><item><title>Action Decision Models for Computer Use</title>
+<link>http://arxiv.org/abs/2612.11711v1</link><guid>http://arxiv.org/abs/2612.11711v1</guid><pubDate>2026-12-07T00:00:00Z</pubDate>
+<description>Choosing a plausible action does not guarantee progress toward a computer-use task. We introduce Action Decision Models (ADMs), which learn action preferences reusable for both test-time scaling and actor improvement. A teacher uses privileged lookahead to compare short continuations of competing ac</description></item><item><title>How Should We Scale Visual Generation at Test Time? Depth, Breadth, and Hybrid Strategies</title>
+<link>http://arxiv.org/abs/2612.11710v1</link><guid>http://arxiv.org/abs/2612.11710v1</guid><pubDate>2026-12-07T00:00:00Z</pubDate>
+<description>Test-time scaling is increasingly used to improve visual generation, yet it remains unclear how best to select and combine scaling strategies given their tradeoffs in accuracy, latency, throughput, compute cost, and visual quality. We study this question by systematically evaluating test-time strate</description></item><item><title>Data-Aware Inductive Miner (Extended Version)</title>
+<link>http://arxiv.org/abs/2612.11704v1</link><guid>http://arxiv.org/abs/2612.11704v1</guid><pubDate>2026-12-07T00:00:00Z</pubDate>
+<description>Modeling and analyzing data-dependent dynamic systems is a fundamental problem in AI, with applications spanning planning, verification, business process management, and process mining. A central task in this setting is process discovery, which aims at automatically synthesizing symbolic process mod</description></item><item><title>When Do Library Optimizations Speed Up Applications? A Historical Study with Retrobench</title>
+<link>http://arxiv.org/abs/2612.11692v1</link><guid>http://arxiv.org/abs/2612.11692v1</guid><pubDate>2026-12-07T00:00:00Z</pubDate>
+<description>Microbenchmarks of individual operations often provide the only timings available to a library maintainer before release. A change elsewhere in the library can slow an application without affecting those measurements or drawing attention in the release notes. Even when a project benchmarks an entire</description></item>
 </channel></rss>
