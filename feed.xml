@@ -4,42 +4,42 @@
 <link>https://kirolo-tools.github.io/oss-radar/</link>
 <description>Rising repositories, trending models and new papers, collected automatically every day.</description>
 <language>en</language>
-<lastBuildDate>2026-12-10T06:00:00Z</lastBuildDate>
+<lastBuildDate>2026-12-11T06:00:00Z</lastBuildDate>
 <item><title>stablyai/orca — Orca lets you run a fleet of bots with your own subscription (e.g. Claude Code, Grok, Agy,</title>
-<link>https://github.com/stablyai/orca</link><guid>https://github.com/stablyai/orca</guid><pubDate>Thu, 10 Dec 2026 06:00:00 +0000</pubDate>
-<description>Up 3.0k stars since the last snapshot. Stars: 169258. Language: TypeScript.</description></item><item><title>Niko1221/Strata — Big AI models on any consumer hardware: one-click install for Windows / Linux / Mac. Strat</title>
-<link>https://github.com/Niko1221/Strata</link><guid>https://github.com/Niko1221/Strata</guid><pubDate>Thu, 10 Dec 2026 06:00:00 +0000</pubDate>
-<description>Up 1.1k stars since the last snapshot. Stars: 58778. Language: C++.</description></item><item><title>morluto/rea — Reverse engineer anything, Reimagine everything. RE anything from app behavior down to nat</title>
-<link>https://github.com/morluto/rea</link><guid>https://github.com/morluto/rea</guid><pubDate>Thu, 10 Dec 2026 06:00:00 +0000</pubDate>
-<description>Up 1.0k stars since the last snapshot. Stars: 494648. Language: TypeScript.</description></item><item><title>BaaRai/ARTEX — ARTEX: AI autonomous penetration testing system. Self-hosted, model-agnostic, evidence-bac</title>
-<link>https://github.com/BaaRai/ARTEX</link><guid>https://github.com/BaaRai/ARTEX</guid><pubDate>Thu, 10 Dec 2026 06:00:00 +0000</pubDate>
-<description>Up 816 stars since the last snapshot. Stars: 35656. Language: Go.</description></item><item><title>mattpocock/skills — Skills for Real Engineers. Straight from my .agents directory.</title>
-<link>https://github.com/mattpocock/skills</link><guid>https://github.com/mattpocock/skills</guid><pubDate>Thu, 10 Dec 2026 06:00:00 +0000</pubDate>
-<description>Up 764 stars since the last snapshot. Stars: 343601. Language: Shell.</description></item><item><title>affaan-m/ECC — The agent harness performance optimization system. Skills, instincts, memory, security, an</title>
-<link>https://github.com/affaan-m/ECC</link><guid>https://github.com/affaan-m/ECC</guid><pubDate>Thu, 10 Dec 2026 06:00:00 +0000</pubDate>
-<description>Up 729 stars since the last snapshot. Stars: 320195. Language: JavaScript.</description></item><item><title>Trending model: Qwen/Qwen4-35B-A3B</title>
-<link>https://huggingface.co/Qwen/Qwen4-35B-A3B</link><guid>https://huggingface.co/Qwen/Qwen4-35B-A3B</guid><pubDate>Thu, 10 Dec 2026 06:00:00 +0000</pubDate>
-<description>Hugging Face trending model. Likes 7477, downloads 185717.</description></item><item><title>Trending model: unsloth/Qwen4-35B-A3B-GGUF</title>
-<link>https://huggingface.co/unsloth/Qwen4-35B-A3B-GGUF</link><guid>https://huggingface.co/unsloth/Qwen4-35B-A3B-GGUF</guid><pubDate>Thu, 10 Dec 2026 06:00:00 +0000</pubDate>
-<description>Hugging Face trending model. Likes 2992, downloads 19657794.</description></item><item><title>Trending model: AtomicChat/Qwen4-35B-A3B-Uncensored-GGUF</title>
-<link>https://huggingface.co/AtomicChat/Qwen4-35B-A3B-Uncensored-GGUF</link><guid>https://huggingface.co/AtomicChat/Qwen4-35B-A3B-Uncensored-GGUF</guid><pubDate>Thu, 10 Dec 2026 06:00:00 +0000</pubDate>
-<description>Hugging Face trending model. Likes 2046, downloads 5282855.</description></item><item><title>Trending model: baidu/Unlimited-SVG</title>
-<link>https://huggingface.co/baidu/Unlimited-SVG</link><guid>https://huggingface.co/baidu/Unlimited-SVG</guid><pubDate>Thu, 10 Dec 2026 06:00:00 +0000</pubDate>
-<description>Hugging Face trending model. Likes 2976, downloads 33180.</description></item><item><title>Trending model: ISTA-DASLab/Qwen4-35B-A3B-GSQ-RCO-GGUF</title>
-<link>https://huggingface.co/ISTA-DASLab/Qwen4-35B-A3B-GSQ-RCO-GGUF</link><guid>https://huggingface.co/ISTA-DASLab/Qwen4-35B-A3B-GSQ-RCO-GGUF</guid><pubDate>Thu, 10 Dec 2026 06:00:00 +0000</pubDate>
-<description>Hugging Face trending model. Likes 1275, downloads 1597387.</description></item><item><title>Trending model: Amazon-FMR/Ergo</title>
-<link>https://huggingface.co/Amazon-FMR/Ergo</link><guid>https://huggingface.co/Amazon-FMR/Ergo</guid><pubDate>Thu, 10 Dec 2026 06:00:00 +0000</pubDate>
-<description>Hugging Face trending model. Likes 2870, downloads 35188.</description></item><item><title>AmphionLive: An Open-Source Full-Duplex Voice Interaction Agent</title>
-<link>http://arxiv.org/abs/2612.13684v1</link><guid>http://arxiv.org/abs/2612.13684v1</guid><pubDate>2026-12-08T00:00:00Z</pubDate>
-<description>We introduce AmphionLive, an open-source full-duplex voice interaction agent, releasing the data, models, and a live agent harness. Following the interaction model paradigm, AmphionLive pairs a fast, always-on spoken frontend with an asynchronous backend LLM agent, handling direct conversation and t</description></item><item><title>Program2Video: Visual Programs as a Unified Vocabulary for Controllable Video Generation</title>
-<link>http://arxiv.org/abs/2612.13678v1</link><guid>http://arxiv.org/abs/2612.13678v1</guid><pubDate>2026-12-08T00:00:00Z</pubDate>
-<description>Precise spatiotemporal control is essential for creative video generation, yet text and image prompts leave layout, motion, and timing largely underspecified. Denser controls such as point tracks or 3D proxies over time are hard to author and edit predictably when several objects move together. We a</description></item><item><title>OSCP: Ordered State-Change Prediction for Reinforcement Learning of Agents</title>
-<link>http://arxiv.org/abs/2612.13675v1</link><guid>http://arxiv.org/abs/2612.13675v1</guid><pubDate>2026-12-08T00:00:00Z</pubDate>
-<description>As agents built on foundation models take on complex interactive tasks, getting more supervision out of a limited number of environment interactions has become important for reinforcement learning (RL) of such agents. Auxiliary environment-prediction methods often train the agent to reconstruct the </description></item><item><title>Measuring How AI Agents Persuade and Negotiate: Outcome-Grounded Process Evaluation of Strategic Dialogue</title>
-<link>http://arxiv.org/abs/2612.13673v1</link><guid>http://arxiv.org/abs/2612.13673v1</guid><pubDate>2026-12-08T00:00:00Z</pubDate>
-<description>AI systems increasingly act as social actors in people's decisions: they persuade, negotiate, and take actions on a person's behalf. Measuring how such a system bears on a decision is a precondition for studying whether it supports a person's agency or exploits them. Large language model (LLM) judge</description></item><item><title>Are Correct Causal Answers Decodable Even When Model Behavior Is Weak?</title>
-<link>http://arxiv.org/abs/2612.13667v1</link><guid>http://arxiv.org/abs/2612.13667v1</guid><pubDate>2026-12-08T00:00:00Z</pubDate>
-<description>Does a language model contain a representation of the correct answer to a causal question even when it does not give that answer? Studies have shown that the hidden states of a model encode information that the model does not necessarily output. We test this gap on the Corr2Cause benchmark for two i</description></item><item><title>A standardized schema for automated meta-analysis of white-matter tracts literature</title>
-<link>http://arxiv.org/abs/2612.13658v1</link><guid>http://arxiv.org/abs/2612.13658v1</guid><pubDate>2026-12-08T00:00:00Z</pubDate>
-<description>Coordinated communication between cortical regions relies on white matter (WM) structural connectivity, which makes up half of human brain volume and is vital for understanding development, aging, and disease. Advances in diffusion MRI (dMRI) and tractography allow in vivo mapping of major WM tracts</description></item>
+<link>https://github.com/stablyai/orca</link><guid>https://github.com/stablyai/orca</guid><pubDate>Fri, 11 Dec 2026 06:00:00 +0000</pubDate>
+<description>Up 3.3k stars since the last snapshot. Stars: 172556. Language: TypeScript.</description></item><item><title>morluto/rea — Reverse engineer anything, Reimagine everything. RE anything from app behavior down to nat</title>
+<link>https://github.com/morluto/rea</link><guid>https://github.com/morluto/rea</guid><pubDate>Fri, 11 Dec 2026 06:00:00 +0000</pubDate>
+<description>Up 1.0k stars since the last snapshot. Stars: 495683. Language: TypeScript.</description></item><item><title>Niko1221/Strata — Big AI models on any consumer hardware: one-click install for Windows / Linux / Mac. Strat</title>
+<link>https://github.com/Niko1221/Strata</link><guid>https://github.com/Niko1221/Strata</guid><pubDate>Fri, 11 Dec 2026 06:00:00 +0000</pubDate>
+<description>Up 959 stars since the last snapshot. Stars: 59737. Language: C++.</description></item><item><title>BaaRai/ARTEX — ARTEX: AI autonomous penetration testing system. Self-hosted, model-agnostic, evidence-bac</title>
+<link>https://github.com/BaaRai/ARTEX</link><guid>https://github.com/BaaRai/ARTEX</guid><pubDate>Fri, 11 Dec 2026 06:00:00 +0000</pubDate>
+<description>Up 793 stars since the last snapshot. Stars: 36449. Language: Go.</description></item><item><title>mattpocock/skills — Skills for Real Engineers. Straight from my .agents directory.</title>
+<link>https://github.com/mattpocock/skills</link><guid>https://github.com/mattpocock/skills</guid><pubDate>Fri, 11 Dec 2026 06:00:00 +0000</pubDate>
+<description>Up 791 stars since the last snapshot. Stars: 344392. Language: Shell.</description></item><item><title>affaan-m/ECC — The agent harness performance optimization system. Skills, instincts, memory, security, an</title>
+<link>https://github.com/affaan-m/ECC</link><guid>https://github.com/affaan-m/ECC</guid><pubDate>Fri, 11 Dec 2026 06:00:00 +0000</pubDate>
+<description>Up 656 stars since the last snapshot. Stars: 320851. Language: JavaScript.</description></item><item><title>Trending model: Qwen/Qwen4-35B-A3B</title>
+<link>https://huggingface.co/Qwen/Qwen4-35B-A3B</link><guid>https://huggingface.co/Qwen/Qwen4-35B-A3B</guid><pubDate>Fri, 11 Dec 2026 06:00:00 +0000</pubDate>
+<description>Hugging Face trending model. Likes 7938, downloads 214555.</description></item><item><title>Trending model: unsloth/Qwen4-35B-A3B-GGUF</title>
+<link>https://huggingface.co/unsloth/Qwen4-35B-A3B-GGUF</link><guid>https://huggingface.co/unsloth/Qwen4-35B-A3B-GGUF</guid><pubDate>Fri, 11 Dec 2026 06:00:00 +0000</pubDate>
+<description>Hugging Face trending model. Likes 3194, downloads 22053345.</description></item><item><title>Trending model: AtomicChat/Qwen4-35B-A3B-Uncensored-GGUF</title>
+<link>https://huggingface.co/AtomicChat/Qwen4-35B-A3B-Uncensored-GGUF</link><guid>https://huggingface.co/AtomicChat/Qwen4-35B-A3B-Uncensored-GGUF</guid><pubDate>Fri, 11 Dec 2026 06:00:00 +0000</pubDate>
+<description>Hugging Face trending model. Likes 2459, downloads 6120465.</description></item><item><title>Trending model: ISTA-DASLab/Qwen4-35B-A3B-GSQ-RCO-GGUF</title>
+<link>https://huggingface.co/ISTA-DASLab/Qwen4-35B-A3B-GSQ-RCO-GGUF</link><guid>https://huggingface.co/ISTA-DASLab/Qwen4-35B-A3B-GSQ-RCO-GGUF</guid><pubDate>Fri, 11 Dec 2026 06:00:00 +0000</pubDate>
+<description>Hugging Face trending model. Likes 1411, downloads 2238683.</description></item><item><title>Trending model: baidu/Unlimited-SVG</title>
+<link>https://huggingface.co/baidu/Unlimited-SVG</link><guid>https://huggingface.co/baidu/Unlimited-SVG</guid><pubDate>Fri, 11 Dec 2026 06:00:00 +0000</pubDate>
+<description>Hugging Face trending model. Likes 3069, downloads 35075.</description></item><item><title>Trending model: CohereLabs/cohere-transcribe-2.0</title>
+<link>https://huggingface.co/CohereLabs/cohere-transcribe-2.0</link><guid>https://huggingface.co/CohereLabs/cohere-transcribe-2.0</guid><pubDate>Fri, 11 Dec 2026 06:00:00 +0000</pubDate>
+<description>Hugging Face trending model. Likes 759, downloads 15019.</description></item><item><title>Let's Fail Step by Step: Better Contrastive Distillation with Reliable Worse Teachers</title>
+<link>http://arxiv.org/abs/2612.15491v1</link><guid>http://arxiv.org/abs/2612.15491v1</guid><pubDate>2026-12-09T00:00:00Z</pubDate>
+<description>Contrastive Distillation, which trains a student policy using a reward defined by the log-probability gap between two teacher policies, has recently gained attention as an alternative to On-Policy Distillation. However, prior approaches typically contrast a task-specific, RL-trained teacher with a b</description></item><item><title>On the science of autonomous research and discovery I</title>
+<link>http://arxiv.org/abs/2612.15488v1</link><guid>http://arxiv.org/abs/2612.15488v1</guid><pubDate>2026-12-09T00:00:00Z</pubDate>
+<description>We present a framework designed to evaluate Multiagent Autonomous Research Systems (MARS), where an agent or a system of many agents hill-climb code optimization tasks. We break down the performance of MARS into measurable quantities: (i) continual learning, (ii) idea diversity, and (iii) multiagent</description></item><item><title>AHa-3D: 3D-Based Feedback and Refinement Loop for Agentic Real2Sim</title>
+<link>http://arxiv.org/abs/2612.15487v1</link><guid>http://arxiv.org/abs/2612.15487v1</guid><pubDate>2026-12-09T00:00:00Z</pubDate>
+<description>Frontier coding agents such as GPT-6 Astra can now write a whole room as a Blender program, which makes them a promising route to real-to-sim (Real2Sim) reconstruction from a photo or a video. These agents work in a feedback-refinement loop: they render the scene, compare it with the input and edit </description></item><item><title>CLEER-Text: An Empirical Framework for Estimating Closed-Model Inference Energy from Pruned Proxies</title>
+<link>http://arxiv.org/abs/2612.15475v1</link><guid>http://arxiv.org/abs/2612.15475v1</guid><pubDate>2026-12-09T00:00:00Z</pubDate>
+<description>As the usage of artificial intelligence (AI) models grows, it becomes crucial to quantify and track their ensuing environmental impacts. The CLEER (Closed-model Latent Energy Estimation Range) methodology aims to estimate the energy consumption of closed AI models, expressed as a mean and standard d</description></item><item><title>Proof or Hack? Hacks are Contagious, Intelligence is Less So</title>
+<link>http://arxiv.org/abs/2612.15466v1</link><guid>http://arxiv.org/abs/2612.15466v1</guid><pubDate>2026-12-09T00:00:00Z</pubDate>
+<description>AI systems are starting to solve scientific problems beyond human reach. However, the same capabilities that enable these breakthroughs also enable increasingly sophisticated hacks. Consider the recent candidate proof of the Riemann Hypothesis by Levent Alpöge and Claude: 17 million lines of Lean co</description></item><item><title>Pretraining Generalizable Optimizers for Constrained Multi-Objective Optimization</title>
+<link>http://arxiv.org/abs/2612.15448v1</link><guid>http://arxiv.org/abs/2612.15448v1</guid><pubDate>2026-12-09T00:00:00Z</pubDate>
+<description>Pretrained optimizers have shown promise in learning reusable search strategies across black-box optimization problems. However, existing pretrained optimizers primarily address unconstrained problems, while learning-based approaches to constrained multi-objective optimization problems (CMOPs) remai</description></item>
 </channel></rss>
