@@ -4,42 +4,42 @@
 <link>https://kirolo-tools.github.io/oss-radar/</link>
 <description>Rising repositories, trending models and new papers, collected automatically every day.</description>
 <language>en</language>
-<lastBuildDate>2026-12-17T06:00:00Z</lastBuildDate>
+<lastBuildDate>2026-12-18T06:00:00Z</lastBuildDate>
 <item><title>stablyai/orca — Orca lets you run a fleet of bots with your own subscription (e.g. Claude Code, Grok, Agy,</title>
-<link>https://github.com/stablyai/orca</link><guid>https://github.com/stablyai/orca</guid><pubDate>Thu, 17 Dec 2026 06:00:00 +0000</pubDate>
-<description>Up 2.8k stars since the last snapshot. Stars: 188660. Language: TypeScript.</description></item><item><title>heygen-com/hyperframes — Open-source AI video editor: edit your own footage, or create and remake any video with Cl</title>
-<link>https://github.com/heygen-com/hyperframes</link><guid>https://github.com/heygen-com/hyperframes</guid><pubDate>Thu, 17 Dec 2026 06:00:00 +0000</pubDate>
-<description>Up 1.9k stars since the last snapshot. Stars: 108465. Language: TypeScript.</description></item><item><title>wrong-nebula/sculta — A 1.2 MB pure-Rust 3D modeling engine for AI agents, an independent alternative to headles</title>
-<link>https://github.com/wrong-nebula/sculta</link><guid>https://github.com/wrong-nebula/sculta</guid><pubDate>Thu, 17 Dec 2026 06:00:00 +0000</pubDate>
-<description>Up 1.7k stars since the last snapshot. Stars: 29873. Language: Rust.</description></item><item><title>mattpocock/skills — Skills for Real Engineers. Straight from my .agents directory.</title>
-<link>https://github.com/mattpocock/skills</link><guid>https://github.com/mattpocock/skills</guid><pubDate>Thu, 17 Dec 2026 06:00:00 +0000</pubDate>
-<description>Up 1.3k stars since the last snapshot. Stars: 349511. Language: Shell.</description></item><item><title>morluto/rea — Reverse engineer anything, Reimagine everything. RE anything from app behavior down to nat</title>
-<link>https://github.com/morluto/rea</link><guid>https://github.com/morluto/rea</guid><pubDate>Thu, 17 Dec 2026 06:00:00 +0000</pubDate>
-<description>Up 1.2k stars since the last snapshot. Stars: 501744. Language: TypeScript.</description></item><item><title>BaaRai/ARTEX — ARTEX: AI autonomous penetration testing system. Self-hosted, model-agnostic, evidence-bac</title>
-<link>https://github.com/BaaRai/ARTEX</link><guid>https://github.com/BaaRai/ARTEX</guid><pubDate>Thu, 17 Dec 2026 06:00:00 +0000</pubDate>
-<description>Up 1.2k stars since the last snapshot. Stars: 43975. Language: Go.</description></item><item><title>Trending model: deepseek-ai/DeepSeek-V4.1-Flash-1214</title>
-<link>https://huggingface.co/deepseek-ai/DeepSeek-V4.1-Flash-1214</link><guid>https://huggingface.co/deepseek-ai/DeepSeek-V4.1-Flash-1214</guid><pubDate>Thu, 17 Dec 2026 06:00:00 +0000</pubDate>
-<description>Hugging Face trending model. Likes 3226, downloads 44508.</description></item><item><title>Trending model: Qwen/Qwen4-35B-A3B</title>
-<link>https://huggingface.co/Qwen/Qwen4-35B-A3B</link><guid>https://huggingface.co/Qwen/Qwen4-35B-A3B</guid><pubDate>Thu, 17 Dec 2026 06:00:00 +0000</pubDate>
-<description>Hugging Face trending model. Likes 10149, downloads 355962.</description></item><item><title>Trending model: AtomicChat/Qwen4-35B-A3B-Uncensored-GGUF</title>
-<link>https://huggingface.co/AtomicChat/Qwen4-35B-A3B-Uncensored-GGUF</link><guid>https://huggingface.co/AtomicChat/Qwen4-35B-A3B-Uncensored-GGUF</guid><pubDate>Thu, 17 Dec 2026 06:00:00 +0000</pubDate>
-<description>Hugging Face trending model. Likes 4008, downloads 13017502.</description></item><item><title>Trending model: ISTA-DASLab/Qwen4-35B-A3B-GSQ-RCO-GGUF</title>
-<link>https://huggingface.co/ISTA-DASLab/Qwen4-35B-A3B-GSQ-RCO-GGUF</link><guid>https://huggingface.co/ISTA-DASLab/Qwen4-35B-A3B-GSQ-RCO-GGUF</guid><pubDate>Thu, 17 Dec 2026 06:00:00 +0000</pubDate>
-<description>Hugging Face trending model. Likes 2355, downloads 5044120.</description></item><item><title>Trending model: ideogram-ai/Ideogram-4.6-dev</title>
-<link>https://huggingface.co/ideogram-ai/Ideogram-4.6-dev</link><guid>https://huggingface.co/ideogram-ai/Ideogram-4.6-dev</guid><pubDate>Thu, 17 Dec 2026 06:00:00 +0000</pubDate>
-<description>Hugging Face trending model. Likes 1293, downloads 8624.</description></item><item><title>Trending model: ACE-Music/ACE-Music-V1-Flash</title>
-<link>https://huggingface.co/ACE-Music/ACE-Music-V1-Flash</link><guid>https://huggingface.co/ACE-Music/ACE-Music-V1-Flash</guid><pubDate>Thu, 17 Dec 2026 06:00:00 +0000</pubDate>
-<description>Hugging Face trending model. Likes 960, downloads 7849.</description></item><item><title>ReSight: Agentic Tracking for Referring Video Object Segmentation</title>
-<link>http://arxiv.org/abs/2612.25148v1</link><guid>http://arxiv.org/abs/2612.25148v1</guid><pubDate>2026-12-15T00:00:00Z</pubDate>
-<description>Referring video object segmentation aims to segment and follow the object described by a sentence throughout a video. A tracker must preserve the target's identity through motion, disappearance, and interactions with similar objects, since a mistaken association can persist across many frames. We pr</description></item><item><title>PokeBot: Physics-Ready Digital Twins from a Phone and a Poke</title>
-<link>http://arxiv.org/abs/2612.25144v1</link><guid>http://arxiv.org/abs/2612.25144v1</guid><pubDate>2026-12-15T00:00:00Z</pubDate>
-<description>Visual reconstruction tools for real2sim recover object shapes, but appearance alone does not uniquely determine interaction physics properties like friction or mass distribution. We introduce PokeBot, a cheap and accessible framework which turns human-driven pokes with force reading and single-phon</description></item><item><title>SafeUMM: Safety Alignment of Unified Multimodal Models with Learned Refinement and Utility-Aware Rewards</title>
-<link>http://arxiv.org/abs/2612.25141v1</link><guid>http://arxiv.org/abs/2612.25141v1</guid><pubDate>2026-12-15T00:00:00Z</pubDate>
-<description>Unified multimodal models (UMMs) integrate multimodal understanding and image generation within a single model, but improving safety across both capabilities while preserving utility remains challenging. Our analysis shows that directly optimizing both tasks with GRPO and safety rewards improves und</description></item><item><title>The Case for Machine Cognition</title>
-<link>http://arxiv.org/abs/2612.25135v1</link><guid>http://arxiv.org/abs/2612.25135v1</guid><pubDate>2026-12-15T00:00:00Z</pubDate>
-<description>Learnt artificial systems now display capabilities that invite cognitive description (analogy, planning, apparent theory of mind) alongside failures that no human or animal would show. Research on these systems spans machine learning, psychology, neuroscience, linguistics, and philosophy, each with </description></item><item><title>Hearing Notes, Missing Melodies: Why Frontier Audio Models Need Relational Pitch Geometry</title>
-<link>http://arxiv.org/abs/2612.25128v1</link><guid>http://arxiv.org/abs/2612.25128v1</guid><pubDate>2026-12-15T00:00:00Z</pubDate>
-<description>Audio language models can now name single musical notes and tell which of two notes is higher. Yet their relative pitch, the intervals and chords that make up melody and harmony, lags far behind. We argue that the bottleneck is structural: audio tokens do not expose the translation symmetry of log-f</description></item><item><title>RoboRSIBench: Benchmarking Recursive Self-Improvement in Embodied Agents</title>
-<link>http://arxiv.org/abs/2612.25122v1</link><guid>http://arxiv.org/abs/2612.25122v1</guid><pubDate>2026-12-15T00:00:00Z</pubDate>
-<description>Foundation models enable embodied agents to improve through physical interaction by iteratively refining their own code, skills, or memory -- a capability known as recursive self-improvement (RSI). However, rising success rates on a repeatedly practiced task can reflect narrow trajectory memorizatio</description></item>
+<link>https://github.com/stablyai/orca</link><guid>https://github.com/stablyai/orca</guid><pubDate>Fri, 18 Dec 2026 06:00:00 +0000</pubDate>
+<description>Up 3.1k stars since the last snapshot. Stars: 191736. Language: TypeScript.</description></item><item><title>wrong-nebula/sculta — A 1.2 MB pure-Rust 3D modeling engine for AI agents, an independent alternative to headles</title>
+<link>https://github.com/wrong-nebula/sculta</link><guid>https://github.com/wrong-nebula/sculta</guid><pubDate>Fri, 18 Dec 2026 06:00:00 +0000</pubDate>
+<description>Up 1.3k stars since the last snapshot. Stars: 31214. Language: Rust.</description></item><item><title>mattpocock/skills — Skills for Real Engineers. Straight from my .agents directory.</title>
+<link>https://github.com/mattpocock/skills</link><guid>https://github.com/mattpocock/skills</guid><pubDate>Fri, 18 Dec 2026 06:00:00 +0000</pubDate>
+<description>Up 1.3k stars since the last snapshot. Stars: 350773. Language: Shell.</description></item><item><title>heygen-com/hyperframes — Open-source AI video editor: edit your own footage, or create and remake any video with Cl</title>
+<link>https://github.com/heygen-com/hyperframes</link><guid>https://github.com/heygen-com/hyperframes</guid><pubDate>Fri, 18 Dec 2026 06:00:00 +0000</pubDate>
+<description>Up 1.1k stars since the last snapshot. Stars: 109596. Language: TypeScript.</description></item><item><title>morluto/rea — Reverse engineer anything, Reimagine everything. RE anything from app behavior down to nat</title>
+<link>https://github.com/morluto/rea</link><guid>https://github.com/morluto/rea</guid><pubDate>Fri, 18 Dec 2026 06:00:00 +0000</pubDate>
+<description>Up 1.1k stars since the last snapshot. Stars: 502870. Language: TypeScript.</description></item><item><title>BaaRai/ARTEX — ARTEX: AI autonomous penetration testing system. Self-hosted, model-agnostic, evidence-bac</title>
+<link>https://github.com/BaaRai/ARTEX</link><guid>https://github.com/BaaRai/ARTEX</guid><pubDate>Fri, 18 Dec 2026 06:00:00 +0000</pubDate>
+<description>Up 1.1k stars since the last snapshot. Stars: 45034. Language: Go.</description></item><item><title>Trending model: deepseek-ai/DeepSeek-V4.1-Flash-1214</title>
+<link>https://huggingface.co/deepseek-ai/DeepSeek-V4.1-Flash-1214</link><guid>https://huggingface.co/deepseek-ai/DeepSeek-V4.1-Flash-1214</guid><pubDate>Fri, 18 Dec 2026 06:00:00 +0000</pubDate>
+<description>Hugging Face trending model. Likes 3562, downloads 66827.</description></item><item><title>Trending model: Qwen/Qwen4-35B-A3B</title>
+<link>https://huggingface.co/Qwen/Qwen4-35B-A3B</link><guid>https://huggingface.co/Qwen/Qwen4-35B-A3B</guid><pubDate>Fri, 18 Dec 2026 06:00:00 +0000</pubDate>
+<description>Hugging Face trending model. Likes 10397, downloads 378565.</description></item><item><title>Trending model: ACE-Music/ACE-Music-V1-Flash</title>
+<link>https://huggingface.co/ACE-Music/ACE-Music-V1-Flash</link><guid>https://huggingface.co/ACE-Music/ACE-Music-V1-Flash</guid><pubDate>Fri, 18 Dec 2026 06:00:00 +0000</pubDate>
+<description>Hugging Face trending model. Likes 1071, downloads 9008.</description></item><item><title>Trending model: AtomicChat/Qwen4-35B-A3B-Uncensored-GGUF</title>
+<link>https://huggingface.co/AtomicChat/Qwen4-35B-A3B-Uncensored-GGUF</link><guid>https://huggingface.co/AtomicChat/Qwen4-35B-A3B-Uncensored-GGUF</guid><pubDate>Fri, 18 Dec 2026 06:00:00 +0000</pubDate>
+<description>Hugging Face trending model. Likes 4192, downloads 13846172.</description></item><item><title>Trending model: ISTA-DASLab/Qwen4-35B-A3B-GSQ-RCO-GGUF</title>
+<link>https://huggingface.co/ISTA-DASLab/Qwen4-35B-A3B-GSQ-RCO-GGUF</link><guid>https://huggingface.co/ISTA-DASLab/Qwen4-35B-A3B-GSQ-RCO-GGUF</guid><pubDate>Fri, 18 Dec 2026 06:00:00 +0000</pubDate>
+<description>Hugging Face trending model. Likes 2446, downloads 5480647.</description></item><item><title>Trending model: mistralai/NemoChonk-Nano-95B-A7B-Preview</title>
+<link>https://huggingface.co/mistralai/NemoChonk-Nano-95B-A7B-Preview</link><guid>https://huggingface.co/mistralai/NemoChonk-Nano-95B-A7B-Preview</guid><pubDate>Fri, 18 Dec 2026 06:00:00 +0000</pubDate>
+<description>Hugging Face trending model. Likes 663, downloads 0.</description></item><item><title>Noisy Latent Semantics Matter: Pushing the Reconstruction-Diffusability Frontier of VAEs for Multimodal Synthesis</title>
+<link>http://arxiv.org/abs/2612.27231v1</link><guid>http://arxiv.org/abs/2612.27231v1</guid><pubDate>2026-12-16T00:00:00Z</pubDate>
+<description>The variational autoencoder (VAE), a core component of latent diffusion models, is widely believed to suffer from a reconstruction-diffusability dilemma. Recent work has shown that aligning its clean latents with pretrained representations mitigates this tension. We further argue that improving the </description></item><item><title>Sampling a Language Model by Perturbing Its Weights</title>
+<link>http://arxiv.org/abs/2612.27227v1</link><guid>http://arxiv.org/abs/2612.27227v1</guid><pubDate>2026-12-16T00:00:00Z</pubDate>
+<description>Language models do not have to be sampled in token space alone. They can also be sampled in weight space. Sampling from a language model usually means drawing tokens from its output distribution while the weights stay fixed. We instead do the reverse: we perturb the weights of a model, in effect dra</description></item><item><title>MOSAIC: Benchmarking Late-Bound Robotic Manipulation</title>
+<link>http://arxiv.org/abs/2612.27226v1</link><guid>http://arxiv.org/abs/2612.27226v1</guid><pubDate>2026-12-16T00:00:00Z</pubDate>
+<description>Humans often experience daily events without knowing which details a later request will need. Motivated by this, we formulate late-bound manipulation, where a robot collects experience before receiving its task instruction. In this setting, the current observation alone is insufficient, and only a t</description></item><item><title>Reckless Self-Improvement: Measuring If AIs Can Be Trusted With AI Development</title>
+<link>http://arxiv.org/abs/2612.27214v1</link><guid>http://arxiv.org/abs/2612.27214v1</guid><pubDate>2026-12-16T00:00:00Z</pubDate>
+<description>Frontier AI companies are increasingly using AIs to build AIs, a process known as recursive self-improvement (RSI). RSI is widely viewed as a risky process that could rapidly slip out of control, with catastrophic consequences. As AIs take on more research and development, consequential choices insi</description></item><item><title>Unit Tests for Circuit Boards: Closing the Feedback Loop for AI Hardware Design</title>
+<link>http://arxiv.org/abs/2612.27211v1</link><guid>http://arxiv.org/abs/2612.27211v1</guid><pubDate>2026-12-16T00:00:00Z</pubDate>
+<description>AI agents can design circuit boards, but they have no unit tests to check their own edits. Design-rule checks cover only the fabricator's geometry rules, not the limits in each part's datasheet, so violations of those limits surface weeks later on a built board. We present PCBUnit, a harness that gi</description></item><item><title>Conformal Prediction Under Calibration Data Leakage in Language Models</title>
+<link>http://arxiv.org/abs/2612.27189v1</link><guid>http://arxiv.org/abs/2612.27189v1</guid><pubDate>2026-12-16T00:00:00Z</pubDate>
+<description>Conformal prediction is increasingly used to quantify uncertainty in language models. Its reliability, however, can be compromised when examples used for calibration have already been encountered during fine-tuning. The extent to which such exposure affects prediction coverage remains poorly underst</description></item>
 </channel></rss>
