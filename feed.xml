@@ -4,32 +4,32 @@
 <link>https://kirolo-tools.github.io/oss-radar/</link>
 <description>Rising repositories, trending models and new papers, collected automatically every day.</description>
 <language>en</language>
-<lastBuildDate>2026-12-19T06:00:00Z</lastBuildDate>
-<item><title>stablyai/orca — Orca lets you run a fleet of bots with your own subscription (e.g. Claude Code, Grok, Agy,</title>
-<link>https://github.com/stablyai/orca</link><guid>https://github.com/stablyai/orca</guid><pubDate>Sat, 19 Dec 2026 06:00:00 +0000</pubDate>
-<description>Up 2.6k stars since the last snapshot. Stars: 194365. Language: TypeScript.</description></item><item><title>mattpocock/skills — Skills for Real Engineers. Straight from my .agents directory.</title>
-<link>https://github.com/mattpocock/skills</link><guid>https://github.com/mattpocock/skills</guid><pubDate>Sat, 19 Dec 2026 06:00:00 +0000</pubDate>
-<description>Up 1.2k stars since the last snapshot. Stars: 351977. Language: Shell.</description></item><item><title>BaaRai/ARTEX — ARTEX: AI autonomous penetration testing system. Self-hosted, model-agnostic, evidence-bac</title>
-<link>https://github.com/BaaRai/ARTEX</link><guid>https://github.com/BaaRai/ARTEX</guid><pubDate>Sat, 19 Dec 2026 06:00:00 +0000</pubDate>
-<description>Up 1.1k stars since the last snapshot. Stars: 46112. Language: Go.</description></item><item><title>morluto/rea — Reverse engineer anything, Reimagine everything. RE anything from app behavior down to nat</title>
-<link>https://github.com/morluto/rea</link><guid>https://github.com/morluto/rea</guid><pubDate>Sat, 19 Dec 2026 06:00:00 +0000</pubDate>
-<description>Up 1.0k stars since the last snapshot. Stars: 503918. Language: TypeScript.</description></item><item><title>wrong-nebula/sculta — A 1.2 MB pure-Rust 3D modeling engine for AI agents, an independent alternative to headles</title>
-<link>https://github.com/wrong-nebula/sculta</link><guid>https://github.com/wrong-nebula/sculta</guid><pubDate>Sat, 19 Dec 2026 06:00:00 +0000</pubDate>
-<description>Up 1.0k stars since the last snapshot. Stars: 32246. Language: Rust.</description></item><item><title>obra/superpowers — An agentic skills framework &amp; software development methodology that works.</title>
-<link>https://github.com/obra/superpowers</link><guid>https://github.com/obra/superpowers</guid><pubDate>Sat, 19 Dec 2026 06:00:00 +0000</pubDate>
-<description>Up 653 stars since the last snapshot. Stars: 340403. Language: Shell.</description></item><item><title>Trending model: deepseek-ai/DeepSeek-V4.1-Flash-1214</title>
-<link>https://huggingface.co/deepseek-ai/DeepSeek-V4.1-Flash-1214</link><guid>https://huggingface.co/deepseek-ai/DeepSeek-V4.1-Flash-1214</guid><pubDate>Sat, 19 Dec 2026 06:00:00 +0000</pubDate>
-<description>Hugging Face trending model. Likes 3787, downloads 90338.</description></item><item><title>Trending model: mistralai/NemoChonk-Nano-95B-A7B-Preview</title>
-<link>https://huggingface.co/mistralai/NemoChonk-Nano-95B-A7B-Preview</link><guid>https://huggingface.co/mistralai/NemoChonk-Nano-95B-A7B-Preview</guid><pubDate>Sat, 19 Dec 2026 06:00:00 +0000</pubDate>
-<description>Hugging Face trending model. Likes 1420, downloads 6081.</description></item><item><title>Trending model: Qwen/Qwen4-35B-A3B</title>
-<link>https://huggingface.co/Qwen/Qwen4-35B-A3B</link><guid>https://huggingface.co/Qwen/Qwen4-35B-A3B</guid><pubDate>Sat, 19 Dec 2026 06:00:00 +0000</pubDate>
-<description>Hugging Face trending model. Likes 10555, downloads 403520.</description></item><item><title>Trending model: ACE-Music/ACE-Music-V1-Flash</title>
-<link>https://huggingface.co/ACE-Music/ACE-Music-V1-Flash</link><guid>https://huggingface.co/ACE-Music/ACE-Music-V1-Flash</guid><pubDate>Sat, 19 Dec 2026 06:00:00 +0000</pubDate>
-<description>Hugging Face trending model. Likes 1126, downloads 9944.</description></item><item><title>Trending model: AtomicChat/Qwen4-35B-A3B-Uncensored-GGUF</title>
-<link>https://huggingface.co/AtomicChat/Qwen4-35B-A3B-Uncensored-GGUF</link><guid>https://huggingface.co/AtomicChat/Qwen4-35B-A3B-Uncensored-GGUF</guid><pubDate>Sat, 19 Dec 2026 06:00:00 +0000</pubDate>
-<description>Hugging Face trending model. Likes 4242, downloads 14535156.</description></item><item><title>Trending model: unsloth/Qwen4-35B-A3B-GGUF</title>
-<link>https://huggingface.co/unsloth/Qwen4-35B-A3B-GGUF</link><guid>https://huggingface.co/unsloth/Qwen4-35B-A3B-GGUF</guid><pubDate>Sat, 19 Dec 2026 06:00:00 +0000</pubDate>
-<description>Hugging Face trending model. Likes 4302, downloads 36286946.</description></item><item><title>On Post-Hoc Dimensionality Reduction of Text Embeddings</title>
+<lastBuildDate>2026-12-20T06:00:00Z</lastBuildDate>
+<item><title>walidboulanouar/freefall — The #1 open-source alternative to OpenAI Skydive. Talk, it clicks. Voice + screen agent fo</title>
+<link>https://github.com/walidboulanouar/freefall</link><guid>https://github.com/walidboulanouar/freefall</guid><pubDate>Sun, 20 Dec 2026 06:00:00 +0000</pubDate>
+<description>Up 3.3k stars since the last snapshot. Stars: 33650. Language: Python.</description></item><item><title>stablyai/orca — Orca lets you run a fleet of bots with your own subscription (e.g. Claude Code, Grok, Agy,</title>
+<link>https://github.com/stablyai/orca</link><guid>https://github.com/stablyai/orca</guid><pubDate>Sun, 20 Dec 2026 06:00:00 +0000</pubDate>
+<description>Up 2.2k stars since the last snapshot. Stars: 196580. Language: TypeScript.</description></item><item><title>mattpocock/skills — Skills for Real Engineers. Straight from my .agents directory.</title>
+<link>https://github.com/mattpocock/skills</link><guid>https://github.com/mattpocock/skills</guid><pubDate>Sun, 20 Dec 2026 06:00:00 +0000</pubDate>
+<description>Up 1.0k stars since the last snapshot. Stars: 352996. Language: Shell.</description></item><item><title>wrong-nebula/sculta — A 1.2 MB pure-Rust 3D modeling engine for AI agents, an independent alternative to headles</title>
+<link>https://github.com/wrong-nebula/sculta</link><guid>https://github.com/wrong-nebula/sculta</guid><pubDate>Sun, 20 Dec 2026 06:00:00 +0000</pubDate>
+<description>Up 873 stars since the last snapshot. Stars: 33119. Language: Rust.</description></item><item><title>morluto/rea — Reverse engineer anything, Reimagine everything. RE anything from app behavior down to nat</title>
+<link>https://github.com/morluto/rea</link><guid>https://github.com/morluto/rea</guid><pubDate>Sun, 20 Dec 2026 06:00:00 +0000</pubDate>
+<description>Up 846 stars since the last snapshot. Stars: 504764. Language: TypeScript.</description></item><item><title>BaaRai/ARTEX — ARTEX: AI autonomous penetration testing system. Self-hosted, model-agnostic, evidence-bac</title>
+<link>https://github.com/BaaRai/ARTEX</link><guid>https://github.com/BaaRai/ARTEX</guid><pubDate>Sun, 20 Dec 2026 06:00:00 +0000</pubDate>
+<description>Up 695 stars since the last snapshot. Stars: 46807. Language: Go.</description></item><item><title>Trending model: deepseek-ai/DeepSeek-V4.1-Flash-1214</title>
+<link>https://huggingface.co/deepseek-ai/DeepSeek-V4.1-Flash-1214</link><guid>https://huggingface.co/deepseek-ai/DeepSeek-V4.1-Flash-1214</guid><pubDate>Sun, 20 Dec 2026 06:00:00 +0000</pubDate>
+<description>Hugging Face trending model. Likes 4049, downloads 110420.</description></item><item><title>Trending model: mistralai/NemoChonk-Nano-95B-A7B-Preview</title>
+<link>https://huggingface.co/mistralai/NemoChonk-Nano-95B-A7B-Preview</link><guid>https://huggingface.co/mistralai/NemoChonk-Nano-95B-A7B-Preview</guid><pubDate>Sun, 20 Dec 2026 06:00:00 +0000</pubDate>
+<description>Hugging Face trending model. Likes 1729, downloads 15516.</description></item><item><title>Trending model: Qwen/Qwen4-35B-A3B</title>
+<link>https://huggingface.co/Qwen/Qwen4-35B-A3B</link><guid>https://huggingface.co/Qwen/Qwen4-35B-A3B</guid><pubDate>Sun, 20 Dec 2026 06:00:00 +0000</pubDate>
+<description>Hugging Face trending model. Likes 10720, downloads 423983.</description></item><item><title>Trending model: meta-models/Muse-Glimmer-1.5-30B</title>
+<link>https://huggingface.co/meta-models/Muse-Glimmer-1.5-30B</link><guid>https://huggingface.co/meta-models/Muse-Glimmer-1.5-30B</guid><pubDate>Sun, 20 Dec 2026 06:00:00 +0000</pubDate>
+<description>Hugging Face trending model. Likes 748, downloads 4645.</description></item><item><title>Trending model: ACE-Music/ACE-Music-V1-Flash</title>
+<link>https://huggingface.co/ACE-Music/ACE-Music-V1-Flash</link><guid>https://huggingface.co/ACE-Music/ACE-Music-V1-Flash</guid><pubDate>Sun, 20 Dec 2026 06:00:00 +0000</pubDate>
+<description>Hugging Face trending model. Likes 1207, downloads 10868.</description></item><item><title>Trending model: mistralai/NemoChonk-Flash-422B-A24B-Preview</title>
+<link>https://huggingface.co/mistralai/NemoChonk-Flash-422B-A24B-Preview</link><guid>https://huggingface.co/mistralai/NemoChonk-Flash-422B-A24B-Preview</guid><pubDate>Sun, 20 Dec 2026 06:00:00 +0000</pubDate>
+<description>Hugging Face trending model. Likes 633, downloads 4434.</description></item><item><title>On Post-Hoc Dimensionality Reduction of Text Embeddings</title>
 <link>http://arxiv.org/abs/2612.29450v1</link><guid>http://arxiv.org/abs/2612.29450v1</guid><pubDate>2026-12-17T00:00:00Z</pubDate>
 <description>Text embeddings are a core representation in modern NLP, supporting tasks such as retrieval, clustering, classification, and semantic search. However, embeddings often have hundreds or thousands of dimensions, creating substantial storage and efficiency challenges at scale. In this work, we present </description></item><item><title>Accelerating Video World Models at the Edge via Defect-Adaptive Reanchoring</title>
 <link>http://arxiv.org/abs/2612.29444v1</link><guid>http://arxiv.org/abs/2612.29444v1</guid><pubDate>2026-12-17T00:00:00Z</pubDate>
