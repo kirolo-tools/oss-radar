@@ -4,42 +4,42 @@
 <link>https://kirolo-tools.github.io/oss-radar/</link>
 <description>Rising repositories, trending models and new papers, collected automatically every day.</description>
 <language>en</language>
-<lastBuildDate>2026-12-21T06:00:00Z</lastBuildDate>
-<item><title>walidboulanouar/freefall — The #1 open-source alternative to OpenAI Skydive. Talk, it clicks. Voice + screen agent fo</title>
-<link>https://github.com/walidboulanouar/freefall</link><guid>https://github.com/walidboulanouar/freefall</guid><pubDate>Mon, 21 Dec 2026 06:00:00 +0000</pubDate>
-<description>Up 2.3k stars since the last snapshot. Stars: 35988. Language: Python.</description></item><item><title>stablyai/orca — Orca lets you run a fleet of bots with your own subscription (e.g. Claude Code, Grok, Agy,</title>
-<link>https://github.com/stablyai/orca</link><guid>https://github.com/stablyai/orca</guid><pubDate>Mon, 21 Dec 2026 06:00:00 +0000</pubDate>
-<description>Up 2.2k stars since the last snapshot. Stars: 198732. Language: TypeScript.</description></item><item><title>wrong-nebula/sculta — A 1.2 MB pure-Rust 3D modeling engine for AI agents, an independent alternative to headles</title>
-<link>https://github.com/wrong-nebula/sculta</link><guid>https://github.com/wrong-nebula/sculta</guid><pubDate>Mon, 21 Dec 2026 06:00:00 +0000</pubDate>
-<description>Up 866 stars since the last snapshot. Stars: 33985. Language: Rust.</description></item><item><title>morluto/rea — Reverse engineer anything, Reimagine everything. RE anything from app behavior down to nat</title>
-<link>https://github.com/morluto/rea</link><guid>https://github.com/morluto/rea</guid><pubDate>Mon, 21 Dec 2026 06:00:00 +0000</pubDate>
-<description>Up 848 stars since the last snapshot. Stars: 505612. Language: TypeScript.</description></item><item><title>BaaRai/ARTEX — ARTEX: AI autonomous penetration testing system. Self-hosted, model-agnostic, evidence-bac</title>
-<link>https://github.com/BaaRai/ARTEX</link><guid>https://github.com/BaaRai/ARTEX</guid><pubDate>Mon, 21 Dec 2026 06:00:00 +0000</pubDate>
-<description>Up 831 stars since the last snapshot. Stars: 47638. Language: Go.</description></item><item><title>mattpocock/skills — Skills for Real Engineers. Straight from my .agents directory.</title>
-<link>https://github.com/mattpocock/skills</link><guid>https://github.com/mattpocock/skills</guid><pubDate>Mon, 21 Dec 2026 06:00:00 +0000</pubDate>
-<description>Up 792 stars since the last snapshot. Stars: 353788. Language: Shell.</description></item><item><title>Trending model: deepseek-ai/DeepSeek-V4.1-Flash-1214</title>
-<link>https://huggingface.co/deepseek-ai/DeepSeek-V4.1-Flash-1214</link><guid>https://huggingface.co/deepseek-ai/DeepSeek-V4.1-Flash-1214</guid><pubDate>Mon, 21 Dec 2026 06:00:00 +0000</pubDate>
-<description>Hugging Face trending model. Likes 4283, downloads 121760.</description></item><item><title>Trending model: mistralai/NemoChonk-Nano-95B-A7B-Preview</title>
-<link>https://huggingface.co/mistralai/NemoChonk-Nano-95B-A7B-Preview</link><guid>https://huggingface.co/mistralai/NemoChonk-Nano-95B-A7B-Preview</guid><pubDate>Mon, 21 Dec 2026 06:00:00 +0000</pubDate>
-<description>Hugging Face trending model. Likes 1965, downloads 20465.</description></item><item><title>Trending model: Qwen/Qwen4-35B-A3B</title>
-<link>https://huggingface.co/Qwen/Qwen4-35B-A3B</link><guid>https://huggingface.co/Qwen/Qwen4-35B-A3B</guid><pubDate>Mon, 21 Dec 2026 06:00:00 +0000</pubDate>
-<description>Hugging Face trending model. Likes 10910, downloads 439362.</description></item><item><title>Trending model: meta-models/Muse-Glimmer-1.5-30B</title>
-<link>https://huggingface.co/meta-models/Muse-Glimmer-1.5-30B</link><guid>https://huggingface.co/meta-models/Muse-Glimmer-1.5-30B</guid><pubDate>Mon, 21 Dec 2026 06:00:00 +0000</pubDate>
-<description>Hugging Face trending model. Likes 1040, downloads 14907.</description></item><item><title>Trending model: mistralai/NemoChonk-Flash-422B-A24B-Preview</title>
-<link>https://huggingface.co/mistralai/NemoChonk-Flash-422B-A24B-Preview</link><guid>https://huggingface.co/mistralai/NemoChonk-Flash-422B-A24B-Preview</guid><pubDate>Mon, 21 Dec 2026 06:00:00 +0000</pubDate>
-<description>Hugging Face trending model. Likes 723, downloads 5548.</description></item><item><title>Trending model: apple/FLiTo</title>
-<link>https://huggingface.co/apple/FLiTo</link><guid>https://huggingface.co/apple/FLiTo</guid><pubDate>Mon, 21 Dec 2026 06:00:00 +0000</pubDate>
-<description>Hugging Face trending model. Likes 615, downloads 0.</description></item><item><title>On Post-Hoc Dimensionality Reduction of Text Embeddings</title>
-<link>http://arxiv.org/abs/2612.29450v1</link><guid>http://arxiv.org/abs/2612.29450v1</guid><pubDate>2026-12-17T00:00:00Z</pubDate>
-<description>Text embeddings are a core representation in modern NLP, supporting tasks such as retrieval, clustering, classification, and semantic search. However, embeddings often have hundreds or thousands of dimensions, creating substantial storage and efficiency challenges at scale. In this work, we present </description></item><item><title>Accelerating Video World Models at the Edge via Defect-Adaptive Reanchoring</title>
-<link>http://arxiv.org/abs/2612.29444v1</link><guid>http://arxiv.org/abs/2612.29444v1</guid><pubDate>2026-12-17T00:00:00Z</pubDate>
-<description>Video world models require many expensive neural evaluations along their sampling trajectories. Caching skips some of them, but each approximate output alters the subsequent trajectory, and its error is unobservable precisely when the evaluation is skipped. We introduce the Defect-Adaptive Reanchori</description></item><item><title>Joint Discrete Diffusion</title>
-<link>http://arxiv.org/abs/2612.29437v1</link><guid>http://arxiv.org/abs/2612.29437v1</guid><pubDate>2026-12-17T00:00:00Z</pubDate>
-<description>Discrete diffusion language models can generate many tokens in parallel, but typically sample each token independently within a step. Quality breaks down drastically at low step counts, motivating tractable models of the joint token distribution. We introduce joint discrete diffusion (JoDD), which a</description></item><item><title>FrontierCutBench: Benchmarking AI Agents for Professional Video Editing and Creation</title>
-<link>http://arxiv.org/abs/2612.29424v1</link><guid>http://arxiv.org/abs/2612.29424v1</guid><pubDate>2026-12-17T00:00:00Z</pubDate>
-<description>Real-world video production requires an agent to close the entire loop: comprehend raw multimodal footage, plan cuts, invoke code or editing tools, and render a finished video. Existing benchmarks, however, isolate visual subtasks, short-clip diffusion edits, or text-only proxies. We introduce Front</description></item><item><title>Tokens Where it Matters: Surprise-Driven Adaptive Tokenization for 3D Masked Autoencoding</title>
-<link>http://arxiv.org/abs/2612.29421v1</link><guid>http://arxiv.org/abs/2612.29421v1</guid><pubDate>2026-12-17T00:00:00Z</pubDate>
-<description>Most 3D point cloud encoders split a point cloud into tokens with fixed geometric priors, such as voxel grids or farthest point sampling, so the number of tokens in a region depends on its size rather than the complexity of its content. In this work, we study how the choice of tokens affects self-su</description></item><item><title>Executable annotations of SAE features</title>
-<link>http://arxiv.org/abs/2612.29416v1</link><guid>http://arxiv.org/abs/2612.29416v1</guid><pubDate>2026-12-17T00:00:00Z</pubDate>
-<description>Sparse autoencoder (SAE) features are used in practice through their descriptions. While features fire at a prevalence of $10^{-4}$, LLM descriptions are evaluated on balanced accuracy. Rescored at natural prevalence, descriptions collapse to 0.01-0.05 $F_1$ and describe concepts that are 40-200$\ti</description></item>
+<lastBuildDate>2026-12-22T06:00:00Z</lastBuildDate>
+<item><title>stablyai/orca — Orca lets you run a fleet of bots with your own subscription (e.g. Claude Code, Grok, Agy,</title>
+<link>https://github.com/stablyai/orca</link><guid>https://github.com/stablyai/orca</guid><pubDate>Tue, 22 Dec 2026 06:00:00 +0000</pubDate>
+<description>Up 3.2k stars since the last snapshot. Stars: 201893. Language: TypeScript.</description></item><item><title>walidboulanouar/freefall — The #1 open-source alternative to OpenAI Skydive. Talk, it clicks. Voice + screen agent fo</title>
+<link>https://github.com/walidboulanouar/freefall</link><guid>https://github.com/walidboulanouar/freefall</guid><pubDate>Tue, 22 Dec 2026 06:00:00 +0000</pubDate>
+<description>Up 2.4k stars since the last snapshot. Stars: 38435. Language: Python.</description></item><item><title>Ray-lea/Argus — 现代 Windows 任务管理器 · A modern task manager for Windows, built with Rust and GPUI Kit.</title>
+<link>https://github.com/Ray-lea/Argus</link><guid>https://github.com/Ray-lea/Argus</guid><pubDate>Tue, 22 Dec 2026 06:00:00 +0000</pubDate>
+<description>Up 1.9k stars since the last snapshot. Stars: 30908. Language: Rust.</description></item><item><title>wrong-nebula/sculta — A 1.2 MB pure-Rust 3D modeling engine for AI agents, an independent alternative to headles</title>
+<link>https://github.com/wrong-nebula/sculta</link><guid>https://github.com/wrong-nebula/sculta</guid><pubDate>Tue, 22 Dec 2026 06:00:00 +0000</pubDate>
+<description>Up 1.2k stars since the last snapshot. Stars: 35216. Language: Rust.</description></item><item><title>morluto/rea — Reverse engineer anything, Reimagine everything. RE anything from app behavior down to nat</title>
+<link>https://github.com/morluto/rea</link><guid>https://github.com/morluto/rea</guid><pubDate>Tue, 22 Dec 2026 06:00:00 +0000</pubDate>
+<description>Up 1.1k stars since the last snapshot. Stars: 506731. Language: TypeScript.</description></item><item><title>BaaRai/ARTEX — ARTEX: AI autonomous penetration testing system. Self-hosted, model-agnostic, evidence-bac</title>
+<link>https://github.com/BaaRai/ARTEX</link><guid>https://github.com/BaaRai/ARTEX</guid><pubDate>Tue, 22 Dec 2026 06:00:00 +0000</pubDate>
+<description>Up 1.1k stars since the last snapshot. Stars: 48702. Language: Go.</description></item><item><title>Trending model: mistralai/NemoChonk-Nano-95B-A7B-Preview</title>
+<link>https://huggingface.co/mistralai/NemoChonk-Nano-95B-A7B-Preview</link><guid>https://huggingface.co/mistralai/NemoChonk-Nano-95B-A7B-Preview</guid><pubDate>Tue, 22 Dec 2026 06:00:00 +0000</pubDate>
+<description>Hugging Face trending model. Likes 2196, downloads 24547.</description></item><item><title>Trending model: deepseek-ai/DeepSeek-V4.1-Flash-1214</title>
+<link>https://huggingface.co/deepseek-ai/DeepSeek-V4.1-Flash-1214</link><guid>https://huggingface.co/deepseek-ai/DeepSeek-V4.1-Flash-1214</guid><pubDate>Tue, 22 Dec 2026 06:00:00 +0000</pubDate>
+<description>Hugging Face trending model. Likes 4517, downloads 134345.</description></item><item><title>Trending model: meta-models/Muse-Glimmer-1.5-30B</title>
+<link>https://huggingface.co/meta-models/Muse-Glimmer-1.5-30B</link><guid>https://huggingface.co/meta-models/Muse-Glimmer-1.5-30B</guid><pubDate>Tue, 22 Dec 2026 06:00:00 +0000</pubDate>
+<description>Hugging Face trending model. Likes 1298, downloads 24309.</description></item><item><title>Trending model: Qwen/Qwen4-35B-A3B</title>
+<link>https://huggingface.co/Qwen/Qwen4-35B-A3B</link><guid>https://huggingface.co/Qwen/Qwen4-35B-A3B</guid><pubDate>Tue, 22 Dec 2026 06:00:00 +0000</pubDate>
+<description>Hugging Face trending model. Likes 11082, downloads 455790.</description></item><item><title>Trending model: mistralai/NemoChonk-Flash-422B-A24B-Preview</title>
+<link>https://huggingface.co/mistralai/NemoChonk-Flash-422B-A24B-Preview</link><guid>https://huggingface.co/mistralai/NemoChonk-Flash-422B-A24B-Preview</guid><pubDate>Tue, 22 Dec 2026 06:00:00 +0000</pubDate>
+<description>Hugging Face trending model. Likes 802, downloads 6537.</description></item><item><title>Trending model: nvidia/Nemotron-Labs-Cascade-3-30B-A3B</title>
+<link>https://huggingface.co/nvidia/Nemotron-Labs-Cascade-3-30B-A3B</link><guid>https://huggingface.co/nvidia/Nemotron-Labs-Cascade-3-30B-A3B</guid><pubDate>Tue, 22 Dec 2026 06:00:00 +0000</pubDate>
+<description>Hugging Face trending model. Likes 706, downloads 7907.</description></item><item><title>AuroRUA: Training VLMs into Open-Source Robot-Use Agents with Reflective Fine-Tuning</title>
+<link>http://arxiv.org/abs/2612.31345v1</link><guid>http://arxiv.org/abs/2612.31345v1</guid><pubDate>2026-12-18T00:00:00Z</pubDate>
+<description>While proprietary vision-language models (VLMs) have demonstrated remarkable performance in robot manipulation, the recipe for training a corresponding open-source robot-use agent remains an open question. To this end, we present AuroRUA, a robot-use agent trained with a proper harness and an effect</description></item><item><title>SOLO: Self-Supervised On-Policy RL from Offline Agent Interactions</title>
+<link>http://arxiv.org/abs/2612.31328v1</link><guid>http://arxiv.org/abs/2612.31328v1</guid><pubDate>2026-12-18T00:00:00Z</pubDate>
+<description>Online reinforcement learning (RL) has driven progress in large language model (LLM) agents, but building and running RL environments that faithfully simulate real-world workflows has become a bottleneck. We propose SOLO, a framework for on-policy RL from recorded interactions (i.e., offline traject</description></item><item><title>DispatchEvolve: Autonomous Policy Evolution for Industrial Ride-Hailing Dispatch Engines with Multi-Objective Constraints</title>
+<link>http://arxiv.org/abs/2612.31313v1</link><guid>http://arxiv.org/abs/2612.31313v1</guid><pubDate>2026-12-18T00:00:00Z</pubDate>
+<description>Ride-hailing dispatch engines must continually adapt to changing demand, supply, and driver behavior while protecting multiple coupled business objectives. Remaining gains are concentrated in specific operating scenarios, yet which scenarios and policies to modify are unknown, and locally promising </description></item><item><title>Can Misalignment Spiral out of Control in AI Agent Teams?</title>
+<link>http://arxiv.org/abs/2612.31309v1</link><guid>http://arxiv.org/abs/2612.31309v1</guid><pubDate>2026-12-18T00:00:00Z</pubDate>
+<description>Modern systems routinely use teams of AI agents to solve complex tasks. However, recent work including the Hugging Face incident [GCW26] highlights how agents in these teams can learn potentially harmful tricks and actions by observing actions taken by other agents. A major question in this context </description></item><item><title>QuotaAccept: Exact and Optimal Sequential Verification for Multi-Candidate Speculative Decoding</title>
+<link>http://arxiv.org/abs/2612.31275v1</link><guid>http://arxiv.org/abs/2612.31275v1</guid><pubDate>2026-12-18T00:00:00Z</pubDate>
+<description>Autoregressive decoding generates one token at a time, limiting the speed of language model inference. In speculative decoding, a smaller model drafts tokens, and the target model verifies them in parallel. Acceptance and correction rules preserve the target distribution. In multi-candidate speculat</description></item><item><title>Decentralized Agent Swarms: How Do Agents Communicate and Coordinate?</title>
+<link>http://arxiv.org/abs/2612.31265v1</link><guid>http://arxiv.org/abs/2612.31265v1</guid><pubDate>2026-12-18T00:00:00Z</pubDate>
+<description>Agent swarms promise to scale inference-time compute through parallel exploration, mutual verification, and cumulative collaboration. Yet it remains unclear when swarms outperform individual agents, and which design choices enable effective collaboration. We systematically disentangle communication,</description></item>
 </channel></rss>
