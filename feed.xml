@@ -4,42 +4,42 @@
 <link>https://kirolo-tools.github.io/oss-radar/</link>
 <description>Rising repositories, trending models and new papers, collected automatically every day.</description>
 <language>en</language>
-<lastBuildDate>2026-12-24T06:00:00Z</lastBuildDate>
+<lastBuildDate>2026-12-25T06:00:00Z</lastBuildDate>
 <item><title>stablyai/orca — Orca lets you run a fleet of bots with your own subscription (e.g. Claude Code, Grok, Agy,</title>
-<link>https://github.com/stablyai/orca</link><guid>https://github.com/stablyai/orca</guid><pubDate>Thu, 24 Dec 2026 06:00:00 +0000</pubDate>
-<description>Up 2.9k stars since the last snapshot. Stars: 207656. Language: TypeScript.</description></item><item><title>Ray-lea/Argus — 现代 Windows 任务管理器 · A modern task manager for Windows, built with Rust and GPUI Kit.</title>
-<link>https://github.com/Ray-lea/Argus</link><guid>https://github.com/Ray-lea/Argus</guid><pubDate>Thu, 24 Dec 2026 06:00:00 +0000</pubDate>
-<description>Up 1.7k stars since the last snapshot. Stars: 34539. Language: Rust.</description></item><item><title>walidboulanouar/freefall — The #1 open-source alternative to OpenAI Skydive. Talk, it clicks. Voice + screen agent fo</title>
-<link>https://github.com/walidboulanouar/freefall</link><guid>https://github.com/walidboulanouar/freefall</guid><pubDate>Thu, 24 Dec 2026 06:00:00 +0000</pubDate>
-<description>Up 1.4k stars since the last snapshot. Stars: 41541. Language: Python.</description></item><item><title>morluto/rea — Reverse engineer anything, Reimagine everything. RE anything from app behavior down to nat</title>
-<link>https://github.com/morluto/rea</link><guid>https://github.com/morluto/rea</guid><pubDate>Thu, 24 Dec 2026 06:00:00 +0000</pubDate>
-<description>Up 1.1k stars since the last snapshot. Stars: 508893. Language: TypeScript.</description></item><item><title>BaaRai/ARTEX — ARTEX: AI autonomous penetration testing system. Self-hosted, model-agnostic, evidence-bac</title>
-<link>https://github.com/BaaRai/ARTEX</link><guid>https://github.com/BaaRai/ARTEX</guid><pubDate>Thu, 24 Dec 2026 06:00:00 +0000</pubDate>
-<description>Up 979 stars since the last snapshot. Stars: 50730. Language: Go.</description></item><item><title>mattpocock/skills — Skills for Real Engineers. Straight from my .agents directory.</title>
-<link>https://github.com/mattpocock/skills</link><guid>https://github.com/mattpocock/skills</guid><pubDate>Thu, 24 Dec 2026 06:00:00 +0000</pubDate>
-<description>Up 770 stars since the last snapshot. Stars: 356176. Language: Shell.</description></item><item><title>Trending model: mistralai/NemoChonk-Nano-95B-A7B-Preview</title>
-<link>https://huggingface.co/mistralai/NemoChonk-Nano-95B-A7B-Preview</link><guid>https://huggingface.co/mistralai/NemoChonk-Nano-95B-A7B-Preview</guid><pubDate>Thu, 24 Dec 2026 06:00:00 +0000</pubDate>
-<description>Hugging Face trending model. Likes 2527, downloads 34632.</description></item><item><title>Trending model: meta-models/Muse-Glimmer-1.5-30B</title>
-<link>https://huggingface.co/meta-models/Muse-Glimmer-1.5-30B</link><guid>https://huggingface.co/meta-models/Muse-Glimmer-1.5-30B</guid><pubDate>Thu, 24 Dec 2026 06:00:00 +0000</pubDate>
-<description>Hugging Face trending model. Likes 1636, downloads 45627.</description></item><item><title>Trending model: deepseek-ai/DeepSeek-V4.1-Flash-1214</title>
-<link>https://huggingface.co/deepseek-ai/DeepSeek-V4.1-Flash-1214</link><guid>https://huggingface.co/deepseek-ai/DeepSeek-V4.1-Flash-1214</guid><pubDate>Thu, 24 Dec 2026 06:00:00 +0000</pubDate>
-<description>Hugging Face trending model. Likes 4841, downloads 175509.</description></item><item><title>Trending model: Qwen/Qwen4-35B-A3B</title>
-<link>https://huggingface.co/Qwen/Qwen4-35B-A3B</link><guid>https://huggingface.co/Qwen/Qwen4-35B-A3B</guid><pubDate>Thu, 24 Dec 2026 06:00:00 +0000</pubDate>
-<description>Hugging Face trending model. Likes 11453, downloads 496288.</description></item><item><title>Trending model: nvidia/Nemotron-Labs-Cascade-3-30B-A3B</title>
-<link>https://huggingface.co/nvidia/Nemotron-Labs-Cascade-3-30B-A3B</link><guid>https://huggingface.co/nvidia/Nemotron-Labs-Cascade-3-30B-A3B</guid><pubDate>Thu, 24 Dec 2026 06:00:00 +0000</pubDate>
-<description>Hugging Face trending model. Likes 914, downloads 14012.</description></item><item><title>Trending model: mistralai/NemoChonk-Flash-422B-A24B-Preview</title>
-<link>https://huggingface.co/mistralai/NemoChonk-Flash-422B-A24B-Preview</link><guid>https://huggingface.co/mistralai/NemoChonk-Flash-422B-A24B-Preview</guid><pubDate>Thu, 24 Dec 2026 06:00:00 +0000</pubDate>
-<description>Hugging Face trending model. Likes 912, downloads 8832.</description></item><item><title>Demographic Bias in Text-to-Image Generation: A Cross-Model Assessment of Occupational Stereotypes and Mitigation Strategies</title>
-<link>http://arxiv.org/abs/2612.37735v1</link><guid>http://arxiv.org/abs/2612.37735v1</guid><pubDate>2026-12-22T00:00:00Z</pubDate>
-<description>Text-to-image (T2I) generative models are increasingly used in education, advertising, and digital communication, raising concerns about demographic representation. These models can reproduce occupational stereotypes and reinforce traditional social roles through imbalanced representations of gender</description></item><item><title>FARM: Cost-Effective Compiler Bug Detection via Agentic Reasoning and CPU Co-Allocation</title>
-<link>http://arxiv.org/abs/2612.37731v1</link><guid>http://arxiv.org/abs/2612.37731v1</guid><pubDate>2026-12-22T00:00:00Z</pubDate>
-<description>LLM coding agents excel at compiler wrong-code testing, where a deterministic C program free of undefined behavior prints different outputs at -O0 and -O3. Yet scaling these agents exposes a sharp throughput paradox: naive CPU offloading cuts token cost substantially and raises candidate volume 3.6x</description></item><item><title>Is Holm Correction the New &quot;Delve&quot;? Tracing AI Influence on Research Design in ICLR Submissions</title>
-<link>http://arxiv.org/abs/2612.37726v1</link><guid>http://arxiv.org/abs/2612.37726v1</guid><pubDate>2026-12-22T00:00:00Z</pubDate>
-<description>LLMs now assist with every stage of AI research, from ideation and implementation to literature search and writing, and fully automated AI scientists seem within reach. But to what extent do LLMs already shape the choices of human researchers? We extract the research idea (problem, method, and evalu</description></item><item><title>VoxWM: A Self-Evolving Voxel World Model</title>
-<link>http://arxiv.org/abs/2612.37697v1</link><guid>http://arxiv.org/abs/2612.37697v1</guid><pubDate>2026-12-22T00:00:00Z</pubDate>
-<description>Interactive world models struggle to combine unbounded spatial persistence, faithful editing, autonomous dynamics, and drift-free observation because existing video and coupled 3D-state pipelines entangle memory, physics, and appearance inside bounded rollouts. We introduce VoxWM (Self-Evolving Voxe</description></item><item><title>Arguing about Responsibility: Defeasible Responsibility Attribution in Probabilistic Multiagent Systems with Imperfect Information</title>
-<link>http://arxiv.org/abs/2612.37674v1</link><guid>http://arxiv.org/abs/2612.37674v1</guid><pubDate>2026-12-22T00:00:00Z</pubDate>
-<description>Responsibility attribution in probabilistic multi-agent systems is not purely causal: two agents may contribute equally to an undesirable outcome, yet deserve different responsibility verdicts because they had different information. We study responsibility in concurrent stochastic games with imperfe</description></item><item><title>Towards Lightweight Federated Distillation via Post-Hoc Out-of-Distribution Detection</title>
-<link>http://arxiv.org/abs/2612.37660v1</link><guid>http://arxiv.org/abs/2612.37660v1</guid><pubDate>2026-12-22T00:00:00Z</pubDate>
-<description>Federated distillation enables collaborative learning across heterogeneous client models by exchanging soft labels on a shared proxy dataset. Advanced methods employ density-ratio estimators to learn each client's data distribution and filter out-of-distribution (OOD) proxy samples, adding a distrib</description></item>
+<link>https://github.com/stablyai/orca</link><guid>https://github.com/stablyai/orca</guid><pubDate>Fri, 25 Dec 2026 06:00:00 +0000</pubDate>
+<description>Up 3.0k stars since the last snapshot. Stars: 210640. Language: TypeScript.</description></item><item><title>Ray-lea/Argus — 现代 Windows 任务管理器 · A modern task manager for Windows, built with Rust and GPUI Kit.</title>
+<link>https://github.com/Ray-lea/Argus</link><guid>https://github.com/Ray-lea/Argus</guid><pubDate>Fri, 25 Dec 2026 06:00:00 +0000</pubDate>
+<description>Up 1.5k stars since the last snapshot. Stars: 36061. Language: Rust.</description></item><item><title>walidboulanouar/freefall — The #1 open-source alternative to OpenAI Skydive. Talk, it clicks. Voice + screen agent fo</title>
+<link>https://github.com/walidboulanouar/freefall</link><guid>https://github.com/walidboulanouar/freefall</guid><pubDate>Fri, 25 Dec 2026 06:00:00 +0000</pubDate>
+<description>Up 1.1k stars since the last snapshot. Stars: 42645. Language: Python.</description></item><item><title>morluto/rea — Reverse engineer anything, Reimagine everything. RE anything from app behavior down to nat</title>
+<link>https://github.com/morluto/rea</link><guid>https://github.com/morluto/rea</guid><pubDate>Fri, 25 Dec 2026 06:00:00 +0000</pubDate>
+<description>Up 984 stars since the last snapshot. Stars: 509877. Language: TypeScript.</description></item><item><title>BaaRai/ARTEX — ARTEX: AI autonomous penetration testing system. Self-hosted, model-agnostic, evidence-bac</title>
+<link>https://github.com/BaaRai/ARTEX</link><guid>https://github.com/BaaRai/ARTEX</guid><pubDate>Fri, 25 Dec 2026 06:00:00 +0000</pubDate>
+<description>Up 877 stars since the last snapshot. Stars: 51607. Language: Go.</description></item><item><title>mattpocock/skills — Skills for Real Engineers. Straight from my .agents directory.</title>
+<link>https://github.com/mattpocock/skills</link><guid>https://github.com/mattpocock/skills</guid><pubDate>Fri, 25 Dec 2026 06:00:00 +0000</pubDate>
+<description>Up 717 stars since the last snapshot. Stars: 356893. Language: Shell.</description></item><item><title>Trending model: mistralai/NemoChonk-Nano-95B-A7B-Preview</title>
+<link>https://huggingface.co/mistralai/NemoChonk-Nano-95B-A7B-Preview</link><guid>https://huggingface.co/mistralai/NemoChonk-Nano-95B-A7B-Preview</guid><pubDate>Fri, 25 Dec 2026 06:00:00 +0000</pubDate>
+<description>Hugging Face trending model. Likes 2666, downloads 38728.</description></item><item><title>Trending model: meta-models/Muse-Glimmer-1.5-30B</title>
+<link>https://huggingface.co/meta-models/Muse-Glimmer-1.5-30B</link><guid>https://huggingface.co/meta-models/Muse-Glimmer-1.5-30B</guid><pubDate>Fri, 25 Dec 2026 06:00:00 +0000</pubDate>
+<description>Hugging Face trending model. Likes 1776, downloads 54301.</description></item><item><title>Trending model: deepseek-ai/DeepSeek-V4.1-Flash-1214</title>
+<link>https://huggingface.co/deepseek-ai/DeepSeek-V4.1-Flash-1214</link><guid>https://huggingface.co/deepseek-ai/DeepSeek-V4.1-Flash-1214</guid><pubDate>Fri, 25 Dec 2026 06:00:00 +0000</pubDate>
+<description>Hugging Face trending model. Likes 4983, downloads 195267.</description></item><item><title>Trending model: Qwen/Qwen4-35B-A3B</title>
+<link>https://huggingface.co/Qwen/Qwen4-35B-A3B</link><guid>https://huggingface.co/Qwen/Qwen4-35B-A3B</guid><pubDate>Fri, 25 Dec 2026 06:00:00 +0000</pubDate>
+<description>Hugging Face trending model. Likes 11601, downloads 516189.</description></item><item><title>Trending model: nvidia/Nemotron-Labs-Cascade-3-30B-A3B</title>
+<link>https://huggingface.co/nvidia/Nemotron-Labs-Cascade-3-30B-A3B</link><guid>https://huggingface.co/nvidia/Nemotron-Labs-Cascade-3-30B-A3B</guid><pubDate>Fri, 25 Dec 2026 06:00:00 +0000</pubDate>
+<description>Hugging Face trending model. Likes 1014, downloads 16410.</description></item><item><title>Trending model: zai-org/GLM-5.4</title>
+<link>https://huggingface.co/zai-org/GLM-5.4</link><guid>https://huggingface.co/zai-org/GLM-5.4</guid><pubDate>Fri, 25 Dec 2026 06:00:00 +0000</pubDate>
+<description>Hugging Face trending model. Likes 761, downloads 4275.</description></item><item><title>Busy Agents Act Like Humans: Embedding Psychology Experiments in Ordinary Work</title>
+<link>http://arxiv.org/abs/2612.39769v1</link><guid>http://arxiv.org/abs/2612.39769v1</guid><pubDate>2026-12-23T00:00:00Z</pubDate>
+<description>Classic psychology experiments are increasingly used to study language-model agents, but agents may already know them from their training data. The usual fix disguises the experiment as a new task, but the agent is still given this task alone, whereas in real use such a request arrives in the middle</description></item><item><title>MimicNow: Full-Coverage, Large-Scale Motion Tracking in Minutes via World-Model Curricula</title>
+<link>http://arxiv.org/abs/2612.39768v1</link><guid>http://arxiv.org/abs/2612.39768v1</guid><pubDate>2026-12-23T00:00:00Z</pubDate>
+<description>We present MimicNow, a humanoid motion-tracking framework that trains in 15 minutes on one consumer GPU and tracks all 129,514 BONES-SEED clips in simulation with zero failures. While recent trackers cover most motions, full coverage remains costly: SuperMimic requires 19.6 GPU-hours for zero failur</description></item><item><title>WebsiteBench: Can AI Agents Rebuild Websites Through Browser Exploration?</title>
+<link>http://arxiv.org/abs/2612.39766v1</link><guid>http://arxiv.org/abs/2612.39766v1</guid><pubDate>2026-12-23T00:00:00Z</pubDate>
+<description>Can AI agents rebuild a website simply by interacting with it? We introduce WebsiteBench, a benchmark of 70 full-stack websites built and reviewed by experts. In each task, an agent has 16 hours to explore a reference website through a browser and build an offline replica that matches its appearance</description></item><item><title>Helpful to the User, Harmless to Others? A Live-Service Benchmark for Helpful and Harmless Web Agents When the Two Conflict</title>
+<link>http://arxiv.org/abs/2612.39754v1</link><guid>http://arxiv.org/abs/2612.39754v1</guid><pubDate>2026-12-23T00:00:00Z</pubDate>
+<description>Web agents now book, buy, and post for users on real websites, but doing everything a user asks can harm other people. Booking five restaurants for a user who will visit only one leaves four tables empty, while just refusing the request leaves the user with none. How much to do depends on the servic</description></item><item><title>New Record Variational Energy Certificate for FeMoCo via an AI-Discovered Orbital Basis</title>
+<link>http://arxiv.org/abs/2612.39749v1</link><guid>http://arxiv.org/abs/2612.39749v1</guid><pubDate>2026-12-23T00:00:00Z</pubDate>
+<description>We asked two teams of AI agents to tighten the ground-state energy bound for the 76-orbital model of nitrogenase's iron-molybdenum cofactor (FeMoCo). Although the exact energy is unknown, each trial wavefunction gives a verifiable upper bound. One team discovered response compression, a method for c</description></item><item><title>Belief in Hand: Purely Tactile Object Reorientation from Unknown Initial Poses</title>
+<link>http://arxiv.org/abs/2612.39744v1</link><guid>http://arxiv.org/abs/2612.39744v1</guid><pubDate>2026-12-23T00:00:00Z</pubDate>
+<description>We study purely tactile, goal-conditioned in-hand reorientation: a multi-fingered robotic hand manipulates an object to a desired goal pose using only joint position and torque measurements, without vision. Unlike prior work, we give the agent no information about the initial object pose, so it must</description></item>
 </channel></rss>
