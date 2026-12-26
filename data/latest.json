@@ -1,6 +1,6 @@
 {
- "date": "2026-12-26",
- "generated_at": "2026-12-25T22:27:48Z",
+ "date": "2026-12-27",
+ "generated_at": "2026-12-26T22:21:30Z",
  "version": "1.0.0",
  "repo_total": 68,
  "repos": {
@@ -12,12 +12,12 @@
     "url": "https://github.com/stablyai/orca",
     "description": "Orca lets you run a fleet of bots with your own subscription (e.g. Claude Code, Grok, Agy, Codex). Available on desktop, mobile and remote runtime.",
     "language": "TypeScript",
-    "stars": 213277,
-    "forks": 13868,
-    "issues": 14116,
+    "stars": 215169,
+    "forks": 14020,
+    "issues": 14106,
     "created": "2026-03-17",
-    "pushed": "2026-12-25",
-    "age_days": 284,
+    "pushed": "2026-12-26",
+    "age_days": 285,
     "topics": [
      "ade",
      "agent-ide",
@@ -25,9 +25,9 @@
      "automation"
     ],
     "license": "MIT",
-    "velocity": 750.98,
+    "velocity": 754.98,
     "steady": false,
-    "growth": 2637
+    "growth": 1892
    },
    {
     "source": "github",
@@ -35,12 +35,12 @@
     "url": "https://github.com/Ray-lea/Argus",
     "description": "现代 Windows 任务管理器 · A modern task manager for Windows, built with Rust and GPUI Kit.",
     "language": "Rust",
-    "stars": 37278,
-    "forks": 1210,
-    "issues": 216,
+    "stars": 38610,
+    "forks": 1255,
+    "issues": 238,
     "created": "2026-10-12",
-    "pushed": "2026-12-25",
-    "age_days": 75,
+    "pushed": "2026-12-26",
+    "age_days": 76,
     "topics": [
      "gpui",
      "process-manager",
@@ -48,78 +48,9 @@
      "system-monitor"
     ],
     "license": "AGPL-3.0",
-    "velocity": 497.04,
+    "velocity": 508.03,
     "steady": false,
-    "growth": 1217
-   },
-   {
-    "source": "github",
-    "name": "BaaRai/ARTEX",
-    "url": "https://github.com/BaaRai/ARTEX",
-    "description": "ARTEX: AI autonomous penetration testing system. Self-hosted, model-agnostic, evidence-backed findings. Community continuation of Autumn-27/ARTEX, AGPL-3.0.",
-    "language": "Go",
-    "stars": 52751,
-    "forks": 18990,
-    "issues": 275,
-    "created": "2026-10-08",
-    "pushed": "2026-12-25",
-    "age_days": 79,
-    "topics": [
-     "ai",
-     "ai-agents",
-     "artex",
-     "autonomous-agents"
-    ],
-    "license": "AGPL-3.0",
-    "velocity": 667.73,
-    "steady": false,
-    "growth": 1144
-   },
-   {
-    "source": "github",
-    "name": "walidboulanouar/freefall",
-    "url": "https://github.com/walidboulanouar/freefall",
-    "description": "The #1 open-source alternative to OpenAI Skydive. Talk, it clicks. Voice + screen agent for macOS that works with any model.",
-    "language": "Python",
-    "stars": 43611,
-    "forks": 7255,
-    "issues": 2615,
-    "created": "2026-12-15",
-    "pushed": "2026-12-25",
-    "age_days": 11,
-    "topics": [
-     "ai-agent",
-     "claude",
-     "computer-use",
-     "desktop-agent"
-    ],
-    "license": "MIT",
-    "velocity": 3964.64,
-    "steady": false,
-    "growth": 966
-   },
-   {
-    "source": "github",
-    "name": "morluto/rea",
-    "url": "https://github.com/morluto/rea",
-    "description": "Reverse engineer anything, Reimagine everything. RE anything from app behavior down to native binaries.   Discord:                  https://discord.gg/reatools",
-    "language": "TypeScript",
-    "stars": 510784,
-    "forks": 121429,
-    "issues": 1127,
-    "created": "2026-04-14",
-    "pushed": "2026-12-25",
-    "age_days": 256,
-    "topics": [
-     "agent-skills",
-     "ai",
-     "android",
-     "claude-code"
-    ],
-    "license": "MIT",
-    "velocity": 1995.25,
-    "steady": true,
-    "growth": 907
+    "growth": 1332
    },
    {
     "source": "github",
@@ -127,12 +58,12 @@
     "url": "https://github.com/wrong-nebula/sculta",
     "description": "A 1.2 MB pure-Rust 3D modeling engine for AI agents, an independent alternative to headless Blender: B-rep modeling, CLI, and MCP server",
     "language": "Rust",
-    "stars": 38368,
-    "forks": 2944,
-    "issues": 240,
+    "stars": 39480,
+    "forks": 3049,
+    "issues": 262,
     "created": "2026-12-02",
     "pushed": "2026-12-25",
-    "age_days": 24,
+    "age_days": 25,
     "topics": [
      "3d",
      "3mf",
@@ -140,9 +71,78 @@
      "cad"
     ],
     "license": "GPL-3.0",
-    "velocity": 1598.67,
+    "velocity": 1579.2,
     "steady": false,
-    "growth": 859
+    "growth": 1112
+   },
+   {
+    "source": "github",
+    "name": "BaaRai/ARTEX",
+    "url": "https://github.com/BaaRai/ARTEX",
+    "description": "ARTEX: AI autonomous penetration testing system. Self-hosted, model-agnostic, evidence-backed findings. Community continuation of Autumn-27/ARTEX, AGPL-3.0.",
+    "language": "Go",
+    "stars": 53765,
+    "forks": 19316,
+    "issues": 285,
+    "created": "2026-10-08",
+    "pushed": "2026-12-26",
+    "age_days": 80,
+    "topics": [
+     "ai",
+     "ai-agents",
+     "artex",
+     "autonomous-agents"
+    ],
+    "license": "AGPL-3.0",
+    "velocity": 672.06,
+    "steady": false,
+    "growth": 1014
+   },
+   {
+    "source": "github",
+    "name": "morluto/rea",
+    "url": "https://github.com/morluto/rea",
+    "description": "Reverse engineer anything, Reimagine everything. RE anything from app behavior down to native binaries.   Discord:                  https://discord.gg/reatools",
+    "language": "TypeScript",
+    "stars": 511681,
+    "forks": 121536,
+    "issues": 991,
+    "created": "2026-04-14",
+    "pushed": "2026-12-26",
+    "age_days": 257,
+    "topics": [
+     "agent-skills",
+     "ai",
+     "android",
+     "blood"
+    ],
+    "license": "MIT",
+    "velocity": 1990.98,
+    "steady": true,
+    "growth": 897
+   },
+   {
+    "source": "github",
+    "name": "walidboulanouar/freefall",
+    "url": "https://github.com/walidboulanouar/freefall",
+    "description": "The #1 open-source alternative to OpenAI Skydive. Talk, it clicks. Voice + screen agent for macOS that works with any model.",
+    "language": "Python",
+    "stars": 44445,
+    "forks": 7361,
+    "issues": 2488,
+    "created": "2026-12-15",
+    "pushed": "2026-12-26",
+    "age_days": 12,
+    "topics": [
+     "ai-agent",
+     "claude",
+     "computer-use",
+     "desktop-agent"
+    ],
+    "license": "MIT",
+    "velocity": 3703.75,
+    "steady": false,
+    "growth": 834
    }
   ],
   "steady": [],
@@ -155,9 +155,9 @@
    "name": "meta-models/Muse-Glimmer-1.5-30B",
    "url": "https://huggingface.co/meta-models/Muse-Glimmer-1.5-30B",
    "task": "image-text-to-text",
-   "downloads": 64525,
-   "likes": 1917,
-   "trending": 1493,
+   "downloads": 74938,
+   "likes": 2020,
+   "trending": 953,
    "tags": [
     "transformers",
     "safetensors",
@@ -173,9 +173,9 @@
    "name": "mistralai/NemoChonk-Nano-95B-A7B-Preview",
    "url": "https://huggingface.co/mistralai/NemoChonk-Nano-95B-A7B-Preview",
    "task": "image-text-to-text",
-   "downloads": 47052,
-   "likes": 2770,
-   "trending": 1036,
+   "downloads": 49818,
+   "likes": 2838,
+   "trending": 818,
    "tags": [
     "vLLM",
     "conversational",
@@ -188,48 +188,12 @@
   {
    "source": "huggingface",
    "kind": "model",
-   "name": "nvidia/Nemotron-Labs-Cascade-3-30B-A3B",
-   "url": "https://huggingface.co/nvidia/Nemotron-Labs-Cascade-3-30B-A3B",
-   "task": "text-generation",
-   "downloads": 18818,
-   "likes": 1088,
-   "trending": 799,
-   "tags": [
-    "transformers",
-    "safetensors",
-    "nemotron_h",
-    "text-generation",
-    "nvidia"
-   ],
-   "created": "2026-12-18"
-  },
-  {
-   "source": "huggingface",
-   "kind": "model",
-   "name": "deepseek-ai/DeepSeek-V4.1-Flash-1214",
-   "url": "https://huggingface.co/deepseek-ai/DeepSeek-V4.1-Flash-1214",
-   "task": "image-text-to-text",
-   "downloads": 210061,
-   "likes": 5097,
-   "trending": 748,
-   "tags": [
-    "transformers",
-    "safetensors",
-    "deepseek_v41",
-    "text-generation",
-    "image-text-to-text"
-   ],
-   "created": "2026-12-12"
-  },
-  {
-   "source": "huggingface",
-   "kind": "model",
    "name": "zai-org/GLM-5.4",
    "url": "https://huggingface.co/zai-org/GLM-5.4",
    "task": "text-generation",
-   "downloads": 9103,
-   "likes": 854,
-   "trending": 745,
+   "downloads": 11852,
+   "likes": 936,
+   "trending": 803,
    "tags": [
     "transformers",
     "safetensors",
@@ -245,9 +209,9 @@
    "name": "Qwen/Qwen4-35B-A3B",
    "url": "https://huggingface.co/Qwen/Qwen4-35B-A3B",
    "task": "image-text-to-text",
-   "downloads": 536454,
-   "likes": 11717,
-   "trending": 702,
+   "downloads": 552260,
+   "likes": 11818,
+   "trending": 654,
    "tags": [
     "transformers",
     "safetensors",
@@ -260,12 +224,66 @@
   {
    "source": "huggingface",
    "kind": "model",
+   "name": "deepseek-ai/DeepSeek-V4.1-Flash-1214",
+   "url": "https://huggingface.co/deepseek-ai/DeepSeek-V4.1-Flash-1214",
+   "task": "image-text-to-text",
+   "downloads": 222338,
+   "likes": 5192,
+   "trending": 649,
+   "tags": [
+    "transformers",
+    "safetensors",
+    "deepseek_v41",
+    "text-generation",
+    "image-text-to-text"
+   ],
+   "created": "2026-12-12"
+  },
+  {
+   "source": "huggingface",
+   "kind": "model",
+   "name": "nvidia/Nemotron-Labs-Cascade-3-30B-A3B",
+   "url": "https://huggingface.co/nvidia/Nemotron-Labs-Cascade-3-30B-A3B",
+   "task": "text-generation",
+   "downloads": 20602,
+   "likes": 1136,
+   "trending": 611,
+   "tags": [
+    "transformers",
+    "safetensors",
+    "nemotron_h",
+    "text-generation",
+    "nvidia"
+   ],
+   "created": "2026-12-18"
+  },
+  {
+   "source": "huggingface",
+   "kind": "model",
+   "name": "FermionResearch/Neutrino-2",
+   "url": "https://huggingface.co/FermionResearch/Neutrino-2",
+   "task": "text-generation",
+   "downloads": 8989,
+   "likes": 519,
+   "trending": 453,
+   "tags": [
+    "neutrino2",
+    "neutrino-2",
+    "fermion-research",
+    "reasoning",
+    "looped"
+   ],
+   "created": "2026-12-23"
+  },
+  {
+   "source": "huggingface",
+   "kind": "model",
    "name": "unsloth/Muse-Glimmer-1.5-30B-GGUF",
    "url": "https://huggingface.co/unsloth/Muse-Glimmer-1.5-30B-GGUF",
    "task": "image-text-to-text",
-   "downloads": 3129709,
-   "likes": 957,
-   "trending": 685,
+   "downloads": 3483991,
+   "likes": 1010,
+   "trending": 447,
    "tags": [
     "transformers",
     "gguf",
@@ -281,9 +299,9 @@
    "name": "AtomicChat/Muse-Glimmer-1.5-30B-Uncensored-GGUF",
    "url": "https://huggingface.co/AtomicChat/Muse-Glimmer-1.5-30B-Uncensored-GGUF",
    "task": "image-text-to-text",
-   "downloads": 3696798,
-   "likes": 1097,
-   "trending": 524.3,
+   "downloads": 4087239,
+   "likes": 1162,
+   "trending": 409.5,
    "tags": [
     "gguf",
     "imatrix",
@@ -296,38 +314,20 @@
   {
    "source": "huggingface",
    "kind": "model",
-   "name": "apple/FLiTo",
-   "url": "https://huggingface.co/apple/FLiTo",
-   "task": "image-to-3d",
-   "downloads": 91089,
-   "likes": 1023,
-   "trending": 379,
+   "name": "ISTA-DASLab/Muse-Glimmer-1.5-30B-GSQ-RCO-GGUF",
+   "url": "https://huggingface.co/ISTA-DASLab/Muse-Glimmer-1.5-30B-GSQ-RCO-GGUF",
+   "task": "image-text-to-text",
+   "downloads": 944453,
+   "likes": 514,
+   "trending": 357,
    "tags": [
-    "ml-flito",
-    "3d",
-    "gaussian-splatting",
-    "image-to-3d",
-    "mlx"
+    "gguf",
+    "gsq",
+    "rco",
+    "quantization",
+    "mixed-precision"
    ],
-   "created": "2026-12-14"
-  },
-  {
-   "source": "huggingface",
-   "kind": "model",
-   "name": "FermionResearch/Neutrino-2",
-   "url": "https://huggingface.co/FermionResearch/Neutrino-2",
-   "task": "text-generation",
-   "downloads": 5666,
-   "likes": 421,
-   "trending": 368,
-   "tags": [
-    "neutrino2",
-    "neutrino-2",
-    "fermion-research",
-    "reasoning",
-    "looped"
-   ],
-   "created": "2026-12-23"
+   "created": "2026-12-21"
   },
   {
    "source": "huggingface",
@@ -335,8 +335,8 @@
    "name": "Lightricks/LTX-2.5",
    "url": "https://huggingface.co/Lightricks/LTX-2.5",
    "task": "image-to-video",
-   "downloads": 3746539,
-   "likes": 17264,
+   "downloads": 3760844,
+   "likes": 17406,
    "trending": 353,
    "tags": [
     "diffusion-single-file",
@@ -350,30 +350,12 @@
   {
    "source": "huggingface",
    "kind": "model",
-   "name": "ISTA-DASLab/Muse-Glimmer-1.5-30B-GSQ-RCO-GGUF",
-   "url": "https://huggingface.co/ISTA-DASLab/Muse-Glimmer-1.5-30B-GSQ-RCO-GGUF",
-   "task": "image-text-to-text",
-   "downloads": 737113,
-   "likes": 466,
-   "trending": 330,
-   "tags": [
-    "gguf",
-    "gsq",
-    "rco",
-    "quantization",
-    "mixed-precision"
-   ],
-   "created": "2026-12-21"
-  },
-  {
-   "source": "huggingface",
-   "kind": "model",
    "name": "tencent/Hy4.1-flash",
    "url": "https://huggingface.co/tencent/Hy4.1-flash",
    "task": "image-text-to-text",
-   "downloads": 2967,
-   "likes": 350,
-   "trending": 312,
+   "downloads": 4769,
+   "likes": 400,
+   "trending": 350,
    "tags": [
     "transformers",
     "safetensors",
@@ -386,12 +368,48 @@
   {
    "source": "huggingface",
    "kind": "model",
+   "name": "inclusionAI/Ling-3.3-flash",
+   "url": "https://huggingface.co/inclusionAI/Ling-3.3-flash",
+   "task": "image-text-to-text",
+   "downloads": 1283,
+   "likes": 344,
+   "trending": 326,
+   "tags": [
+    "safetensors",
+    "bailing_moe_v3_vl",
+    "image-text-to-text",
+    "conversational",
+    "custom_code"
+   ],
+   "created": "2026-12-24"
+  },
+  {
+   "source": "huggingface",
+   "kind": "model",
+   "name": "apple/FLiTo",
+   "url": "https://huggingface.co/apple/FLiTo",
+   "task": "image-to-3d",
+   "downloads": 97569,
+   "likes": 1050,
+   "trending": 316,
+   "tags": [
+    "ml-flito",
+    "3d",
+    "gaussian-splatting",
+    "image-to-3d",
+    "mlx"
+   ],
+   "created": "2026-12-14"
+  },
+  {
+   "source": "huggingface",
+   "kind": "model",
    "name": "LoyalAI/loyal-6gb",
    "url": "https://huggingface.co/LoyalAI/loyal-6gb",
    "task": "text-generation",
-   "downloads": 467677,
-   "likes": 1012,
-   "trending": 302,
+   "downloads": 501616,
+   "likes": 1068,
+   "trending": 301,
    "tags": [
     "gguf",
     "loyal",
@@ -404,12 +422,30 @@
   {
    "source": "huggingface",
    "kind": "model",
+   "name": "nvidia/NVIDIA-Nemotron-Labs-Dory2.0-4B-GGUF",
+   "url": "https://huggingface.co/nvidia/NVIDIA-Nemotron-Labs-Dory2.0-4B-GGUF",
+   "task": "text-generation",
+   "downloads": 83656,
+   "likes": 380,
+   "trending": 291,
+   "tags": [
+    "llama.cpp",
+    "gguf",
+    "nvidia",
+    "nemotron-labs",
+    "dory"
+   ],
+   "created": "2026-12-22"
+  },
+  {
+   "source": "huggingface",
+   "kind": "model",
    "name": "AtomicChat/Qwen4-35B-A3B-Uncensored-GGUF",
    "url": "https://huggingface.co/AtomicChat/Qwen4-35B-A3B-Uncensored-GGUF",
    "task": "image-text-to-text",
-   "downloads": 18919426,
-   "likes": 4990,
-   "trending": 277.9,
+   "downloads": 19472717,
+   "likes": 5040,
+   "trending": 249.2,
    "tags": [
     "gguf",
     "safetensors",
@@ -425,9 +461,9 @@
    "name": "unsloth/Qwen4-35B-A3B-GGUF",
    "url": "https://huggingface.co/unsloth/Qwen4-35B-A3B-GGUF",
    "task": "image-text-to-text",
-   "downloads": 44439967,
-   "likes": 4809,
-   "trending": 272,
+   "downloads": 45416287,
+   "likes": 4861,
+   "trending": 237,
    "tags": [
     "gguf",
     "unsloth",
@@ -436,42 +472,6 @@
     "image-text-to-text"
    ],
    "created": "2026-12-03"
-  },
-  {
-   "source": "huggingface",
-   "kind": "model",
-   "name": "nvidia/NVIDIA-Nemotron-Labs-Dory2.0-4B-GGUF",
-   "url": "https://huggingface.co/nvidia/NVIDIA-Nemotron-Labs-Dory2.0-4B-GGUF",
-   "task": "text-generation",
-   "downloads": 58433,
-   "likes": 323,
-   "trending": 249,
-   "tags": [
-    "llama.cpp",
-    "gguf",
-    "nvidia",
-    "nemotron-labs",
-    "dory"
-   ],
-   "created": "2026-12-22"
-  },
-  {
-   "source": "huggingface",
-   "kind": "model",
-   "name": "mistralai/NemoChonk-Flash-422B-A24B-Preview",
-   "url": "https://huggingface.co/mistralai/NemoChonk-Flash-422B-A24B-Preview",
-   "task": "image-text-to-text",
-   "downloads": 10702,
-   "likes": 990,
-   "trending": 244,
-   "tags": [
-    "vLLM",
-    "conversational",
-    "image-text-to-text",
-    "en",
-    "fr"
-   ],
-   "created": "2026-12-16"
   }
  ],
  "papers": [
@@ -685,6 +685,7 @@
   }
  ],
  "archives": [
+  "2026-12-26",
   "2026-12-25",
   "2026-12-24",
   "2026-12-23",
@@ -693,7 +694,6 @@
   "2026-12-20",
   "2026-12-19",
   "2026-12-18",
-  "2026-12-17",
-  "2026-12-16"
+  "2026-12-17"
  ]
 }
