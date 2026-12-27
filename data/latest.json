@@ -1,10 +1,34 @@
 {
- "date": "2026-12-27",
- "generated_at": "2026-12-26T22:21:30Z",
+ "date": "2026-12-28",
+ "generated_at": "2026-12-27T22:29:58Z",
  "version": "1.0.0",
- "repo_total": 68,
+ "repo_total": 69,
  "repos": {
-  "fresh": [],
+  "fresh": [
+   {
+    "source": "github",
+    "name": "Koimsurai/Arke",
+    "url": "https://github.com/Koimsurai/Arke",
+    "description": "A fast, beautiful file explorer for Windows that never makes you wait. Built with Rust and GPUI.",
+    "language": "Rust",
+    "stars": 28632,
+    "forks": 1136,
+    "issues": 854,
+    "created": "2026-11-08",
+    "pushed": "2026-12-27",
+    "age_days": 50,
+    "topics": [
+     "file-explorer",
+     "file-manager",
+     "gpui",
+     "rust"
+    ],
+    "license": "AGPL-3.0",
+    "velocity": 572.64,
+    "steady": false,
+    "growth": null
+   }
+  ],
   "risers": [
    {
     "source": "github",
@@ -12,12 +36,12 @@
     "url": "https://github.com/stablyai/orca",
     "description": "Orca lets you run a fleet of bots with your own subscription (e.g. Claude Code, Grok, Agy, Codex). Available on desktop, mobile and remote runtime.",
     "language": "TypeScript",
-    "stars": 215169,
-    "forks": 14020,
-    "issues": 14106,
+    "stars": 216945,
+    "forks": 14171,
+    "issues": 14384,
     "created": "2026-03-17",
-    "pushed": "2026-12-26",
-    "age_days": 285,
+    "pushed": "2026-12-27",
+    "age_days": 286,
     "topics": [
      "ade",
      "agent-ide",
@@ -25,9 +49,9 @@
      "automation"
     ],
     "license": "MIT",
-    "velocity": 754.98,
+    "velocity": 758.55,
     "steady": false,
-    "growth": 1892
+    "growth": 1776
    },
    {
     "source": "github",
@@ -35,12 +59,12 @@
     "url": "https://github.com/Ray-lea/Argus",
     "description": "现代 Windows 任务管理器 · A modern task manager for Windows, built with Rust and GPUI Kit.",
     "language": "Rust",
-    "stars": 38610,
-    "forks": 1255,
-    "issues": 238,
+    "stars": 39872,
+    "forks": 1294,
+    "issues": 246,
     "created": "2026-10-12",
-    "pushed": "2026-12-26",
-    "age_days": 76,
+    "pushed": "2026-12-27",
+    "age_days": 77,
     "topics": [
      "gpui",
      "process-manager",
@@ -48,32 +72,9 @@
      "system-monitor"
     ],
     "license": "AGPL-3.0",
-    "velocity": 508.03,
+    "velocity": 517.82,
     "steady": false,
-    "growth": 1332
-   },
-   {
-    "source": "github",
-    "name": "wrong-nebula/sculta",
-    "url": "https://github.com/wrong-nebula/sculta",
-    "description": "A 1.2 MB pure-Rust 3D modeling engine for AI agents, an independent alternative to headless Blender: B-rep modeling, CLI, and MCP server",
-    "language": "Rust",
-    "stars": 39480,
-    "forks": 3049,
-    "issues": 262,
-    "created": "2026-12-02",
-    "pushed": "2026-12-25",
-    "age_days": 25,
-    "topics": [
-     "3d",
-     "3mf",
-     "ai-agents",
-     "cad"
-    ],
-    "license": "GPL-3.0",
-    "velocity": 1579.2,
-    "steady": false,
-    "growth": 1112
+    "growth": 1262
    },
    {
     "source": "github",
@@ -81,12 +82,12 @@
     "url": "https://github.com/BaaRai/ARTEX",
     "description": "ARTEX: AI autonomous penetration testing system. Self-hosted, model-agnostic, evidence-backed findings. Community continuation of Autumn-27/ARTEX, AGPL-3.0.",
     "language": "Go",
-    "stars": 53765,
-    "forks": 19316,
-    "issues": 285,
+    "stars": 54966,
+    "forks": 19685,
+    "issues": 298,
     "created": "2026-10-08",
-    "pushed": "2026-12-26",
-    "age_days": 80,
+    "pushed": "2026-12-27",
+    "age_days": 81,
     "topics": [
      "ai",
      "ai-agents",
@@ -94,9 +95,9 @@
      "autonomous-agents"
     ],
     "license": "AGPL-3.0",
-    "velocity": 672.06,
+    "velocity": 678.59,
     "steady": false,
-    "growth": 1014
+    "growth": 1201
    },
    {
     "source": "github",
@@ -104,12 +105,12 @@
     "url": "https://github.com/morluto/rea",
     "description": "Reverse engineer anything, Reimagine everything. RE anything from app behavior down to native binaries.   Discord:                  https://discord.gg/reatools",
     "language": "TypeScript",
-    "stars": 511681,
-    "forks": 121536,
-    "issues": 991,
+    "stars": 512661,
+    "forks": 121625,
+    "issues": 1059,
     "created": "2026-04-14",
-    "pushed": "2026-12-26",
-    "age_days": 257,
+    "pushed": "2026-12-27",
+    "age_days": 258,
     "topics": [
      "agent-skills",
      "ai",
@@ -117,9 +118,9 @@
      "blood"
     ],
     "license": "MIT",
-    "velocity": 1990.98,
+    "velocity": 1987.06,
     "steady": true,
-    "growth": 897
+    "growth": 980
    },
    {
     "source": "github",
@@ -127,12 +128,12 @@
     "url": "https://github.com/walidboulanouar/freefall",
     "description": "The #1 open-source alternative to OpenAI Skydive. Talk, it clicks. Voice + screen agent for macOS that works with any model.",
     "language": "Python",
-    "stars": 44445,
-    "forks": 7361,
-    "issues": 2488,
+    "stars": 45357,
+    "forks": 7469,
+    "issues": 2557,
     "created": "2026-12-15",
-    "pushed": "2026-12-26",
-    "age_days": 12,
+    "pushed": "2026-12-27",
+    "age_days": 13,
     "topics": [
      "ai-agent",
      "claude",
@@ -140,9 +141,32 @@
      "desktop-agent"
     ],
     "license": "MIT",
-    "velocity": 3703.75,
+    "velocity": 3489.0,
     "steady": false,
-    "growth": 834
+    "growth": 912
+   },
+   {
+    "source": "github",
+    "name": "wrong-nebula/sculta",
+    "url": "https://github.com/wrong-nebula/sculta",
+    "description": "A 1.2 MB pure-Rust 3D modeling engine for AI agents, an independent alternative to headless Blender: B-rep modeling, CLI, and MCP server",
+    "language": "Rust",
+    "stars": 40322,
+    "forks": 3107,
+    "issues": 270,
+    "created": "2026-12-02",
+    "pushed": "2026-12-27",
+    "age_days": 26,
+    "topics": [
+     "3d",
+     "3mf",
+     "ai-agents",
+     "cad"
+    ],
+    "license": "GPL-3.0",
+    "velocity": 1550.85,
+    "steady": false,
+    "growth": 842
    }
   ],
   "steady": [],
@@ -152,12 +176,30 @@
   {
    "source": "huggingface",
    "kind": "model",
+   "name": "zai-org/GLM-5.4",
+   "url": "https://huggingface.co/zai-org/GLM-5.4",
+   "task": "text-generation",
+   "downloads": 14124,
+   "likes": 1052,
+   "trending": 869,
+   "tags": [
+    "transformers",
+    "safetensors",
+    "glm_loop",
+    "text-generation",
+    "conversational"
+   ],
+   "created": "2026-12-01"
+  },
+  {
+   "source": "huggingface",
+   "kind": "model",
    "name": "meta-models/Muse-Glimmer-1.5-30B",
    "url": "https://huggingface.co/meta-models/Muse-Glimmer-1.5-30B",
    "task": "image-text-to-text",
-   "downloads": 74938,
-   "likes": 2020,
-   "trending": 953,
+   "downloads": 83905,
+   "likes": 2155,
+   "trending": 811,
    "tags": [
     "transformers",
     "safetensors",
@@ -173,9 +215,9 @@
    "name": "mistralai/NemoChonk-Nano-95B-A7B-Preview",
    "url": "https://huggingface.co/mistralai/NemoChonk-Nano-95B-A7B-Preview",
    "task": "image-text-to-text",
-   "downloads": 49818,
-   "likes": 2838,
-   "trending": 818,
+   "downloads": 52407,
+   "likes": 2950,
+   "trending": 705,
    "tags": [
     "vLLM",
     "conversational",
@@ -188,30 +230,12 @@
   {
    "source": "huggingface",
    "kind": "model",
-   "name": "zai-org/GLM-5.4",
-   "url": "https://huggingface.co/zai-org/GLM-5.4",
-   "task": "text-generation",
-   "downloads": 11852,
-   "likes": 936,
-   "trending": 803,
-   "tags": [
-    "transformers",
-    "safetensors",
-    "glm_loop",
-    "text-generation",
-    "conversational"
-   ],
-   "created": "2026-12-01"
-  },
-  {
-   "source": "huggingface",
-   "kind": "model",
    "name": "Qwen/Qwen4-35B-A3B",
    "url": "https://huggingface.co/Qwen/Qwen4-35B-A3B",
    "task": "image-text-to-text",
-   "downloads": 552260,
-   "likes": 11818,
-   "trending": 654,
+   "downloads": 567520,
+   "likes": 11956,
+   "trending": 611,
    "tags": [
     "transformers",
     "safetensors",
@@ -227,9 +251,9 @@
    "name": "deepseek-ai/DeepSeek-V4.1-Flash-1214",
    "url": "https://huggingface.co/deepseek-ai/DeepSeek-V4.1-Flash-1214",
    "task": "image-text-to-text",
-   "downloads": 222338,
-   "likes": 5192,
-   "trending": 649,
+   "downloads": 235891,
+   "likes": 5305,
+   "trending": 568,
    "tags": [
     "transformers",
     "safetensors",
@@ -242,30 +266,12 @@
   {
    "source": "huggingface",
    "kind": "model",
-   "name": "nvidia/Nemotron-Labs-Cascade-3-30B-A3B",
-   "url": "https://huggingface.co/nvidia/Nemotron-Labs-Cascade-3-30B-A3B",
-   "task": "text-generation",
-   "downloads": 20602,
-   "likes": 1136,
-   "trending": 611,
-   "tags": [
-    "transformers",
-    "safetensors",
-    "nemotron_h",
-    "text-generation",
-    "nvidia"
-   ],
-   "created": "2026-12-18"
-  },
-  {
-   "source": "huggingface",
-   "kind": "model",
    "name": "FermionResearch/Neutrino-2",
    "url": "https://huggingface.co/FermionResearch/Neutrino-2",
    "task": "text-generation",
-   "downloads": 8989,
-   "likes": 519,
-   "trending": 453,
+   "downloads": 12050,
+   "likes": 618,
+   "trending": 520,
    "tags": [
     "neutrino2",
     "neutrino-2",
@@ -278,38 +284,38 @@
   {
    "source": "huggingface",
    "kind": "model",
-   "name": "unsloth/Muse-Glimmer-1.5-30B-GGUF",
-   "url": "https://huggingface.co/unsloth/Muse-Glimmer-1.5-30B-GGUF",
-   "task": "image-text-to-text",
-   "downloads": 3483991,
-   "likes": 1010,
-   "trending": 447,
+   "name": "nvidia/Nemotron-Labs-Cascade-3-30B-A3B",
+   "url": "https://huggingface.co/nvidia/Nemotron-Labs-Cascade-3-30B-A3B",
+   "task": "text-generation",
+   "downloads": 22136,
+   "likes": 1210,
+   "trending": 518,
    "tags": [
     "transformers",
-    "gguf",
-    "unsloth",
-    "meta",
-    "muse_glimmer"
+    "safetensors",
+    "nemotron_h",
+    "text-generation",
+    "nvidia"
    ],
    "created": "2026-12-18"
   },
   {
    "source": "huggingface",
    "kind": "model",
-   "name": "AtomicChat/Muse-Glimmer-1.5-30B-Uncensored-GGUF",
-   "url": "https://huggingface.co/AtomicChat/Muse-Glimmer-1.5-30B-Uncensored-GGUF",
-   "task": "image-text-to-text",
-   "downloads": 4087239,
-   "likes": 1162,
-   "trending": 409.5,
+   "name": "TelegramMessenger/TinyASR",
+   "url": "https://huggingface.co/TelegramMessenger/TinyASR",
+   "task": "automatic-speech-recognition",
+   "downloads": 0,
+   "likes": 571,
+   "trending": 423,
    "tags": [
-    "gguf",
-    "imatrix",
-    "gsq",
-    "rco",
-    "mixed-precision"
+    "tinyasr",
+    "safetensors",
+    "asr",
+    "automatic-speech-recognition",
+    "speech-recognition"
    ],
-   "created": "2026-12-18"
+   "created": "2026-12-17"
   },
   {
    "source": "huggingface",
@@ -317,9 +323,9 @@
    "name": "ISTA-DASLab/Muse-Glimmer-1.5-30B-GSQ-RCO-GGUF",
    "url": "https://huggingface.co/ISTA-DASLab/Muse-Glimmer-1.5-30B-GSQ-RCO-GGUF",
    "task": "image-text-to-text",
-   "downloads": 944453,
-   "likes": 514,
-   "trending": 357,
+   "downloads": 1166392,
+   "likes": 571,
+   "trending": 387,
    "tags": [
     "gguf",
     "gsq",
@@ -332,48 +338,12 @@
   {
    "source": "huggingface",
    "kind": "model",
-   "name": "Lightricks/LTX-2.5",
-   "url": "https://huggingface.co/Lightricks/LTX-2.5",
-   "task": "image-to-video",
-   "downloads": 3760844,
-   "likes": 17406,
-   "trending": 353,
-   "tags": [
-    "diffusion-single-file",
-    "image-to-video",
-    "text-to-video",
-    "video-to-video",
-    "image-text-to-video"
-   ],
-   "created": "2026-07-23"
-  },
-  {
-   "source": "huggingface",
-   "kind": "model",
-   "name": "tencent/Hy4.1-flash",
-   "url": "https://huggingface.co/tencent/Hy4.1-flash",
-   "task": "image-text-to-text",
-   "downloads": 4769,
-   "likes": 400,
-   "trending": 350,
-   "tags": [
-    "transformers",
-    "safetensors",
-    "hy_v4_flash",
-    "text-generation",
-    "hunyuan"
-   ],
-   "created": "2026-12-22"
-  },
-  {
-   "source": "huggingface",
-   "kind": "model",
    "name": "inclusionAI/Ling-3.3-flash",
    "url": "https://huggingface.co/inclusionAI/Ling-3.3-flash",
    "task": "image-text-to-text",
-   "downloads": 1283,
-   "likes": 344,
-   "trending": 326,
+   "downloads": 2934,
+   "likes": 433,
+   "trending": 380,
    "tags": [
     "safetensors",
     "bailing_moe_v3_vl",
@@ -386,38 +356,74 @@
   {
    "source": "huggingface",
    "kind": "model",
-   "name": "apple/FLiTo",
-   "url": "https://huggingface.co/apple/FLiTo",
-   "task": "image-to-3d",
-   "downloads": 97569,
-   "likes": 1050,
-   "trending": 316,
+   "name": "tencent/Hy4.1-flash",
+   "url": "https://huggingface.co/tencent/Hy4.1-flash",
+   "task": "image-text-to-text",
+   "downloads": 6320,
+   "likes": 450,
+   "trending": 371,
    "tags": [
-    "ml-flito",
-    "3d",
-    "gaussian-splatting",
-    "image-to-3d",
-    "mlx"
+    "transformers",
+    "safetensors",
+    "hy_v4_flash",
+    "text-generation",
+    "hunyuan"
    ],
-   "created": "2026-12-14"
+   "created": "2026-12-22"
   },
   {
    "source": "huggingface",
    "kind": "model",
-   "name": "LoyalAI/loyal-6gb",
-   "url": "https://huggingface.co/LoyalAI/loyal-6gb",
-   "task": "text-generation",
-   "downloads": 501616,
-   "likes": 1068,
-   "trending": 301,
+   "name": "unsloth/Muse-Glimmer-1.5-30B-GGUF",
+   "url": "https://huggingface.co/unsloth/Muse-Glimmer-1.5-30B-GGUF",
+   "task": "image-text-to-text",
+   "downloads": 3765139,
+   "likes": 1064,
+   "trending": 354,
+   "tags": [
+    "transformers",
+    "gguf",
+    "unsloth",
+    "meta",
+    "muse_glimmer"
+   ],
+   "created": "2026-12-18"
+  },
+  {
+   "source": "huggingface",
+   "kind": "model",
+   "name": "Lightricks/LTX-2.5",
+   "url": "https://huggingface.co/Lightricks/LTX-2.5",
+   "task": "image-to-video",
+   "downloads": 3776294,
+   "likes": 17592,
+   "trending": 348,
+   "tags": [
+    "diffusion-single-file",
+    "image-to-video",
+    "text-to-video",
+    "video-to-video",
+    "image-text-to-video"
+   ],
+   "created": "2026-07-23"
+  },
+  {
+   "source": "huggingface",
+   "kind": "model",
+   "name": "AtomicChat/Muse-Glimmer-1.5-30B-Uncensored-GGUF",
+   "url": "https://huggingface.co/AtomicChat/Muse-Glimmer-1.5-30B-Uncensored-GGUF",
+   "task": "image-text-to-text",
+   "downloads": 4688284,
+   "likes": 1236,
+   "trending": 323.4,
    "tags": [
     "gguf",
-    "loyal",
-    "ternary",
-    "conversational",
-    "tool-use"
+    "imatrix",
+    "gsq",
+    "rco",
+    "mixed-precision"
    ],
-   "created": "2026-12-16"
+   "created": "2026-12-18"
   },
   {
    "source": "huggingface",
@@ -425,9 +431,9 @@
    "name": "nvidia/NVIDIA-Nemotron-Labs-Dory2.0-4B-GGUF",
    "url": "https://huggingface.co/nvidia/NVIDIA-Nemotron-Labs-Dory2.0-4B-GGUF",
    "task": "text-generation",
-   "downloads": 83656,
-   "likes": 380,
-   "trending": 291,
+   "downloads": 122439,
+   "likes": 448,
+   "trending": 315,
    "tags": [
     "llama.cpp",
     "gguf",
@@ -440,38 +446,56 @@
   {
    "source": "huggingface",
    "kind": "model",
-   "name": "AtomicChat/Qwen4-35B-A3B-Uncensored-GGUF",
-   "url": "https://huggingface.co/AtomicChat/Qwen4-35B-A3B-Uncensored-GGUF",
-   "task": "image-text-to-text",
-   "downloads": 19472717,
-   "likes": 5040,
-   "trending": 249.2,
+   "name": "LoyalAI/loyal-6gb",
+   "url": "https://huggingface.co/LoyalAI/loyal-6gb",
+   "task": "text-generation",
+   "downloads": 535811,
+   "likes": 1130,
+   "trending": 290,
    "tags": [
     "gguf",
-    "safetensors",
-    "llama.cpp",
-    "qwen4",
-    "uncensored"
+    "loyal",
+    "ternary",
+    "conversational",
+    "tool-use"
    ],
-   "created": "2026-12-04"
+   "created": "2026-12-16"
   },
   {
    "source": "huggingface",
    "kind": "model",
-   "name": "unsloth/Qwen4-35B-A3B-GGUF",
-   "url": "https://huggingface.co/unsloth/Qwen4-35B-A3B-GGUF",
-   "task": "image-text-to-text",
-   "downloads": 45416287,
-   "likes": 4861,
-   "trending": 237,
+   "name": "apple/FLiTo",
+   "url": "https://huggingface.co/apple/FLiTo",
+   "task": "image-to-3d",
+   "downloads": 102513,
+   "likes": 1094,
+   "trending": 276,
+   "tags": [
+    "ml-flito",
+    "3d",
+    "gaussian-splatting",
+    "image-to-3d",
+    "mlx"
+   ],
+   "created": "2026-12-14"
+  },
+  {
+   "source": "huggingface",
+   "kind": "model",
+   "name": "neuphonic/neutts-mini-1",
+   "url": "https://huggingface.co/neuphonic/neutts-mini-1",
+   "task": "text-to-speech",
+   "downloads": 9539,
+   "likes": 427,
+   "trending": 276,
    "tags": [
     "gguf",
-    "unsloth",
-    "qwen",
-    "qwen4_moe",
-    "image-text-to-text"
+    "speech",
+    "multilingual",
+    "voice-cloning",
+    "on-device"
    ],
-   "created": "2026-12-03"
+   "created": "2026-12-15"
   }
  ],
  "papers": [
@@ -668,7 +692,7 @@
   {
    "name": "GitHub",
    "status": "ok",
-   "items": 68,
+   "items": 69,
    "detail": "REST search API, 4 queries"
   },
   {
@@ -685,6 +709,7 @@
   }
  ],
  "archives": [
+  "2026-12-27",
   "2026-12-26",
   "2026-12-25",
   "2026-12-24",
@@ -693,7 +718,6 @@
   "2026-12-21",
   "2026-12-20",
   "2026-12-19",
-  "2026-12-18",
-  "2026-12-17"
+  "2026-12-18"
  ]
 }
