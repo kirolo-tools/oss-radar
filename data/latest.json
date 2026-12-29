@@ -1,6 +1,6 @@
 {
- "date": "2026-12-29",
- "generated_at": "2026-12-28T22:25:38Z",
+ "date": "2026-12-30",
+ "generated_at": "2026-12-29T22:27:32Z",
  "version": "1.0.0",
  "repo_total": 69,
  "repos": {
@@ -12,12 +12,12 @@
     "url": "https://github.com/stablyai/orca",
     "description": "Orca lets you run a fleet of bots with your own subscription (e.g. Claude Code, Grok, Agy, Codex). Available on desktop, mobile and remote runtime.",
     "language": "TypeScript",
-    "stars": 219853,
-    "forks": 14331,
-    "issues": 14897,
+    "stars": 222851,
+    "forks": 14559,
+    "issues": 15556,
     "created": "2026-03-17",
-    "pushed": "2026-12-28",
-    "age_days": 287,
+    "pushed": "2026-12-29",
+    "age_days": 288,
     "topics": [
      "ade",
      "agent-ide",
@@ -25,9 +25,9 @@
      "automation"
     ],
     "license": "MIT",
-    "velocity": 766.04,
+    "velocity": 773.79,
     "steady": false,
-    "growth": 2908
+    "growth": 2998
    },
    {
     "source": "github",
@@ -35,12 +35,12 @@
     "url": "https://github.com/Ray-lea/Argus",
     "description": "现代 Windows 任务管理器 · A modern task manager for Windows, built with Rust and GPUI Kit.",
     "language": "Rust",
-    "stars": 41701,
-    "forks": 1349,
-    "issues": 261,
+    "stars": 43548,
+    "forks": 1393,
+    "issues": 252,
     "created": "2026-10-12",
-    "pushed": "2026-12-28",
-    "age_days": 78,
+    "pushed": "2026-12-29",
+    "age_days": 79,
     "topics": [
      "gpui",
      "process-manager",
@@ -48,9 +48,9 @@
      "system-monitor"
     ],
     "license": "AGPL-3.0",
-    "velocity": 534.63,
+    "velocity": 551.24,
     "steady": false,
-    "growth": 1829
+    "growth": 1847
    },
    {
     "source": "github",
@@ -58,12 +58,12 @@
     "url": "https://github.com/BaaRai/ARTEX",
     "description": "ARTEX: AI autonomous penetration testing system. Self-hosted, model-agnostic, evidence-backed findings. Community continuation of Autumn-27/ARTEX, AGPL-3.0.",
     "language": "Go",
-    "stars": 56329,
-    "forks": 20150,
-    "issues": 271,
+    "stars": 58133,
+    "forks": 20849,
+    "issues": 291,
     "created": "2026-10-08",
-    "pushed": "2026-12-28",
-    "age_days": 82,
+    "pushed": "2026-12-29",
+    "age_days": 83,
     "topics": [
      "ai",
      "ai-agents",
@@ -71,9 +71,9 @@
      "autonomous-agents"
     ],
     "license": "AGPL-3.0",
-    "velocity": 686.94,
+    "velocity": 700.4,
     "steady": false,
-    "growth": 1363
+    "growth": 1804
    },
    {
     "source": "github",
@@ -81,12 +81,12 @@
     "url": "https://github.com/morluto/rea",
     "description": "Reverse engineer anything, Reimagine everything. RE anything from app behavior down to native binaries.   Discord:                  https://discord.gg/reatools",
     "language": "TypeScript",
-    "stars": 514015,
-    "forks": 121815,
-    "issues": 1089,
+    "stars": 515543,
+    "forks": 122014,
+    "issues": 1102,
     "created": "2026-04-14",
-    "pushed": "2026-12-28",
-    "age_days": 259,
+    "pushed": "2026-12-29",
+    "age_days": 260,
     "topics": [
      "agent-skills",
      "ai",
@@ -94,9 +94,9 @@
      "blood"
     ],
     "license": "MIT",
-    "velocity": 1984.61,
+    "velocity": 1982.86,
     "steady": true,
-    "growth": 1354
+    "growth": 1528
    },
    {
     "source": "github",
@@ -104,12 +104,12 @@
     "url": "https://github.com/Koimsurai/Arke",
     "description": "A fast, beautiful file explorer for Windows that never makes you wait. Built with Rust and GPUI.",
     "language": "Rust",
-    "stars": 29862,
-    "forks": 1174,
-    "issues": 875,
+    "stars": 31208,
+    "forks": 1207,
+    "issues": 962,
     "created": "2026-11-08",
-    "pushed": "2026-12-28",
-    "age_days": 51,
+    "pushed": "2026-12-29",
+    "age_days": 52,
     "topics": [
      "file-explorer",
      "file-manager",
@@ -117,32 +117,27 @@
      "rust"
     ],
     "license": "AGPL-3.0",
-    "velocity": 585.53,
+    "velocity": 600.15,
     "steady": false,
-    "growth": 1230
+    "growth": 1346
    },
    {
     "source": "github",
-    "name": "walidboulanouar/freefall",
-    "url": "https://github.com/walidboulanouar/freefall",
-    "description": "The #1 open-source alternative to OpenAI Skydive. Talk, it clicks. Voice + screen agent for macOS that works with any model.",
-    "language": "Python",
-    "stars": 46244,
-    "forks": 7565,
-    "issues": 2574,
-    "created": "2026-12-15",
+    "name": "mattpocock/skills",
+    "url": "https://github.com/mattpocock/skills",
+    "description": "Skills for Real Engineers. Straight from my .agents directory.",
+    "language": "Shell",
+    "stars": 360679,
+    "forks": 30523,
+    "issues": 228,
+    "created": "2026-02-03",
     "pushed": "2026-12-28",
-    "age_days": 14,
-    "topics": [
-     "ai-agent",
-     "claude",
-     "computer-use",
-     "desktop-agent"
-    ],
+    "age_days": 330,
+    "topics": [],
     "license": "MIT",
-    "velocity": 3303.14,
-    "steady": false,
-    "growth": 887
+    "velocity": 1092.97,
+    "steady": true,
+    "growth": 1307
    }
   ],
   "steady": [],
@@ -152,30 +147,12 @@
   {
    "source": "huggingface",
    "kind": "model",
-   "name": "zai-org/GLM-5.4",
-   "url": "https://huggingface.co/zai-org/GLM-5.4",
-   "task": "text-generation",
-   "downloads": 16497,
-   "likes": 1184,
-   "trending": 947,
-   "tags": [
-    "transformers",
-    "safetensors",
-    "glm_loop",
-    "text-generation",
-    "conversational"
-   ],
-   "created": "2026-12-01"
-  },
-  {
-   "source": "huggingface",
-   "kind": "model",
    "name": "TelegramMessenger/TinyASR",
    "url": "https://huggingface.co/TelegramMessenger/TinyASR",
    "task": "automatic-speech-recognition",
    "downloads": 0,
-   "likes": 1076,
-   "trending": 842,
+   "likes": 1849,
+   "trending": 1496,
    "tags": [
     "tinyasr",
     "safetensors",
@@ -188,56 +165,20 @@
   {
    "source": "huggingface",
    "kind": "model",
-   "name": "meta-models/Muse-Glimmer-1.5-30B",
-   "url": "https://huggingface.co/meta-models/Muse-Glimmer-1.5-30B",
-   "task": "image-text-to-text",
-   "downloads": 90848,
-   "likes": 2275,
-   "trending": 683,
+   "name": "zai-org/GLM-5.4",
+   "url": "https://huggingface.co/zai-org/GLM-5.4",
+   "task": "text-generation",
+   "downloads": 19682,
+   "likes": 1309,
+   "trending": 1009,
    "tags": [
     "transformers",
     "safetensors",
-    "muse_glimmer",
-    "image-text-to-text",
+    "glm_loop",
+    "text-generation",
     "conversational"
    ],
-   "created": "2026-12-10"
-  },
-  {
-   "source": "huggingface",
-   "kind": "model",
-   "name": "mistralai/NemoChonk-Nano-95B-A7B-Preview",
-   "url": "https://huggingface.co/mistralai/NemoChonk-Nano-95B-A7B-Preview",
-   "task": "image-text-to-text",
-   "downloads": 55069,
-   "likes": 3050,
-   "trending": 597,
-   "tags": [
-    "vLLM",
-    "conversational",
-    "image-text-to-text",
-    "en",
-    "fr"
-   ],
-   "created": "2026-12-16"
-  },
-  {
-   "source": "huggingface",
-   "kind": "model",
-   "name": "Qwen/Qwen4-35B-A3B",
-   "url": "https://huggingface.co/Qwen/Qwen4-35B-A3B",
-   "task": "image-text-to-text",
-   "downloads": 582664,
-   "likes": 12126,
-   "trending": 590,
-   "tags": [
-    "transformers",
-    "safetensors",
-    "qwen4_moe",
-    "image-text-to-text",
-    "eval-results"
-   ],
-   "created": "2026-12-03"
+   "created": "2026-12-01"
   },
   {
    "source": "huggingface",
@@ -245,9 +186,9 @@
    "name": "FermionResearch/Neutrino-2",
    "url": "https://huggingface.co/FermionResearch/Neutrino-2",
    "task": "text-generation",
-   "downloads": 14797,
-   "likes": 693,
-   "trending": 570,
+   "downloads": 17366,
+   "likes": 1001,
+   "trending": 637,
    "tags": [
     "neutrino2",
     "neutrino-2",
@@ -260,92 +201,56 @@
   {
    "source": "huggingface",
    "kind": "model",
-   "name": "deepseek-ai/DeepSeek-V4.1-Flash-1214",
-   "url": "https://huggingface.co/deepseek-ai/DeepSeek-V4.1-Flash-1214",
+   "name": "meta-models/Muse-Glimmer-1.5-30B",
+   "url": "https://huggingface.co/meta-models/Muse-Glimmer-1.5-30B",
    "task": "image-text-to-text",
-   "downloads": 246100,
-   "likes": 5416,
-   "trending": 472,
+   "downloads": 99263,
+   "likes": 2384,
+   "trending": 605,
    "tags": [
     "transformers",
     "safetensors",
-    "deepseek_v41",
-    "text-generation",
-    "image-text-to-text"
-   ],
-   "created": "2026-12-12"
-  },
-  {
-   "source": "huggingface",
-   "kind": "model",
-   "name": "ISTA-DASLab/Muse-Glimmer-1.5-30B-GSQ-RCO-GGUF",
-   "url": "https://huggingface.co/ISTA-DASLab/Muse-Glimmer-1.5-30B-GSQ-RCO-GGUF",
-   "task": "image-text-to-text",
-   "downloads": 1419588,
-   "likes": 625,
-   "trending": 403,
-   "tags": [
-    "gguf",
-    "gsq",
-    "rco",
-    "quantization",
-    "mixed-precision"
-   ],
-   "created": "2026-12-21"
-  },
-  {
-   "source": "huggingface",
-   "kind": "model",
-   "name": "tencent/Hy4.1-flash",
-   "url": "https://huggingface.co/tencent/Hy4.1-flash",
-   "task": "image-text-to-text",
-   "downloads": 7959,
-   "likes": 517,
-   "trending": 396,
-   "tags": [
-    "transformers",
-    "safetensors",
-    "hy_v4_flash",
-    "text-generation",
-    "hunyuan"
-   ],
-   "created": "2026-12-22"
-  },
-  {
-   "source": "huggingface",
-   "kind": "model",
-   "name": "inclusionAI/Ling-3.3-flash",
-   "url": "https://huggingface.co/inclusionAI/Ling-3.3-flash",
-   "task": "image-text-to-text",
-   "downloads": 4141,
-   "likes": 499,
-   "trending": 391,
-   "tags": [
-    "safetensors",
-    "bailing_moe_v3_vl",
+    "muse_glimmer",
     "image-text-to-text",
-    "conversational",
-    "custom_code"
+    "conversational"
    ],
-   "created": "2026-12-24"
+   "created": "2026-12-10"
   },
   {
    "source": "huggingface",
    "kind": "model",
-   "name": "Lightricks/LTX-2.5",
-   "url": "https://huggingface.co/Lightricks/LTX-2.5",
-   "task": "image-to-video",
-   "downloads": 3805272,
-   "likes": 17766,
-   "trending": 349,
+   "name": "Qwen/Qwen4-35B-A3B",
+   "url": "https://huggingface.co/Qwen/Qwen4-35B-A3B",
+   "task": "image-text-to-text",
+   "downloads": 600651,
+   "likes": 12281,
+   "trending": 565,
    "tags": [
-    "diffusion-single-file",
-    "image-to-video",
-    "text-to-video",
-    "video-to-video",
-    "image-text-to-video"
+    "transformers",
+    "safetensors",
+    "qwen4_moe",
+    "image-text-to-text",
+    "eval-results"
    ],
-   "created": "2026-07-23"
+   "created": "2026-12-03"
+  },
+  {
+   "source": "huggingface",
+   "kind": "model",
+   "name": "mistralai/NemoChonk-Nano-95B-A7B-Preview",
+   "url": "https://huggingface.co/mistralai/NemoChonk-Nano-95B-A7B-Preview",
+   "task": "image-text-to-text",
+   "downloads": 57587,
+   "likes": 3158,
+   "trending": 509,
+   "tags": [
+    "vLLM",
+    "conversational",
+    "image-text-to-text",
+    "en",
+    "fr"
+   ],
+   "created": "2026-12-16"
   },
   {
    "source": "huggingface",
@@ -353,9 +258,9 @@
    "name": "neuphonic/neutts-mini-1",
    "url": "https://huggingface.co/neuphonic/neutts-mini-1",
    "task": "text-to-speech",
-   "downloads": 11747,
-   "likes": 537,
-   "trending": 341,
+   "downloads": 14764,
+   "likes": 735,
+   "trending": 438,
    "tags": [
     "gguf",
     "speech",
@@ -368,12 +273,102 @@
   {
    "source": "huggingface",
    "kind": "model",
+   "name": "deepseek-ai/DeepSeek-V4.1-Flash-1214",
+   "url": "https://huggingface.co/deepseek-ai/DeepSeek-V4.1-Flash-1214",
+   "task": "image-text-to-text",
+   "downloads": 256332,
+   "likes": 5547,
+   "trending": 436,
+   "tags": [
+    "transformers",
+    "safetensors",
+    "deepseek_v41",
+    "text-generation",
+    "image-text-to-text"
+   ],
+   "created": "2026-12-12"
+  },
+  {
+   "source": "huggingface",
+   "kind": "model",
+   "name": "inclusionAI/Ling-3.3-flash",
+   "url": "https://huggingface.co/inclusionAI/Ling-3.3-flash",
+   "task": "image-text-to-text",
+   "downloads": 5308,
+   "likes": 577,
+   "trending": 419,
+   "tags": [
+    "safetensors",
+    "bailing_moe_v3_vl",
+    "image-text-to-text",
+    "conversational",
+    "custom_code"
+   ],
+   "created": "2026-12-24"
+  },
+  {
+   "source": "huggingface",
+   "kind": "model",
+   "name": "tencent/Hy4.1-flash",
+   "url": "https://huggingface.co/tencent/Hy4.1-flash",
+   "task": "image-text-to-text",
+   "downloads": 9351,
+   "likes": 666,
+   "trending": 418,
+   "tags": [
+    "transformers",
+    "safetensors",
+    "hy_v4_flash",
+    "text-generation",
+    "hunyuan"
+   ],
+   "created": "2026-12-22"
+  },
+  {
+   "source": "huggingface",
+   "kind": "model",
+   "name": "sand-ai/MAGI-2",
+   "url": "https://huggingface.co/sand-ai/MAGI-2",
+   "task": "text-to-video",
+   "downloads": 80,
+   "likes": 480,
+   "trending": 406,
+   "tags": [
+    "magi-2",
+    "safetensors",
+    "video-generation",
+    "audio-generation",
+    "text-to-video"
+   ],
+   "created": "2026-12-20"
+  },
+  {
+   "source": "huggingface",
+   "kind": "model",
+   "name": "Lightricks/LTX-2.5",
+   "url": "https://huggingface.co/Lightricks/LTX-2.5",
+   "task": "image-to-video",
+   "downloads": 3873117,
+   "likes": 17978,
+   "trending": 379,
+   "tags": [
+    "diffusion-single-file",
+    "image-to-video",
+    "text-to-video",
+    "video-to-video",
+    "image-text-to-video"
+   ],
+   "created": "2026-07-23"
+  },
+  {
+   "source": "huggingface",
+   "kind": "model",
    "name": "nvidia/NVIDIA-Nemotron-Labs-Dory2.0-4B-GGUF",
    "url": "https://huggingface.co/nvidia/NVIDIA-Nemotron-Labs-Dory2.0-4B-GGUF",
    "task": "text-generation",
-   "downloads": 148800,
-   "likes": 514,
-   "trending": 340,
+   "downloads": 173946,
+   "likes": 602,
+   "trending": 355,
    "tags": [
     "llama.cpp",
     "gguf",
@@ -386,66 +381,12 @@
   {
    "source": "huggingface",
    "kind": "model",
-   "name": "nvidia/Nemotron-Labs-Cascade-3-30B-A3B",
-   "url": "https://huggingface.co/nvidia/Nemotron-Labs-Cascade-3-30B-A3B",
-   "task": "text-generation",
-   "downloads": 23742,
-   "likes": 1268,
-   "trending": 302,
-   "tags": [
-    "transformers",
-    "safetensors",
-    "nemotron_h",
-    "text-generation",
-    "nvidia"
-   ],
-   "created": "2026-12-18"
-  },
-  {
-   "source": "huggingface",
-   "kind": "model",
-   "name": "AtomicChat/Muse-Glimmer-1.5-30B-Uncensored-GGUF",
-   "url": "https://huggingface.co/AtomicChat/Muse-Glimmer-1.5-30B-Uncensored-GGUF",
-   "task": "image-text-to-text",
-   "downloads": 4997045,
-   "likes": 1302,
-   "trending": 261.1,
-   "tags": [
-    "gguf",
-    "imatrix",
-    "gsq",
-    "rco",
-    "mixed-precision"
-   ],
-   "created": "2026-12-18"
-  },
-  {
-   "source": "huggingface",
-   "kind": "model",
-   "name": "unsloth/Muse-Glimmer-1.5-30B-GGUF",
-   "url": "https://huggingface.co/unsloth/Muse-Glimmer-1.5-30B-GGUF",
-   "task": "image-text-to-text",
-   "downloads": 4040423,
-   "likes": 1124,
-   "trending": 260,
-   "tags": [
-    "transformers",
-    "gguf",
-    "unsloth",
-    "meta",
-    "muse_glimmer"
-   ],
-   "created": "2026-12-18"
-  },
-  {
-   "source": "huggingface",
-   "kind": "model",
    "name": "unsloth/Qwen4-35B-A3B-GGUF",
    "url": "https://huggingface.co/unsloth/Qwen4-35B-A3B-GGUF",
    "task": "image-text-to-text",
-   "downloads": 47589146,
-   "likes": 5044,
-   "trending": 258,
+   "downloads": 48935010,
+   "likes": 5202,
+   "trending": 330,
    "tags": [
     "gguf",
     "unsloth",
@@ -458,66 +399,118 @@
   {
    "source": "huggingface",
    "kind": "model",
-   "name": "LoyalAI/loyal-6gb",
-   "url": "https://huggingface.co/LoyalAI/loyal-6gb",
-   "task": "text-generation",
-   "downloads": 568514,
-   "likes": 1178,
-   "trending": 249,
+   "name": "ISTA-DASLab/NemoChonk-Nano-95B-A7B-Preview-GSQ-RCO-GGUF",
+   "url": "https://huggingface.co/ISTA-DASLab/NemoChonk-Nano-95B-A7B-Preview-GSQ-RCO-GGUF",
+   "task": "image-text-to-text",
+   "downloads": 882826,
+   "likes": 416,
+   "trending": 266,
    "tags": [
     "gguf",
-    "loyal",
-    "ternary",
-    "conversational",
-    "tool-use"
+    "gsq",
+    "rco",
+    "quantization",
+    "mixed-precision"
    ],
-   "created": "2026-12-16"
+   "created": "2026-12-24"
+  },
+  {
+   "source": "huggingface",
+   "kind": "model",
+   "name": "ISTA-DASLab/Muse-Glimmer-1.5-30B-GSQ-RCO-GGUF",
+   "url": "https://huggingface.co/ISTA-DASLab/Muse-Glimmer-1.5-30B-GSQ-RCO-GGUF",
+   "task": "image-text-to-text",
+   "downloads": 1600651,
+   "likes": 686,
+   "trending": 242,
+   "tags": [
+    "gguf",
+    "gsq",
+    "rco",
+    "quantization",
+    "mixed-precision"
+   ],
+   "created": "2026-12-21"
+  },
+  {
+   "source": "huggingface",
+   "kind": "model",
+   "name": "AtomicChat/Muse-Glimmer-1.5-30B-Uncensored-GGUF",
+   "url": "https://huggingface.co/AtomicChat/Muse-Glimmer-1.5-30B-Uncensored-GGUF",
+   "task": "image-text-to-text",
+   "downloads": 5233017,
+   "likes": 1375,
+   "trending": 233.8,
+   "tags": [
+    "gguf",
+    "imatrix",
+    "gsq",
+    "rco",
+    "mixed-precision"
+   ],
+   "created": "2026-12-18"
+  },
+  {
+   "source": "huggingface",
+   "kind": "model",
+   "name": "nvidia/Nemotron-Labs-Cascade-3-30B-A3B",
+   "url": "https://huggingface.co/nvidia/Nemotron-Labs-Cascade-3-30B-A3B",
+   "task": "text-generation",
+   "downloads": 25566,
+   "likes": 1321,
+   "trending": 232,
+   "tags": [
+    "transformers",
+    "safetensors",
+    "nemotron_h",
+    "text-generation",
+    "nvidia"
+   ],
+   "created": "2026-12-18"
   }
  ],
  "papers": [
   {
    "source": "arxiv",
-   "title": "WorldShop: Training-Free Scene Editing for Interactive World Models",
-   "url": "http://arxiv.org/abs/2612.41455v1",
-   "abstract": "Autoregressive world models turn a single reference image into an explorable environment, generating unseen content chunk by chunk as the user navigates. However, while these models allow users to control how a world is explored, revising content that has already been generated remains challenging. Existing approaches either require specialized training or rely on offline editing pipelines that disrupt interactive ge...",
-   "published": "2026-12-24",
+   "title": "Reelvolve: Recursively Self-Evolving Code-Video Agents",
+   "url": "http://arxiv.org/abs/2612.45391v1",
+   "abstract": "Code-video agents use 3D programs to stage scenes and render proxy videos that guide video foundation models. However, collaboration between code and video models still faces the dual challenges of under-following and over-following. The generated video may deviate from the interaction timing specified in code while faithfully reproducing the proxy video's crude appearance. This makes it difficult to handcraft a gene...",
+   "published": "2026-12-28",
    "authors": [
-    "Kiymet Akdemir",
-    "Yusuf Dalva",
-    "Pinar Yanardag"
+    "Merrick Lei",
+    "Yujia Zhang",
+    "Longbin Ji"
    ],
    "categories": [
-    "cs.CV",
     "cs.AI"
    ]
   },
   {
    "source": "arxiv",
-   "title": "WAM Beats VLA on Most Tasks in a Controlled Comparison",
-   "url": "http://arxiv.org/abs/2612.41454v1",
-   "abstract": "Comparisons between vision-language-action models (VLAs) and world action models (WAMs) usually conflate differences in pretrained backbones, action experts, and training data. We present a controlled comparison built on two pretrained backbones of comparable scale: Qwen3-VL-8B, and Wan2.2-TI2V-5B with its frozen 5.7B UMT5-XXL text encoder. We pair each backbone with an independently trained 638M-parameter flow-match...",
-   "published": "2026-12-24",
+   "title": "LexA: Scaling Language Model Adaptation Beyond GPU Memory",
+   "url": "http://arxiv.org/abs/2612.45385v1",
+   "abstract": "Parameter-efficient fine-tuning (PEFT) enables adaptation of pretrained language models, but scaling trainable capacity typically increases GPU memory costs. We introduce LexA, a CPU-backed lexical adapter that scales post-training capacity through a CPU-resident embedding bank coupled with a compact GPU-resident module. LexA selects informative lexical patterns from the adaptation corpus and integrates their embeddi...",
+   "published": "2026-12-28",
    "authors": [
-    "Ying Wu",
-    "Boxuan Dong",
-    "Heshuai Li"
+    "Woomin Song",
+    "JB Kim",
+    "Daewon Choi"
    ],
    "categories": [
-    "cs.RO",
-    "cs.AI",
-    "cs.CV"
+    "cs.CL",
+    "cs.AI"
    ]
   },
   {
    "source": "arxiv",
-   "title": "RSIBench: Can AI Agents Improve Their Own Harnesses?",
-   "url": "http://arxiv.org/abs/2612.41450v1",
-   "abstract": "Recursive self-improvement (RSI) rests on a simple loop: an AI system improves itself, and each updated version repeats the process. As agent harnesses increasingly shape how language models use context, tools, and feedback, evolving those harnesses offers a plausible near-term way to realize this loop. But can today's agents improve their own harnesses? Do these gains generalize to unseen tasks? Which harness change...",
-   "published": "2026-12-24",
+   "title": "Beyond Benchmark Scores: A Paired Audit of Acceptance and Correctness After Fine-Tuning Small Language Models",
+   "url": "http://arxiv.org/abs/2612.45380v1",
+   "abstract": "Fine-tuning can raise a benchmark score while lowering answer accuracy: on GSM8K, supervised fine-tuning (SFT) of Gemma 2 2B raises joint success, the share of responses that the evaluator both accepts and marks correct, by 9.11 percentage points, yet lowers extracted-answer accuracy by 10.89 points on the same questions. We introduce the Paired Acceptance-Correctness Audit (PACA), which pairs responses before and af...",
+   "published": "2026-12-28",
    "authors": [
-    "Yuxuan Zhang",
-    "Haoxiang Cao",
-    "Weicheng Gu"
+    "Kinga Tshering",
+    "Sumon Das",
+    "Shahriyar Zaman Ridoy"
    ],
    "categories": [
     "cs.CL"
@@ -525,142 +518,143 @@
   },
   {
    "source": "arxiv",
-   "title": "Strongly Language-Centric Causal World Models",
-   "url": "http://arxiv.org/abs/2612.41447v1",
-   "abstract": "World models predict how a scene progresses given actions, instructions, or goals. Much of this progression can be effectively modeled in text, yet today's video world models mostly use language as a shallow prompt or a plan written once per clip. We define language centricity along two dimensions: language granularity, measured by text tokens per frame and text update frequency, and language integration, how closely...",
-   "published": "2026-12-24",
+   "title": "Trading Off Autonomy and Learning with Adaptive LLM Cascades",
+   "url": "http://arxiv.org/abs/2612.45373v1",
+   "abstract": "We present an adaptive system where two models, a large teacher and a small student, form a cascade in an online deployment scenario. As the queries stream in, a router decides whether the teacher model is needed for each query. We continually update the router and distill from the stronger, larger model to the smaller student, whenever the larger model is queried. This creates a non-stationary system, with both the ...",
+   "published": "2026-12-28",
    "authors": [
-    "Shengqu Cai",
-    "Jiuhai Chen",
-    "Zhiyang Xu"
-   ],
-   "categories": [
-    "cs.CV",
-    "cs.AI"
-   ]
-  },
-  {
-   "source": "arxiv",
-   "title": "RUA-R1: Scaling Reinforcement Learning across Heterogeneous Simulators for Robot-Use Agents",
-   "url": "http://arxiv.org/abs/2612.41437v1",
-   "abstract": "Recent advances in robot-use agents (RUAs) show that vision-language models can learn manipulation via online reinforcement learning (RL) without costly teacher demonstrations. Yet scaling tasks within a single simulator still shares one physical model; training across simulators introduces variations in appearance, dynamics, and embodiment that complicate exploration and training, but can improve generalization. We ...",
-   "published": "2026-12-24",
-   "authors": [
-    "Zhexuan Xu",
-    "Yuchen Yan",
-    "Zuojun Li"
-   ],
-   "categories": [
-    "cs.RO",
-    "cs.AI"
-   ]
-  },
-  {
-   "source": "arxiv",
-   "title": "Ramulus: A Multi-Agent System for Sustained Research, from First Idea to Closure",
-   "url": "http://arxiv.org/abs/2612.41435v1",
-   "abstract": "Hard research problems are solved over the long term. A question is posed, partial results accumulate over years, and the line of research ends only when the question is closed. Agents built on large language models can now prove research-level theorems, but one agent covers only a short part of such a line: its judgment degrades over a long session, and its work ends with the session. Here we present Ramulus, a mult...",
-   "published": "2026-12-24",
-   "authors": [
-    "Guanlin Mo",
-    "Kangke Cheng",
-    "Hu Ding"
-   ],
-   "categories": [
-    "cs.AI"
-   ]
-  },
-  {
-   "source": "arxiv",
-   "title": "Looped Weight-Space Programming: LLM-Written Transformers for Long Algorithmic Reasoning",
-   "url": "http://arxiv.org/abs/2612.41432v1",
-   "abstract": "Large language models (LLMs) can explain an algorithm far better than they can execute it themselves in text. Instead, we ask the LLM to write a single step of the algorithm into the weights of a block, and a looped transformer repeats the block as many times as the input needs. We call this looped weight-space programming. On Maze-Hard, a written transformer with 20K weights solves 100% of the test mazes, yet gradie...",
-   "published": "2026-12-24",
-   "authors": [
-    "Abdelrahman Elsayed",
-    "Ahmed Heakl",
-    "Abdelrahman Shaker"
+    "Yilun Hua",
+    "Yoav Artzi"
    ],
    "categories": [
     "cs.LG",
-    "cs.AI",
-    "cs.CL"
+    "cs.AI"
    ]
   },
   {
    "source": "arxiv",
-   "title": "Auditing LLM-as-a-Judge Biases in Decision Models",
-   "url": "http://arxiv.org/abs/2612.41429v1",
-   "abstract": "Recent decision models, or System One models, are LLMs trained to judge, which return each option's probability directly. Systems act when a probability crosses a threshold, so a cue that moves it changes the outcome. Generative LLM judges favor an answer for its position, a majority, an authority, or self-authorship; decision models are trained from such LLMs, their backbones. Do they carry these biases, and how doe...",
-   "published": "2026-12-24",
+   "title": "RISTO and Intraday Context: Factored Order Book Tokenization and Session Memory for Predicting Limit Order Book Mid-Price Direction",
+   "url": "http://arxiv.org/abs/2612.45357v1",
+   "abstract": "We study two aspects of predicting mid-price direction from limit order book (LOB) events: input representation and temporal modeling. We evaluate discrimination, discrimination by confidence, calibration, and inference latency on 94 days of LOBSTER data for AAPL, TSLA, and NVDA. To isolate the representation, we fix an LSTM and a Transformer classifier and vary only the input. We introduce RISTO (Relative Invariant ...",
+   "published": "2026-12-28",
    "authors": [
-    "Wanqiong Deng",
-    "Zixiang Xu",
-    "Yue Zhao"
+    "Jeremias Shadbolt",
+    "Henri Hansen",
+    "Juho Kanniainen"
    ],
    "categories": [
-    "cs.CL"
+    "cs.CE",
+    "cs.AI"
    ]
   },
   {
    "source": "arxiv",
-   "title": "MO-GEPA: Pareto-Aware Multi-Objective Search in Reflective Text Evolution",
-   "url": "http://arxiv.org/abs/2612.41428v1",
-   "abstract": "Large language models are highly sensitive to prompt design, motivating reflective optimization methods that automate prompt refinement. Recent approaches such as GEPA use natural-language reflection to diagnose failures and propose prompt mutations. However, practical optimization often involves competing objectives, such as maximizing task accuracy while minimizing inference cost. We propose Multi-Objective GEPA (M...",
-   "published": "2026-12-24",
+   "title": "DSparse: Long-Context KV Retrieval for Parallel Speculative Decoding",
+   "url": "http://arxiv.org/abs/2612.45354v1",
+   "abstract": "Parallel speculative drafters condition on target hidden states to propose multiple tokens in a single forward pass. As sequences grow longer, caching and attending to the full history of hidden states becomes increasingly expensive. Restricting the drafter to a local window bounds both costs but can exclude earlier passages that recur later in generation. We show that a small subset of target attention heads prefere...",
+   "published": "2026-12-28",
    "authors": [
-    "Shabnam Hassani",
-    "Amin Nikanjam",
-    "Soroosh Shahtalebi"
+    "Jiakun Fan",
+    "Min Xiao",
+    "Jiahao Liu"
    ],
    "categories": [
-    "cs.AI",
+    "cs.CL",
     "cs.LG"
    ]
   },
   {
    "source": "arxiv",
-   "title": "At the Edge of Medical Understanding: Benchmark for Prediction and Insight Generation on Anomalous Cases",
-   "url": "http://arxiv.org/abs/2612.41423v1",
-   "abstract": "Every year, physicians publish thousands of case reports documenting clinical anomalies that extend current understandings of disease, diagnosis, and therapy. These community-curated signals about atypical patients could be used to improve AI systems' ability to detect unusual cases, anticipate severe outcomes, and generate insights. We build EdgeCase-EHR, a knowledge base of case reports reformulated into realistic ...",
-   "published": "2026-12-24",
+   "title": "SWWC-BNF: A Computable Six-Writings Formalism for Chinese Word-Level Morphology, from In-Context Learning to Fine-Tuned Internalization in LLMs",
+   "url": "http://arxiv.org/abs/2612.45349v1",
+   "abstract": "Large language models (LLMs) read Chinese compounds as subword tokens, leaving the relation between characters implicit: jisuan 'to calculate' and suanji 'to scheme' share their characters but not their structure. SWWC-BNF (Six-Writings Word Coding in Backus-Naur Form) makes this structure explicit, writing each compound as a tree of operators; with its character-level counterpart SWPC-BNF, it gives Chinese a recursi...",
+   "published": "2026-12-28",
    "authors": [
-    "Mika Littor",
-    "Aakanksha Naik",
-    "Eric Horvitz"
+    "Li Weigang",
+    "Felipe Ofugi Hara",
+    "Ana Sofia Schweizer Silvestre"
    ],
    "categories": [
     "cs.CL",
-    "cs.AI",
-    "cs.DL"
-   ]
-  },
-  {
-   "source": "arxiv",
-   "title": "Finite Groups have no Nontrivial Periodic Automorphism Towers",
-   "url": "http://arxiv.org/abs/2612.41408v1",
-   "abstract": "We show that, up to isomorphism, the automorphism tower $\\mathrm{Aut}^n(G)$ of a finite group $G$ cannot be periodic unless it is constant. This answers a question of Simon Thomas in the negative. In other words, if the $n$-fold iterated automorphism group $\\mathrm{Aut}^n(G)$ is isomorphic to $G$ for some $n\\ge 1$, then already $\\mathrm{Aut}(G)\\cong G$. The core of the proof is a pair of inequalities for finite $p$-g...",
-   "published": "2026-12-24",
-   "authors": [
-    "Hazel Mak"
-   ],
-   "categories": [
-    "math.GR",
     "cs.AI"
    ]
   },
   {
    "source": "arxiv",
-   "title": "Memory in the Last Place: Stored Records for Coding Agents with a Bounded Net Loss",
-   "url": "http://arxiv.org/abs/2612.41406v1",
-   "abstract": "Large language model (LLM) coding agents retrieve records of earlier issues as memory. An unsuitable record can make an agent fail tasks it would solve alone. For agents with memory, known guarantees hold in expectation or with high probability, not in every run. In this study, a last-place memory rule with a prepaid loss account is developed. The LLM first works without memory. Only when all its attempts fail the te...",
-   "published": "2026-12-24",
+   "title": "CodeWorld-Bench: Evaluating Code-to-Video Pipelines from Scene Construction to Video Synthesis",
+   "url": "http://arxiv.org/abs/2612.45348v1",
+   "abstract": "In code-to-video generation, a coding agent writes a scene program whose rendering guides video synthesis. Providing a reference animation lets us test how well a generator follows a plan, but creating that plan is itself part of the task. To evaluate the full pipeline, we introduce CodeWorld-Bench, which pairs recordings of the intended shots with editable reference programs across six task families. Each program re...",
+   "published": "2026-12-28",
    "authors": [
-    "Mehmet Iscan"
+    "Yunqiao Yang",
+    "Yuhao Liu",
+    "Jiale Yuan"
    ],
    "categories": [
-    "cs.AI",
     "cs.CL"
+   ]
+  },
+  {
+   "source": "arxiv",
+   "title": "Constant Share: Compute-Optimal Recursive Self-Improvement",
+   "url": "http://arxiv.org/abs/2612.45343v1",
+   "abstract": "Self-improving AI systems rewrite their own prompts, code and agents, yet there is no principled answer to when to stop improving and start deployment. Both draw on one total budget of model calls. Across hundreds of logged runs of prompt optimizers, GEPA and HyperAgents, running self-improvement to completion (the full-run baseline) can yield fewer correct answers than the no-improvement baseline. Many loops stop wh...",
+   "published": "2026-12-28",
+   "authors": [
+    "Erfan Darzi",
+    "Aliasghar Pourghani",
+    "Shahab Rahimirad"
+   ],
+   "categories": [
+    "cs.LG",
+    "cs.AI"
+   ]
+  },
+  {
+   "source": "arxiv",
+   "title": "RoPE-Filter: Identifying Long-Range Dependencies for Long-Context Data Selection",
+   "url": "http://arxiv.org/abs/2612.45342v1",
+   "abstract": "Long-context modeling is a core capability of large language models. Continued pretraining on long-context data is a standard approach for extending model context windows. Effective long-context extension requires data with strong long-range dependencies, but simply increasing the length of training sequences does not reliably improve long-context capabilities. In this work, we introduce the Frequency-band Selection ...",
+   "published": "2026-12-28",
+   "authors": [
+    "Suyu Zhang",
+    "Pengtao Ma",
+    "Jinlin Yu"
+   ],
+   "categories": [
+    "cs.CL"
+   ]
+  },
+  {
+   "source": "arxiv",
+   "title": "When a Phonological Deficit Becomes Dyslexia: Grain Size as Cost Minimization Across Orthographies",
+   "url": "http://arxiv.org/abs/2612.45337v1",
+   "abstract": "The same phonological deficit may lead to dyslexia in one writing system but not another. The granularity-and-transparency hypothesis predicts this from the size of written units and how consistently they map to sounds. We formalize this account as a cost readers minimize by choosing a grain size, the unit size used to pronounce every word. A grain's cost adds three parts: uncertainty about pronunciation, a cost per ...",
+   "published": "2026-12-28",
+   "authors": [
+    "Adam Y. Shavit"
+   ],
+   "categories": [
+    "q-bio.NC",
+    "cs.CL",
+    "stat.AP"
+   ]
+  },
+  {
+   "source": "arxiv",
+   "title": "Probabilistic Reasoning Over Visual Evidence for Compositional VQA",
+   "url": "http://arxiv.org/abs/2612.45335v1",
+   "abstract": "Training-free compositional methods answer visual questions by chaining pretrained vision and language models to collect intermediate evidence and compose answers. Methods that execute a program to answer a question make hard decisions on each perception, discarding its uncertainty, while methods that keep perceptions uncertain follow a fixed evidence collection strategy. We introduce PROVE (Probabilistic Reasoning O...",
+   "published": "2026-12-28",
+   "authors": [
+    "Maxwell Nickell",
+    "Zhi Tu",
+    "Jimson Huang"
+   ],
+   "categories": [
+    "cs.CV",
+    "cs.AI",
+    "cs.LG"
    ]
   }
  ],
@@ -685,6 +679,7 @@
   }
  ],
  "archives": [
+  "2026-12-29",
   "2026-12-28",
   "2026-12-27",
   "2026-12-26",
@@ -693,7 +688,6 @@
   "2026-12-23",
   "2026-12-22",
   "2026-12-21",
-  "2026-12-20",
-  "2026-12-19"
+  "2026-12-20"
  ]
 }
