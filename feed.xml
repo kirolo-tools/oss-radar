@@ -4,42 +4,42 @@
 <link>https://kirolo-tools.github.io/oss-radar/</link>
 <description>Rising repositories, trending models and new papers, collected automatically every day.</description>
 <language>en</language>
-<lastBuildDate>2026-12-30T06:00:00Z</lastBuildDate>
+<lastBuildDate>2026-12-31T06:00:00Z</lastBuildDate>
 <item><title>stablyai/orca — Orca lets you run a fleet of bots with your own subscription (e.g. Claude Code, Grok, Agy,</title>
-<link>https://github.com/stablyai/orca</link><guid>https://github.com/stablyai/orca</guid><pubDate>Wed, 30 Dec 2026 06:00:00 +0000</pubDate>
-<description>Up 3.0k stars since the last snapshot. Stars: 222851. Language: TypeScript.</description></item><item><title>Ray-lea/Argus — 现代 Windows 任务管理器 · A modern task manager for Windows, built with Rust and GPUI Kit.</title>
-<link>https://github.com/Ray-lea/Argus</link><guid>https://github.com/Ray-lea/Argus</guid><pubDate>Wed, 30 Dec 2026 06:00:00 +0000</pubDate>
-<description>Up 1.8k stars since the last snapshot. Stars: 43548. Language: Rust.</description></item><item><title>BaaRai/ARTEX — ARTEX: AI autonomous penetration testing system. Self-hosted, model-agnostic, evidence-bac</title>
-<link>https://github.com/BaaRai/ARTEX</link><guid>https://github.com/BaaRai/ARTEX</guid><pubDate>Wed, 30 Dec 2026 06:00:00 +0000</pubDate>
-<description>Up 1.8k stars since the last snapshot. Stars: 58133. Language: Go.</description></item><item><title>morluto/rea — Reverse engineer anything, Reimagine everything. RE anything from app behavior down to nat</title>
-<link>https://github.com/morluto/rea</link><guid>https://github.com/morluto/rea</guid><pubDate>Wed, 30 Dec 2026 06:00:00 +0000</pubDate>
-<description>Up 1.5k stars since the last snapshot. Stars: 515543. Language: TypeScript.</description></item><item><title>Koimsurai/Arke — A fast, beautiful file explorer for Windows that never makes you wait. Built with Rust and</title>
-<link>https://github.com/Koimsurai/Arke</link><guid>https://github.com/Koimsurai/Arke</guid><pubDate>Wed, 30 Dec 2026 06:00:00 +0000</pubDate>
-<description>Up 1.3k stars since the last snapshot. Stars: 31208. Language: Rust.</description></item><item><title>mattpocock/skills — Skills for Real Engineers. Straight from my .agents directory.</title>
-<link>https://github.com/mattpocock/skills</link><guid>https://github.com/mattpocock/skills</guid><pubDate>Wed, 30 Dec 2026 06:00:00 +0000</pubDate>
-<description>Up 1.3k stars since the last snapshot. Stars: 360679. Language: Shell.</description></item><item><title>Trending model: TelegramMessenger/TinyASR</title>
-<link>https://huggingface.co/TelegramMessenger/TinyASR</link><guid>https://huggingface.co/TelegramMessenger/TinyASR</guid><pubDate>Wed, 30 Dec 2026 06:00:00 +0000</pubDate>
-<description>Hugging Face trending model. Likes 1849, downloads 0.</description></item><item><title>Trending model: zai-org/GLM-5.4</title>
-<link>https://huggingface.co/zai-org/GLM-5.4</link><guid>https://huggingface.co/zai-org/GLM-5.4</guid><pubDate>Wed, 30 Dec 2026 06:00:00 +0000</pubDate>
-<description>Hugging Face trending model. Likes 1309, downloads 19682.</description></item><item><title>Trending model: FermionResearch/Neutrino-2</title>
-<link>https://huggingface.co/FermionResearch/Neutrino-2</link><guid>https://huggingface.co/FermionResearch/Neutrino-2</guid><pubDate>Wed, 30 Dec 2026 06:00:00 +0000</pubDate>
-<description>Hugging Face trending model. Likes 1001, downloads 17366.</description></item><item><title>Trending model: meta-models/Muse-Glimmer-1.5-30B</title>
-<link>https://huggingface.co/meta-models/Muse-Glimmer-1.5-30B</link><guid>https://huggingface.co/meta-models/Muse-Glimmer-1.5-30B</guid><pubDate>Wed, 30 Dec 2026 06:00:00 +0000</pubDate>
-<description>Hugging Face trending model. Likes 2384, downloads 99263.</description></item><item><title>Trending model: Qwen/Qwen4-35B-A3B</title>
-<link>https://huggingface.co/Qwen/Qwen4-35B-A3B</link><guid>https://huggingface.co/Qwen/Qwen4-35B-A3B</guid><pubDate>Wed, 30 Dec 2026 06:00:00 +0000</pubDate>
-<description>Hugging Face trending model. Likes 12281, downloads 600651.</description></item><item><title>Trending model: mistralai/NemoChonk-Nano-95B-A7B-Preview</title>
-<link>https://huggingface.co/mistralai/NemoChonk-Nano-95B-A7B-Preview</link><guid>https://huggingface.co/mistralai/NemoChonk-Nano-95B-A7B-Preview</guid><pubDate>Wed, 30 Dec 2026 06:00:00 +0000</pubDate>
-<description>Hugging Face trending model. Likes 3158, downloads 57587.</description></item><item><title>Reelvolve: Recursively Self-Evolving Code-Video Agents</title>
-<link>http://arxiv.org/abs/2612.45391v1</link><guid>http://arxiv.org/abs/2612.45391v1</guid><pubDate>2026-12-28T00:00:00Z</pubDate>
-<description>Code-video agents use 3D programs to stage scenes and render proxy videos that guide video foundation models. However, collaboration between code and video models still faces the dual challenges of under-following and over-following. The generated video may deviate from the interaction timing specif</description></item><item><title>LexA: Scaling Language Model Adaptation Beyond GPU Memory</title>
-<link>http://arxiv.org/abs/2612.45385v1</link><guid>http://arxiv.org/abs/2612.45385v1</guid><pubDate>2026-12-28T00:00:00Z</pubDate>
-<description>Parameter-efficient fine-tuning (PEFT) enables adaptation of pretrained language models, but scaling trainable capacity typically increases GPU memory costs. We introduce LexA, a CPU-backed lexical adapter that scales post-training capacity through a CPU-resident embedding bank coupled with a compac</description></item><item><title>Beyond Benchmark Scores: A Paired Audit of Acceptance and Correctness After Fine-Tuning Small Language Models</title>
-<link>http://arxiv.org/abs/2612.45380v1</link><guid>http://arxiv.org/abs/2612.45380v1</guid><pubDate>2026-12-28T00:00:00Z</pubDate>
-<description>Fine-tuning can raise a benchmark score while lowering answer accuracy: on GSM8K, supervised fine-tuning (SFT) of Gemma 2 2B raises joint success, the share of responses that the evaluator both accepts and marks correct, by 9.11 percentage points, yet lowers extracted-answer accuracy by 10.89 points</description></item><item><title>Trading Off Autonomy and Learning with Adaptive LLM Cascades</title>
-<link>http://arxiv.org/abs/2612.45373v1</link><guid>http://arxiv.org/abs/2612.45373v1</guid><pubDate>2026-12-28T00:00:00Z</pubDate>
-<description>We present an adaptive system where two models, a large teacher and a small student, form a cascade in an online deployment scenario. As the queries stream in, a router decides whether the teacher model is needed for each query. We continually update the router and distill from the stronger, larger </description></item><item><title>RISTO and Intraday Context: Factored Order Book Tokenization and Session Memory for Predicting Limit Order Book Mid-Price Direction</title>
-<link>http://arxiv.org/abs/2612.45357v1</link><guid>http://arxiv.org/abs/2612.45357v1</guid><pubDate>2026-12-28T00:00:00Z</pubDate>
-<description>We study two aspects of predicting mid-price direction from limit order book (LOB) events: input representation and temporal modeling. We evaluate discrimination, discrimination by confidence, calibration, and inference latency on 94 days of LOBSTER data for AAPL, TSLA, and NVDA. To isolate the repr</description></item><item><title>DSparse: Long-Context KV Retrieval for Parallel Speculative Decoding</title>
-<link>http://arxiv.org/abs/2612.45354v1</link><guid>http://arxiv.org/abs/2612.45354v1</guid><pubDate>2026-12-28T00:00:00Z</pubDate>
-<description>Parallel speculative drafters condition on target hidden states to propose multiple tokens in a single forward pass. As sequences grow longer, caching and attending to the full history of hidden states becomes increasingly expensive. Restricting the drafter to a local window bounds both costs but ca</description></item>
+<link>https://github.com/stablyai/orca</link><guid>https://github.com/stablyai/orca</guid><pubDate>Thu, 31 Dec 2026 06:00:00 +0000</pubDate>
+<description>Up 2.9k stars since the last snapshot. Stars: 225770. Language: TypeScript.</description></item><item><title>Ray-lea/Argus — 现代 Windows 任务管理器 · A modern task manager for Windows, built with Rust and GPUI Kit.</title>
+<link>https://github.com/Ray-lea/Argus</link><guid>https://github.com/Ray-lea/Argus</guid><pubDate>Thu, 31 Dec 2026 06:00:00 +0000</pubDate>
+<description>Up 1.7k stars since the last snapshot. Stars: 45273. Language: Rust.</description></item><item><title>mattpocock/skills — Skills for Real Engineers. Straight from my .agents directory.</title>
+<link>https://github.com/mattpocock/skills</link><guid>https://github.com/mattpocock/skills</guid><pubDate>Thu, 31 Dec 2026 06:00:00 +0000</pubDate>
+<description>Up 1.6k stars since the last snapshot. Stars: 362286. Language: Shell.</description></item><item><title>morluto/rea — Reverse engineer anything, Reimagine everything. RE anything from app behavior down to nat</title>
+<link>https://github.com/morluto/rea</link><guid>https://github.com/morluto/rea</guid><pubDate>Thu, 31 Dec 2026 06:00:00 +0000</pubDate>
+<description>Up 1.6k stars since the last snapshot. Stars: 517120. Language: TypeScript.</description></item><item><title>BaaRai/ARTEX — ARTEX: AI autonomous penetration testing system. Self-hosted, model-agnostic, evidence-bac</title>
+<link>https://github.com/BaaRai/ARTEX</link><guid>https://github.com/BaaRai/ARTEX</guid><pubDate>Thu, 31 Dec 2026 06:00:00 +0000</pubDate>
+<description>Up 1.5k stars since the last snapshot. Stars: 59672. Language: Go.</description></item><item><title>Koimsurai/Arke — A fast, beautiful file explorer for Windows that never makes you wait. Built with Rust and</title>
+<link>https://github.com/Koimsurai/Arke</link><guid>https://github.com/Koimsurai/Arke</guid><pubDate>Thu, 31 Dec 2026 06:00:00 +0000</pubDate>
+<description>Up 1.5k stars since the last snapshot. Stars: 32710. Language: Rust.</description></item><item><title>Trending model: TelegramMessenger/TinyASR</title>
+<link>https://huggingface.co/TelegramMessenger/TinyASR</link><guid>https://huggingface.co/TelegramMessenger/TinyASR</guid><pubDate>Thu, 31 Dec 2026 06:00:00 +0000</pubDate>
+<description>Hugging Face trending model. Likes 3001, downloads 0.</description></item><item><title>Trending model: FermionResearch/Neutrino-2</title>
+<link>https://huggingface.co/FermionResearch/Neutrino-2</link><guid>https://huggingface.co/FermionResearch/Neutrino-2</guid><pubDate>Thu, 31 Dec 2026 06:00:00 +0000</pubDate>
+<description>Hugging Face trending model. Likes 1148, downloads 19361.</description></item><item><title>Trending model: zai-org/GLM-5.4</title>
+<link>https://huggingface.co/zai-org/GLM-5.4</link><guid>https://huggingface.co/zai-org/GLM-5.4</guid><pubDate>Thu, 31 Dec 2026 06:00:00 +0000</pubDate>
+<description>Hugging Face trending model. Likes 1412, downloads 23342.</description></item><item><title>Trending model: openbmb/MiniCPM-o-5_5</title>
+<link>https://huggingface.co/openbmb/MiniCPM-o-5_5</link><guid>https://huggingface.co/openbmb/MiniCPM-o-5_5</guid><pubDate>Thu, 31 Dec 2026 06:00:00 +0000</pubDate>
+<description>Hugging Face trending model. Likes 698, downloads 702.</description></item><item><title>Trending model: Qwen/Qwen4-35B-A3B</title>
+<link>https://huggingface.co/Qwen/Qwen4-35B-A3B</link><guid>https://huggingface.co/Qwen/Qwen4-35B-A3B</guid><pubDate>Thu, 31 Dec 2026 06:00:00 +0000</pubDate>
+<description>Hugging Face trending model. Likes 12475, downloads 620206.</description></item><item><title>Trending model: meta-models/Muse-Glimmer-1.5-30B</title>
+<link>https://huggingface.co/meta-models/Muse-Glimmer-1.5-30B</link><guid>https://huggingface.co/meta-models/Muse-Glimmer-1.5-30B</guid><pubDate>Thu, 31 Dec 2026 06:00:00 +0000</pubDate>
+<description>Hugging Face trending model. Likes 2511, downloads 106653.</description></item><item><title>Bridging Perceptual and Analytic Dynamics via Function Alignment</title>
+<link>http://arxiv.org/abs/2612.47187v1</link><guid>http://arxiv.org/abs/2612.47187v1</guid><pubDate>2026-12-29T00:00:00Z</pubDate>
+<description>Human modeling of complex processes often involves multiple representations that capture different aspects of the same underlying reality. Information available in one representation can help us predict how another will evolve. Many approaches exploit this relationship by mapping the representations</description></item><item><title>Selection Regret: Validating Automatic Evaluators for Robot Policies</title>
+<link>http://arxiv.org/abs/2612.47170v1</link><guid>http://arxiv.org/abs/2612.47170v1</guid><pubDate>2026-12-29T00:00:00Z</pubDate>
+<description>Automatic evaluators choose which robot policy to deploy, yet they are validated by rank correlation with real-robot success over three to eight policies. A rank correlation does not say whether the evaluator's top pick is the best policy or what a wrong pick costs. We introduce a decision-level aud</description></item><item><title>WoRV-0: Native Robot Control with Memory and Reasoning from Simulated Demonstrations</title>
+<link>http://arxiv.org/abs/2612.47164v1</link><guid>http://arxiv.org/abs/2612.47164v1</guid><pubDate>2026-12-29T00:00:00Z</pubDate>
+<description>Frontier vision-language models (VLMs) can control robots through their native text interface even on tasks that require memory and reasoning. On RoboMME, zero-shot success reaches 92.1% for GPT-6 Astra but only 2.6-18.5% for the three open-weight robot control VLMs we evaluate. We introduce WoRV-0,</description></item><item><title>Federated Multimodal Learning for Multilabel Thoracic Disease Classification with LLaVA-Med</title>
+<link>http://arxiv.org/abs/2612.47157v1</link><guid>http://arxiv.org/abs/2612.47157v1</guid><pubDate>2026-12-29T00:00:00Z</pubDate>
+<description>Automated multilabel thoracic disease classification has substantial clinical value, yet multimodal data and patient privacy constraints complicate AI deployment. We present a federated multimodal learning framework for classifying 14 thoracic conditions using chest X-rays, free-text radiology repor</description></item><item><title>Trojan Workers in Decentralized LLM Inference</title>
+<link>http://arxiv.org/abs/2612.47153v1</link><guid>http://arxiv.org/abs/2612.47153v1</guid><pubDate>2026-12-29T00:00:00Z</pubDate>
+<description>Decentralized AI worms such as Akvan shard an open-weight large language model (LLM) across compromised edge and IoT devices to generate exploits without a central server or kill switch. Because the weights are public, a defender can join the swarm with a honeypot (Trojan) worker hosting one interio</description></item><item><title>PixelWorld: Physically Consistent Video Generation with Pixel Programming</title>
+<link>http://arxiv.org/abs/2612.47147v1</link><guid>http://arxiv.org/abs/2612.47147v1</guid><pubDate>2026-12-29T00:00:00Z</pubDate>
+<description>Video generators produce visually realistic videos, yet still struggle with physical consistency. To better model physics, recent hybrid approaches decouple 3D simulation from diffusion rendering, but 3D scene construction can distort geometry or materials and downstream diffusion can still alter th</description></item>
 </channel></rss>
