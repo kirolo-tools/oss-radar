@@ -1,10 +1,34 @@
 {
- "date": "2027-01-01",
- "generated_at": "2026-12-31T22:23:44Z",
+ "date": "2027-01-02",
+ "generated_at": "2027-01-01T22:30:16Z",
  "version": "1.0.0",
- "repo_total": 69,
+ "repo_total": 70,
  "repos": {
-  "fresh": [],
+  "fresh": [
+   {
+    "source": "github",
+    "name": "anomalyco/blood",
+    "url": "https://github.com/anomalyco/blood",
+    "description": "A stupidly fast language for building anything.",
+    "language": "C",
+    "stars": 35466,
+    "forks": 1840,
+    "issues": 3789,
+    "created": "2026-12-12",
+    "pushed": "2027-01-01",
+    "age_days": 21,
+    "topics": [
+     "blood",
+     "cli",
+     "compiler",
+     "programming-language"
+    ],
+    "license": "MIT",
+    "velocity": 1688.86,
+    "steady": false,
+    "growth": null
+   }
+  ],
   "risers": [
    {
     "source": "github",
@@ -12,12 +36,12 @@
     "url": "https://github.com/stablyai/orca",
     "description": "Orca lets you run a fleet of bots with your own subscription (e.g. Claude Code, Grok, Agy, Codex). Available on desktop, mobile and remote runtime.",
     "language": "TypeScript",
-    "stars": 228211,
-    "forks": 14931,
-    "issues": 15224,
+    "stars": 229799,
+    "forks": 15050,
+    "issues": 15426,
     "created": "2026-03-17",
-    "pushed": "2026-12-31",
-    "age_days": 290,
+    "pushed": "2027-01-01",
+    "age_days": 291,
     "topics": [
      "ade",
      "agent-ide",
@@ -25,32 +49,9 @@
      "automation"
     ],
     "license": "MIT",
-    "velocity": 786.93,
+    "velocity": 789.69,
     "steady": false,
-    "growth": 2441
-   },
-   {
-    "source": "github",
-    "name": "BaaRai/ARTEX",
-    "url": "https://github.com/BaaRai/ARTEX",
-    "description": "ARTEX: AI autonomous penetration testing system. Self-hosted, model-agnostic, evidence-backed findings. Community continuation of Autumn-27/ARTEX, AGPL-3.0.",
-    "language": "Go",
-    "stars": 60938,
-    "forks": 21989,
-    "issues": 318,
-    "created": "2026-10-08",
-    "pushed": "2026-12-31",
-    "age_days": 85,
-    "topics": [
-     "ai",
-     "ai-agents",
-     "artex",
-     "autonomous-agents"
-    ],
-    "license": "AGPL-3.0",
-    "velocity": 716.92,
-    "steady": false,
-    "growth": 1266
+    "growth": 1588
    },
    {
     "source": "github",
@@ -58,40 +59,17 @@
     "url": "https://github.com/mattpocock/skills",
     "description": "Skills for Real Engineers. Straight from my .agents directory.",
     "language": "Shell",
-    "stars": 363539,
-    "forks": 30736,
-    "issues": 248,
+    "stars": 364716,
+    "forks": 30843,
+    "issues": 241,
     "created": "2026-02-03",
     "pushed": "2026-12-28",
-    "age_days": 332,
+    "age_days": 333,
     "topics": [],
     "license": "MIT",
-    "velocity": 1095.0,
+    "velocity": 1095.24,
     "steady": true,
-    "growth": 1253
-   },
-   {
-    "source": "github",
-    "name": "Ray-lea/Argus",
-    "url": "https://github.com/Ray-lea/Argus",
-    "description": "现代 Windows 任务管理器 · A modern task manager for Windows, built with Rust and GPUI Kit.",
-    "language": "Rust",
-    "stars": 46493,
-    "forks": 1478,
-    "issues": 263,
-    "created": "2026-10-12",
-    "pushed": "2026-12-31",
-    "age_days": 81,
-    "topics": [
-     "gpui",
-     "process-manager",
-     "rust",
-     "system-monitor"
-    ],
-    "license": "AGPL-3.0",
-    "velocity": 573.99,
-    "steady": false,
-    "growth": 1220
+    "growth": 1177
    },
    {
     "source": "github",
@@ -99,12 +77,12 @@
     "url": "https://github.com/morluto/rea",
     "description": "Reverse engineer anything, Reimagine everything. RE anything from app behavior down to native binaries.   Discord:                  https://discord.gg/reatools",
     "language": "TypeScript",
-    "stars": 518310,
-    "forks": 122395,
-    "issues": 1098,
+    "stars": 519377,
+    "forks": 122542,
+    "issues": 1127,
     "created": "2026-04-14",
     "pushed": "2026-12-30",
-    "age_days": 262,
+    "age_days": 263,
     "topics": [
      "agent-skills",
      "ai",
@@ -112,9 +90,55 @@
      "blood"
     ],
     "license": "MIT",
-    "velocity": 1978.28,
+    "velocity": 1974.82,
     "steady": true,
-    "growth": 1190
+    "growth": 1067
+   },
+   {
+    "source": "github",
+    "name": "Ray-lea/Argus",
+    "url": "https://github.com/Ray-lea/Argus",
+    "description": "现代 Windows 任务管理器 · A modern task manager for Windows, built with Rust and GPUI Kit.",
+    "language": "Rust",
+    "stars": 47486,
+    "forks": 1514,
+    "issues": 304,
+    "created": "2026-10-12",
+    "pushed": "2027-01-01",
+    "age_days": 82,
+    "topics": [
+     "gpui",
+     "process-manager",
+     "rust",
+     "system-monitor"
+    ],
+    "license": "AGPL-3.0",
+    "velocity": 579.1,
+    "steady": false,
+    "growth": 993
+   },
+   {
+    "source": "github",
+    "name": "BaaRai/ARTEX",
+    "url": "https://github.com/BaaRai/ARTEX",
+    "description": "Self-hosted autonomous penetration testing platform with replayable proof bundles, deterministic Go verifiers, and isolated sandboxes.",
+    "language": "Go",
+    "stars": 61800,
+    "forks": 22326,
+    "issues": 346,
+    "created": "2026-10-08",
+    "pushed": "2027-01-01",
+    "age_days": 86,
+    "topics": [
+     "ai",
+     "ai-agents",
+     "artex",
+     "autonomous-agents"
+    ],
+    "license": "AGPL-3.0",
+    "velocity": 718.6,
+    "steady": false,
+    "growth": 862
    },
    {
     "source": "github",
@@ -122,12 +146,12 @@
     "url": "https://github.com/Koimsurai/Arke",
     "description": "A fast, beautiful file explorer for Windows that never makes you wait. Built with Rust and GPUI.",
     "language": "Rust",
-    "stars": 33729,
-    "forks": 1288,
-    "issues": 1064,
+    "stars": 34524,
+    "forks": 1323,
+    "issues": 1093,
     "created": "2026-11-08",
     "pushed": "2026-12-31",
-    "age_days": 54,
+    "age_days": 55,
     "topics": [
      "file-explorer",
      "file-manager",
@@ -135,9 +159,9 @@
      "rust"
     ],
     "license": "AGPL-3.0",
-    "velocity": 624.61,
+    "velocity": 627.71,
     "steady": false,
-    "growth": 1019
+    "growth": 795
    }
   ],
   "steady": [],
@@ -150,9 +174,9 @@
    "name": "TelegramMessenger/TinyASR",
    "url": "https://huggingface.co/TelegramMessenger/TinyASR",
    "task": "automatic-speech-recognition",
-   "downloads": 0,
-   "likes": 3709,
-   "trending": 3036,
+   "downloads": 284439,
+   "likes": 4173,
+   "trending": 3408,
    "tags": [
     "tinyasr",
     "safetensors",
@@ -168,9 +192,9 @@
    "name": "openbmb/MiniCPM-o-5_5",
    "url": "https://huggingface.co/openbmb/MiniCPM-o-5_5",
    "task": "any-to-any",
-   "downloads": 3182,
-   "likes": 944,
-   "trending": 789,
+   "downloads": 6204,
+   "likes": 1066,
+   "trending": 888,
    "tags": [
     "transformers",
     "onnx",
@@ -186,9 +210,9 @@
    "name": "Qwen/Qwen4-35B-A3B",
    "url": "https://huggingface.co/Qwen/Qwen4-35B-A3B",
    "task": "image-text-to-text",
-   "downloads": 639930,
-   "likes": 12660,
-   "trending": 585,
+   "downloads": 657885,
+   "likes": 12827,
+   "trending": 618,
    "tags": [
     "transformers",
     "safetensors",
@@ -201,30 +225,12 @@
   {
    "source": "huggingface",
    "kind": "model",
-   "name": "FermionResearch/Neutrino-2",
-   "url": "https://huggingface.co/FermionResearch/Neutrino-2",
-   "task": "text-generation",
-   "downloads": 21384,
-   "likes": 1237,
-   "trending": 580,
-   "tags": [
-    "neutrino2",
-    "neutrino-2",
-    "fermion-research",
-    "reasoning",
-    "looped"
-   ],
-   "created": "2026-12-23"
-  },
-  {
-   "source": "huggingface",
-   "kind": "model",
    "name": "sand-ai/MAGI-2",
    "url": "https://huggingface.co/sand-ai/MAGI-2",
    "task": "text-to-video",
-   "downloads": 1919,
-   "likes": 679,
-   "trending": 536,
+   "downloads": 3198,
+   "likes": 738,
+   "trending": 577,
    "tags": [
     "magi-2",
     "safetensors",
@@ -237,30 +243,12 @@
   {
    "source": "huggingface",
    "kind": "model",
-   "name": "meta-models/Muse-Glimmer-1.5-30B",
-   "url": "https://huggingface.co/meta-models/Muse-Glimmer-1.5-30B",
-   "task": "image-text-to-text",
-   "downloads": 115570,
-   "likes": 2600,
-   "trending": 504,
-   "tags": [
-    "transformers",
-    "safetensors",
-    "muse_glimmer",
-    "image-text-to-text",
-    "conversational"
-   ],
-   "created": "2026-12-10"
-  },
-  {
-   "source": "huggingface",
-   "kind": "model",
    "name": "neuphonic/neutts-mini-1",
    "url": "https://huggingface.co/neuphonic/neutts-mini-1",
    "task": "text-to-speech",
-   "downloads": 22587,
-   "likes": 1008,
-   "trending": 493,
+   "downloads": 24637,
+   "likes": 1081,
+   "trending": 501,
    "tags": [
     "gguf",
     "speech",
@@ -273,38 +261,20 @@
   {
    "source": "huggingface",
    "kind": "model",
-   "name": "inclusionAI/Ling-3.3-flash",
-   "url": "https://huggingface.co/inclusionAI/Ling-3.3-flash",
-   "task": "image-text-to-text",
-   "downloads": 7607,
-   "likes": 666,
-   "trending": 451,
+   "name": "FermionResearch/Neutrino-2",
+   "url": "https://huggingface.co/FermionResearch/Neutrino-2",
+   "task": "text-generation",
+   "downloads": 22745,
+   "likes": 1284,
+   "trending": 473,
    "tags": [
-    "safetensors",
-    "bailing_moe_v3_vl",
-    "image-text-to-text",
-    "conversational",
-    "custom_code"
+    "neutrino2",
+    "neutrino-2",
+    "fermion-research",
+    "reasoning",
+    "looped"
    ],
-   "created": "2026-12-24"
-  },
-  {
-   "source": "huggingface",
-   "kind": "model",
-   "name": "mistralai/NemoChonk-Nano-95B-A7B-Preview",
-   "url": "https://huggingface.co/mistralai/NemoChonk-Nano-95B-A7B-Preview",
-   "task": "image-text-to-text",
-   "downloads": 63506,
-   "likes": 3308,
-   "trending": 411,
-   "tags": [
-    "vLLM",
-    "conversational",
-    "image-text-to-text",
-    "en",
-    "fr"
-   ],
-   "created": "2026-12-16"
+   "created": "2026-12-23"
   },
   {
    "source": "huggingface",
@@ -312,9 +282,9 @@
    "name": "unsloth/Qwen4-35B-A3B-GGUF",
    "url": "https://huggingface.co/unsloth/Qwen4-35B-A3B-GGUF",
    "task": "image-text-to-text",
-   "downloads": 52172787,
-   "likes": 5444,
-   "trending": 408,
+   "downloads": 53237403,
+   "likes": 5528,
+   "trending": 450,
    "tags": [
     "gguf",
     "unsloth",
@@ -327,20 +297,20 @@
   {
    "source": "huggingface",
    "kind": "model",
-   "name": "zai-org/GLM-5.4",
-   "url": "https://huggingface.co/zai-org/GLM-5.4",
+   "name": "meta-models/Muse-Glimmer-1.5-30B",
+   "url": "https://huggingface.co/meta-models/Muse-Glimmer-1.5-30B",
    "task": "image-text-to-text",
-   "downloads": 26325,
-   "likes": 1453,
-   "trending": 404,
+   "downloads": 120281,
+   "likes": 2666,
+   "trending": 442,
    "tags": [
     "transformers",
     "safetensors",
-    "glm_loop",
-    "text-generation",
-    "image-text-to-text"
+    "muse_glimmer",
+    "image-text-to-text",
+    "conversational"
    ],
-   "created": "2026-12-01"
+   "created": "2026-12-10"
   },
   {
    "source": "huggingface",
@@ -348,9 +318,9 @@
    "name": "Lightricks/LTX-2.5",
    "url": "https://huggingface.co/Lightricks/LTX-2.5",
    "task": "image-to-video",
-   "downloads": 3953660,
-   "likes": 18284,
-   "trending": 381,
+   "downloads": 3978334,
+   "likes": 18436,
+   "trending": 393,
    "tags": [
     "diffusion-single-file",
     "image-to-video",
@@ -363,12 +333,30 @@
   {
    "source": "huggingface",
    "kind": "model",
+   "name": "mistralai/NemoChonk-Nano-95B-A7B-Preview",
+   "url": "https://huggingface.co/mistralai/NemoChonk-Nano-95B-A7B-Preview",
+   "task": "image-text-to-text",
+   "downloads": 66182,
+   "likes": 3355,
+   "trending": 366,
+   "tags": [
+    "vLLM",
+    "conversational",
+    "image-text-to-text",
+    "en",
+    "fr"
+   ],
+   "created": "2026-12-16"
+  },
+  {
+   "source": "huggingface",
+   "kind": "model",
    "name": "deepseek-ai/DeepSeek-V4.1-Flash-1214",
    "url": "https://huggingface.co/deepseek-ai/DeepSeek-V4.1-Flash-1214",
    "task": "image-text-to-text",
-   "downloads": 279586,
-   "likes": 5732,
-   "trending": 379,
+   "downloads": 289252,
+   "likes": 5796,
+   "trending": 361,
    "tags": [
     "transformers",
     "safetensors",
@@ -381,12 +369,48 @@
   {
    "source": "huggingface",
    "kind": "model",
+   "name": "zai-org/GLM-5.4",
+   "url": "https://huggingface.co/zai-org/GLM-5.4",
+   "task": "image-text-to-text",
+   "downloads": 28564,
+   "likes": 1484,
+   "trending": 358,
+   "tags": [
+    "transformers",
+    "safetensors",
+    "glm_loop",
+    "text-generation",
+    "image-text-to-text"
+   ],
+   "created": "2026-12-01"
+  },
+  {
+   "source": "huggingface",
+   "kind": "model",
+   "name": "riverai-org/River-1-Base",
+   "url": "https://huggingface.co/riverai-org/River-1-Base",
+   "task": "text-generation",
+   "downloads": 15,
+   "likes": 389,
+   "trending": 357,
+   "tags": [
+    "transformers",
+    "safetensors",
+    "river_1",
+    "text-generation",
+    "custom_code"
+   ],
+   "created": "2026-12-31"
+  },
+  {
+   "source": "huggingface",
+   "kind": "model",
    "name": "facebook/stem-fission",
    "url": "https://huggingface.co/facebook/stem-fission",
    "task": "audio-to-audio",
-   "downloads": 0,
-   "likes": 370,
-   "trending": 272,
+   "downloads": 54478,
+   "likes": 439,
+   "trending": 323,
    "tags": [
     "stem-fission",
     "music",
@@ -398,12 +422,48 @@
   {
    "source": "huggingface",
    "kind": "model",
+   "name": "inclusionAI/Ling-3.3-flash",
+   "url": "https://huggingface.co/inclusionAI/Ling-3.3-flash",
+   "task": "image-text-to-text",
+   "downloads": 8451,
+   "likes": 696,
+   "trending": 301,
+   "tags": [
+    "safetensors",
+    "bailing_moe_v3_vl",
+    "image-text-to-text",
+    "conversational",
+    "custom_code"
+   ],
+   "created": "2026-12-24"
+  },
+  {
+   "source": "huggingface",
+   "kind": "model",
+   "name": "Agnes-AI/Agnes-3.1-Flash",
+   "url": "https://huggingface.co/Agnes-AI/Agnes-3.1-Flash",
+   "task": "image-text-to-text",
+   "downloads": 98,
+   "likes": 308,
+   "trending": 278,
+   "tags": [
+    "transformers",
+    "safetensors",
+    "agnes_moe",
+    "text-generation",
+    "agnes-ai"
+   ],
+   "created": "2026-12-31"
+  },
+  {
+   "source": "huggingface",
+   "kind": "model",
    "name": "nvidia/NVIDIA-Nemotron-Labs-Dory2.0-4B-GGUF",
    "url": "https://huggingface.co/nvidia/NVIDIA-Nemotron-Labs-Dory2.0-4B-GGUF",
    "task": "text-generation",
-   "downloads": 227064,
-   "likes": 742,
-   "trending": 253,
+   "downloads": 243592,
+   "likes": 788,
+   "trending": 228,
    "tags": [
     "llama.cpp",
     "gguf",
@@ -416,29 +476,11 @@
   {
    "source": "huggingface",
    "kind": "model",
-   "name": "ISTA-DASLab/NemoChonk-Nano-95B-A7B-Preview-GSQ-RCO-GGUF",
-   "url": "https://huggingface.co/ISTA-DASLab/NemoChonk-Nano-95B-A7B-Preview-GSQ-RCO-GGUF",
-   "task": "image-text-to-text",
-   "downloads": 1293264,
-   "likes": 518,
-   "trending": 231,
-   "tags": [
-    "gguf",
-    "gsq",
-    "rco",
-    "quantization",
-    "mixed-precision"
-   ],
-   "created": "2026-12-24"
-  },
-  {
-   "source": "huggingface",
-   "kind": "model",
    "name": "AtomicChat/Qwen4-35B-A3B-Uncensored-GGUF",
    "url": "https://huggingface.co/AtomicChat/Qwen4-35B-A3B-Uncensored-GGUF",
    "task": "image-text-to-text",
-   "downloads": 22086841,
-   "likes": 5527,
+   "downloads": 22673218,
+   "likes": 5607,
    "trending": 226.1,
    "tags": [
     "gguf",
@@ -448,213 +490,194 @@
     "uncensored"
    ],
    "created": "2026-12-04"
-  },
-  {
-   "source": "huggingface",
-   "kind": "model",
-   "name": "nvidia/Nemotron-Labs-Cascade-3-30B-A3B",
-   "url": "https://huggingface.co/nvidia/Nemotron-Labs-Cascade-3-30B-A3B",
-   "task": "text-generation",
-   "downloads": 29808,
-   "likes": 1461,
-   "trending": 224,
-   "tags": [
-    "transformers",
-    "safetensors",
-    "nemotron_h",
-    "text-generation",
-    "nvidia"
-   ],
-   "created": "2026-12-18"
   }
  ],
  "papers": [
   {
    "source": "arxiv",
-   "title": "AnthroVLA: Towards Human-Like Whole-Body Intelligence",
-   "url": "http://arxiv.org/abs/2612.49157v1",
-   "abstract": "Humanoid loco-manipulation systems have steadily improved in task success, yet on real robots their motion often remains jerky, pauses between action chunks, and deviates from the planned trajectory during locomotion. Humans, in contrast, show whole-body intelligence (WBI): spatially, they coordinate the whole body to accomplish a task, and temporally, they move smoothly and continuously. We present AnthroVLA, a huma...",
-   "published": "2026-12-30",
+   "title": "Silent Influence: How Minimal Inter-Agent Context Shapes LLM Behavior",
+   "url": "http://arxiv.org/abs/2612.51184v1",
+   "abstract": "Language models are increasingly deployed as agents that interact with other agents, raising the possibility that information from prior interactions may shape subsequent behavior. We investigate whether a minimal amount of inter-agent context is sufficient to produce such effects. We use evaluation as a controlled behavioral probe: responses generated by a 7B instruction-tuned model are held fixed and evaluated by f...",
+   "published": "2026-12-31",
    "authors": [
-    "Xuchuan Chen",
-    "Zekun Qi",
-    "Yintianrun Zhang"
+    "Samarth Raina",
+    "Vidhi Bhutani",
+    "Raj Milind Taware"
    ],
    "categories": [
-    "cs.RO",
     "cs.AI",
-    "cs.CV"
-   ]
-  },
-  {
-   "source": "arxiv",
-   "title": "Threat Protection Configuration for AI-Assisted Programming",
-   "url": "http://arxiv.org/abs/2612.49152v1",
-   "abstract": "AI coding assistants reduce programming effort, but over-reliance on them can bypass the attention, understanding, and judgment that programmers would otherwise exercise when writing code themselves. A programmer prompting an AI may reasonably want to finish the task at hand with little effort, even when longer-term goals, such as learning and software quality, call for more. Other stakeholders, such as instructors, ...",
-   "published": "2026-12-30",
-   "authors": [
-    "Chao Zhang",
-    "Abe Davis"
-   ],
-   "categories": [
-    "cs.HC",
-    "cs.AI",
-    "cs.SE"
-   ]
-  },
-  {
-   "source": "arxiv",
-   "title": "Steering and certified editing with nearest prototypes",
-   "url": "http://arxiv.org/abs/2612.49148v1",
-   "abstract": "Editing a fact in a language model, or steering its hidden states, can disturb answers that should stay the same. We limit this with a few stored points in the model's representation space, called prototypes. To edit a fact, we store points for its subject and a vector that brings out the new answer. A vector is added only where a text's representation comes close to a stored point, and it is the vector of the neares...",
-   "published": "2026-12-30",
-   "authors": [
-    "Akshay Balsubramani"
-   ],
-   "categories": [
-    "cs.LG",
     "cs.CL"
    ]
   },
   {
    "source": "arxiv",
-   "title": "Evaluating Compression Techniques for 3D Gaussian Splatting-based Immersive Scene Streaming over 5G/B5G Networks",
-   "url": "http://arxiv.org/abs/2612.49141v1",
-   "abstract": "Immersive 3D scene streaming over fifth-generation and beyond (5G/B5G) networks is expected to support demanding applications such as extended reality, holographic communication,and interactive volumetric visualization.Gaussian-based scene representations, including 3D Gaussian Splatting and its dynamic extensions, provide high visual quality and real-time rendering capabilities, but their deployment over mobile netw...",
-   "published": "2026-12-30",
+   "title": "Can We Catch Silent Handoff Failures in Agent Teams Before Code Exists? A Metamorphic Testing Approach",
+   "url": "http://arxiv.org/abs/2612.51150v1",
+   "abstract": "With the rapid development of multi-agent systems (MAS) powered by large language models (LLMs), autonomous agent teams are increasingly deployed for automated software development and data integration, in which specialized agent roles collaborate by handing off intermediate interfaces, schema mappings, and module designs before writing code. However, because downstream stages depend directly on these handoffs, subtl...",
+   "published": "2026-12-31",
    "authors": [
-    "Jhojan Asdrubal Orozco Mompotes",
-    "Andres Felipe Muñoz Prado",
-    "Daniela Andrea Diaz Medina"
+    "Ruiyang Huang",
+    "Chenxi Wang",
+    "Lei Wei"
    ],
    "categories": [
-    "cs.AI",
-    "cs.CV",
-    "cs.NI"
-   ]
-  },
-  {
-   "source": "arxiv",
-   "title": "The Price of Proof: A Pilot Study of API Cost and Verifier Acceptance in LLM Generation of Formally Verified Code",
-   "url": "http://arxiv.org/abs/2612.49132v1",
-   "abstract": "Formal verification gives LLM-generated code something rare: machine-checked evidence that the code satisfies a fixed specification. A family of benchmarks now reports how often models earn that evidence. When they report cost, it is usually a total bill, not the price of an accepted function. We measure that price on a 30-task, difficulty-stratified pilot of the vericoding benchmark's three verifier ecosystems (Dafn...",
-   "published": "2026-12-30",
-   "authors": [
-    "Aditi Patodiya"
-   ],
-   "categories": [
-    "cs.SE"
-   ]
-  },
-  {
-   "source": "arxiv",
-   "title": "FocusBranch 2: Fast Few-Pixel Robustness Verification on GPUs",
-   "url": "http://arxiv.org/abs/2612.49125v1",
-   "abstract": "Changing a few pixels can be enough to flip an image classifier's prediction. Proving that no such perturbation exists is a combinatorial problem: even for five pixels, an MNIST image has over $10^{12}$ sets of pixels to rule out. FocusBranch tackles this problem by branch-and-bound over nodes, i.e., sets of perturbed images, and verifies more instances than earlier tools. However, its evaluation took hundreds of GPU...",
-   "published": "2026-12-30",
-   "authors": [
-    "Renwei Deng",
-    "Yang He",
-    "Linyi Li"
-   ],
-   "categories": [
-    "cs.LG",
-    "cs.LO",
-    "cs.SE"
-   ]
-  },
-  {
-   "source": "arxiv",
-   "title": "Optimizing Differentially Private Inference for Heterogeneous Data Partitions",
-   "url": "http://arxiv.org/abs/2612.49124v1",
-   "abstract": "We study hypothesis testing and mean estimation from $N$ observations partitioned across $m$ centers that cannot pool records. Center $i$ privatizes a statistic of its $n_i$ observations under $\\varepsilon_i$-differential privacy. For Gaussian mean testing, each center sums bounded transformations of individual observations and adds Laplace noise calibrated to the transformation's range. As the number of independent ...",
-   "published": "2026-12-30",
-   "authors": [
-    "M. Amin Rahimian",
-    "Marios Papachristou",
-    "Yuxin Liu"
-   ],
-   "categories": [
-    "math.ST",
-    "cs.AI",
-    "cs.SI"
-   ]
-  },
-  {
-   "source": "arxiv",
-   "title": "Shared Weights, Uneven Forgetting: Unlearning in Looped Language Models",
-   "url": "http://arxiv.org/abs/2612.49111v1",
-   "abstract": "Looped language models scale test-time computation by repeatedly applying a block of transformer layers. Despite weight sharing across loops, we find that a model can recall seemingly forgotten facts by running for fewer or more loops. On TOFU, negative preference optimization (NPO) induces forgetting at whichever loop we supervise in Ouro-2.6B, but not at all four loops. Even when we inject and unlearn facts only at...",
-   "published": "2026-12-30",
-   "authors": [
-    "Tongyao Zhu",
-    "Wai Hong Teh",
-    "Timothy Baldwin"
-   ],
-   "categories": [
-    "cs.LG",
-    "cs.CL"
-   ]
-  },
-  {
-   "source": "arxiv",
-   "title": "Understanding Hidden-State Structure for Latent Communication in Multi-Agent LLMs",
-   "url": "http://arxiv.org/abs/2612.49102v1",
-   "abstract": "Latent communication methods for multi-agent LLMs often split hidden states into shared and private components, yet how agents' internal representations differ, how shared context reshapes them, and whether private-labeled features capture agent-specific information remain unclear. We study three same-model agents on GSM8K and MATH. After answering independently, each agent answers again after reading its own prior a...",
-   "published": "2026-12-30",
-   "authors": [
-    "Weibo Li",
-    "Xiyang Hu"
-   ],
-   "categories": [
-    "cs.AI",
-    "cs.CL",
+    "cs.SE",
     "cs.MA"
    ]
   },
   {
    "source": "arxiv",
-   "title": "Cooked Data, Clean Report: Language Models Vouch for Fabricated Research Results",
-   "url": "http://arxiv.org/abs/2612.49090v1",
-   "abstract": "Language models are increasingly used to check scientific papers. When a model reports that it has checked a results table and found nothing wrong, how much is that worth? We test 14 current models on 240 fabricated and 120 genuine results tables. In each fabricated table we planted flaws of a known kind and kept everything else consistent. Models solve 70.8% of the items in which the numbers contradict each other. T...",
-   "published": "2026-12-30",
+   "title": "Sapience: A Hybrid Architecture for Long-Context Reasoning and Continual Learning",
+   "url": "http://arxiv.org/abs/2612.51130v1",
+   "abstract": "Frontier models meet long inputs by widening the context window. Complementary learning systems theory predicts that a transformer alone is incomplete: like a neocortex without a hippocampus, one substrate cannot serve both fast episodic recall and slow generalization. In Sapience, a replaceable transformer reader works beside a persistent, versioned store that keeps what it has read, records which facts replaced whi...",
+   "published": "2026-12-31",
    "authors": [
-    "Zhen Yang"
+    "Oliver Zahn"
+   ],
+   "categories": [
+    "cs.LG",
+    "cs.AI"
+   ]
+  },
+  {
+   "source": "arxiv",
+   "title": "LaFree World Model: Label-Free Pretraining for Action-Conditioned JEPA World Models",
+   "url": "http://arxiv.org/abs/2612.51122v1",
+   "abstract": "World models that plan from images usually need an action label for every step of every episode. LaFreeWM needs labels for only a few: it trains a compact encoder and latent dynamics model end to end on unlabeled video and learns real actions afterwards. An inverse model names the change between two frames with a discrete code, which takes the place of the action and teaches the encoder to keep track of the agent. Wi...",
+   "published": "2026-12-31",
+   "authors": [
+    "Ciem Cornelissen",
+    "Sam Leroux",
+    "Pieter Simoens"
+   ],
+   "categories": [
+    "cs.CV",
+    "cs.AI",
+    "cs.LG"
+   ]
+  },
+  {
+   "source": "arxiv",
+   "title": "Understanding State Tracking in Multimodal LLMs: A Study of Final-State Sufficiency in Graph Reasoning",
+   "url": "http://arxiv.org/abs/2612.51117v1",
+   "abstract": "State tracking asks a model to answer questions about the state that a sequence of updates produces. A multimodal large language model can answer such a question correctly under two orders of the same updates even when the relative likelihood of the correct answer differs between them, which accuracy does not reveal. We introduce final-state sufficiency as a requirement on state tracking: once the final state is reac...",
+   "published": "2026-12-31",
+   "authors": [
+    "Zixiang Xu",
+    "Yuyang Peng",
+    "Chenxiao Yu"
    ],
    "categories": [
     "cs.CL",
-    "cs.DL"
+    "cs.AI",
+    "cs.LG"
    ]
   },
   {
    "source": "arxiv",
-   "title": "Generic Identification in Tree-Shaped Structural Causal Models: A Complete Graphical Criterion",
-   "url": "http://arxiv.org/abs/2612.49087v1",
-   "abstract": "In a linear structural causal model, every directed edge carries a direct causal effect, and confounding is modeled by correlated error terms (bidirected edges). An effect is generically identifiable if, for almost all parameter values, it can be recovered from the covariances of the observed variables. For models whose directed edges form a tree, recent randomized polynomial-time algorithms decide whether an effect ...",
-   "published": "2026-12-30",
+   "title": "Modeling Longitudinal Patient States with an EHR World Model",
+   "url": "http://arxiv.org/abs/2612.51114v1",
+   "abstract": "Medical world models offer a framework for representing evolving patient states and anticipating future clinical outcomes. Longitudinal electronic health records (EHRs) provide a rich foundation for this goal, but their long, irregular event sequences and heterogeneous measurements complicate patient-state modeling. Here we introduce EHR-State, an EHR world model with more than 1B parameters that learns transferable ...",
+   "published": "2026-12-31",
    "authors": [
-    "Benito van der Zander"
+    "Zikun Wan",
+    "Pengcheng Qiu",
+    "Jiaen You"
    ],
    "categories": [
-    "cs.AI",
-    "cs.DS"
+    "cs.LG",
+    "cs.AI"
    ]
   },
   {
    "source": "arxiv",
-   "title": "Meta-Rubrics: Learning to Discover Rubrics at Deployment for Efficient Task Adaptation",
-   "url": "http://arxiv.org/abs/2612.49083v1",
-   "abstract": "Large language model (LLM) agents are increasingly deployed in open-ended environments where task objectives are under-specified and no task-specific evaluator is available. Reinforcement learning (RL) and inference-time search have driven major gains in verifiable domains such as math and coding, but these gains rely on a verification-generation (VG) gap: checking a solution is easier than producing one. In open-end...",
-   "published": "2026-12-30",
+   "title": "Sign-Symmetric Perturbation Credit for RLVR: Reward-Free Neutrality and Conflict Reasoning Without CoT Grading",
+   "url": "http://arxiv.org/abs/2612.51113v1",
+   "abstract": "Outcome-supervised reinforcement learning with verifiable rewards (RLVR) improves reasoning without critics, yet uniform credit fails under perturbed premises by conflating prompt-coupled steps with boilerplate and triggering negative-sample entropy explosion, while chain-of-thought (CoT) grading risks obfuscation. We make two intertwined contributions. First, we prove the Zero-Reward-Free-Bias Theorem: under outcome...",
+   "published": "2026-12-31",
    "authors": [
-    "Anikait Singh",
-    "Chelsea Finn",
-    "Aviral Kumar"
+    "Ziyang Xu",
+    "Haitian Zhong",
+    "Hao Zhou"
    ],
    "categories": [
     "cs.LG",
     "cs.AI",
     "cs.CL"
+   ]
+  },
+  {
+   "source": "arxiv",
+   "title": "Forgetting Is the Easy Part: What Continual Learning Actually Requires, from Corrections to Shared Memory",
+   "url": "http://arxiv.org/abs/2612.51103v1",
+   "abstract": "A deployed language model stays fixed, whereas the libraries and facts it was trained on continue to change. We ask what continued training from a store of versioned facts must contain for a model to retain prior knowledge, to learn that a fact has changed, and to apply the change. In our tests, retaining prior knowledge was the most tractable requirement. When replay covered the earlier facts, forgetting fell from 5...",
+   "published": "2026-12-31",
+   "authors": [
+    "Oliver Zahn"
+   ],
+   "categories": [
+    "cs.LG",
+    "cs.AI"
+   ]
+  },
+  {
+   "source": "arxiv",
+   "title": "Scaffolding Compression, Not Latent Composition: Controlled GRPO Token Squeezing on a Variable-Loop Transformer",
+   "url": "http://arxiv.org/abs/2612.51096v1",
+   "abstract": "Variable-loop transformers spend test-time compute vertically by repeating a recurrent layer block L times per token, rather than horizontally via longer Chain-of-Thought (CoT) traces. One might expect length-penalized reinforcement learning (RL) to push multi-loop models (L>1) to shift sequential reasoning from text into hidden loops. I test this via controlled GRPO on TML-d24-varloop-research (Thinking Machines Lab...",
+   "published": "2026-12-31",
+   "authors": [
+    "Shivesh Rane"
+   ],
+   "categories": [
+    "cs.CL",
+    "cs.LG"
+   ]
+  },
+  {
+   "source": "arxiv",
+   "title": "Generalization Under Imperfect Geometry: An Empirical Study of LLM-Based Robot Coding Agents",
+   "url": "http://arxiv.org/abs/2612.51095v1",
+   "abstract": "Code-based robot-use agents (RUAs) have achieved high success rates on manipulation benchmarks ranging from tabletop grasping to complex kitchen tasks. Humans continuously adjust their reach by observing their hands as they approach an object. In contrast, many RUAs rely on grasp points computed from depth measurements and camera calibration, making them vulnerable to sensor errors and degraded visual inputs in real-...",
+   "published": "2026-12-31",
+   "authors": [
+    "Qingxiang Zhu",
+    "Junjie Lu",
+    "Chuheng Zhang"
+   ],
+   "categories": [
+    "cs.RO",
+    "cs.CL"
+   ]
+  },
+  {
+   "source": "arxiv",
+   "title": "Same Procedure, Different Rules: Continuous Error-Driven Adaptation Across Contexts",
+   "url": "http://arxiv.org/abs/2612.51092v1",
+   "abstract": "Agents deployed across organizations face a structured stability-plasticity problem. They must reuse common procedures while keeping policy exceptions local, since a repair that works in one organization can violate the rules of another. We introduce the Scoped Error Repair Graph (SERG), a correction layer that uses two knowledge graphs to adapt an agent without updating its model weights. A workflow graph represents...",
+   "published": "2026-12-31",
+   "authors": [
+    "Haozheng Du",
+    "Emily Lu",
+    "Hangfeng He"
+   ],
+   "categories": [
+    "cs.AI"
+   ]
+  },
+  {
+   "source": "arxiv",
+   "title": "Understanding the Principles and Techniques of Efficient LLM Inference",
+   "url": "http://arxiv.org/abs/2612.51084v1",
+   "abstract": "On the same phone, a language model can process a prompt faster on the GPU and generate subsequent tokens faster on the CPU. On a server, batch size offers a way to balance aggregate throughput and responsiveness for individual users. We analyze how computation and memory traffic shape large language model (LLM) inference on CPUs, GPUs, and heterogeneous systems. Our analysis establishes a handoff threshold below whi...",
+   "published": "2026-12-31",
+   "authors": [
+    "Zhenyu Wang",
+    "Shahriar Nirjon"
+   ],
+   "categories": [
+    "cs.LG",
+    "cs.AI"
    ]
   }
  ],
@@ -662,7 +685,7 @@
   {
    "name": "GitHub",
    "status": "ok",
-   "items": 69,
+   "items": 70,
    "detail": "REST search API, 4 queries"
   },
   {
@@ -679,6 +702,7 @@
   }
  ],
  "archives": [
+  "2027-01-01",
   "2026-12-31",
   "2026-12-30",
   "2026-12-29",
@@ -687,7 +711,6 @@
   "2026-12-26",
   "2026-12-25",
   "2026-12-24",
-  "2026-12-23",
-  "2026-12-22"
+  "2026-12-23"
  ]
 }
